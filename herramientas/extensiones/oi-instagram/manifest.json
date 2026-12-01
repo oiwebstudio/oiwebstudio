@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "OI Instagram",
+  "version": "1.3.1",
+  "description": "Manda los mensajes directos de la tanda del día del CRM (L-V por la mañana; en euskera si el perfil está en euskera) y apunta en el CRM lo enviado.",
+  "permissions": ["sidePanel", "storage", "tabs", "alarms"],
+  "host_permissions": ["https://www.instagram.com/*", "http://localhost/*", "http://127.0.0.1/*", "https://crm.oiwebstudio.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": {
+    "default_title": "OI Instagram: abrir el panel",
+    "default_icon": { "16": "iconos/icono-16.png", "48": "iconos/icono-48.png", "128": "iconos/icono-128.png" }
+  },
+  "content_scripts": [
+    { "matches": ["https://www.instagram.com/*"], "js": ["instagram.js"], "run_at": "document_idle" }
+  ],
+  "icons": { "16": "iconos/icono-16.png", "48": "iconos/icono-48.png", "128": "iconos/icono-128.png" }
+}
