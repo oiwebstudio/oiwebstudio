@@ -327,6 +327,7 @@
 <label for="rv-nombre">Tu nombre</label><input required id="rv-nombre" name="nombre" type="text" placeholder="María"/>
 <label for="rv-negocio">Tu negocio y dónde está</label><input required id="rv-negocio" name="negocio" type="text" placeholder="Peluquería en Villabona"/>
 <label for="rv-web">Tu web (si tienes)</label><input id="rv-web" name="web" type="text" inputmode="url" placeholder="www.minegocio.com · o déjalo vacío"/>
+<div id="rv-ig-caja" hidden><label for="rv-ig">Tu Instagram</label><input id="rv-ig" name="instagram" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@tunegocio"/><p class="rv-nota" style="text-align:left;margin-top:8px;">Para hacerte la revisión tienes que seguir a <a href="https://www.instagram.com/oi.webstudio/" target="_blank" rel="noopener">@oi.webstudio</a>. Lo miro antes de empezar.</p></div>
 <label for="rv-duda">¿Algo que te preocupe? (opcional)</label><textarea id="rv-duda" name="duda" rows="3" placeholder="No me llaman desde la web, no salgo en Google…"></textarea>
 <label class="check-row"><input type="checkbox" id="rv-rgpd" required/><span>He leído y acepto la <a href="legal.html">política de privacidad</a>.</span></label>
 <button type="submit" class="btn btn--primary btn--lg">Pedir revisión gratis por WhatsApp</button>
@@ -364,6 +365,10 @@
 (function(){
   var f = document.getElementById('rv-form');
   if (!f) return;
+  // Quien llega desde Instagram tiene que dar su usuario: la revisión se hace solo si sigue a @oi.webstudio (se mira antes de empezar)
+  var desdeIg = /(^|[?&])utm_source=instagram(&|$)/.test(location.search);
+  var ig = document.getElementById('rv-ig');
+  if (desdeIg && ig) { document.getElementById('rv-ig-caja').hidden = false; ig.required = true; }
   f.addEventListener('submit', function(e){
     e.preventDefault();
     var d = new FormData(f);
@@ -371,6 +376,7 @@
     var v = function(k){ return (d.get(k) || '').toString().trim(); };
     var l = ['Hola, quiero una revisión gratis de mi web:', '• Nombre: ' + v('nombre'), '• Negocio: ' + v('negocio')];
     l.push('• Web: ' + (v('web') || 'no tengo web'));
+    if (desdeIg && v('instagram')) l.push('• Instagram: @' + v('instagram').replace(/^@+/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/[/?#].*$/, '') + ' (vengo de Instagram)');
     if (v('duda')) l.push('• Me preocupa: ' + v('duda'));
     var t = l.join('\n');
     window.open('https://wa.me/34611497409?text=' + encodeURIComponent(t), '_blank', 'noopener');
