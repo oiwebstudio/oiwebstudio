@@ -91,7 +91,7 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
   fecha: FECHA,
   title: "Diseño web en Euskadi: precios y cómo elegir en 2026",
   headline: "Diseño web en Euskadi (País Vasco): qué cuesta, qué mirar y cómo trabajo con negocios de Gipuzkoa, Bizkaia y Álava",
-  desc: "Diseño web para negocios del País Vasco: qué cuesta una web en 2026, qué debe incluir, el euskera bien hecho y cómo trabajo desde Tolosa con precio cerrado.",
+  desc: "Diseño web en Euskadi: qué cuesta en 2026, qué debe incluir, diseño web en euskera y castellano y cómo trabajo desde Tolosa con precio cerrado.",
   ogdesc: "Web para tu negocio en Euskadi: precio cerrado, castellano y euskera, y propuesta en 48 horas.",
   keywords: "diseño web pais vasco, diseño web euskadi, paginas web euskadi, diseñador web pais vasco, web en euskera, diseño web gipuzkoa bizkaia alava",
   crumb: "Diseño web en Euskadi",
@@ -103,8 +103,9 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
 <p>El precio depende de quién la haga más que de la provincia. Como orientación del mercado, una agencia cobra entre 1.500 y 6.000 € por una web completa; un diseñador freelance o un estudio pequeño, entre 300 y 1.500 €. Tienes los rangos explicados en la guía de <a href="precio-diseno-web-profesional.html">precios de un diseño web profesional</a>.</p>
 <p>Mi tarifa es la misma en las tres provincias: web de una página 420 €, web con secciones 540 € y tienda online 880 €, más IVA, con el <a href="precios.html">precio cerrado por escrito</a>, propuesta en 48 horas y pago al final, cuando la web está publicada. Cada web lleva además una cuota de 28 €/mes con el dominio, el alojamiento, las copias de seguridad y hasta 3 cambios al mes; con tienda online, 40 €/mes.</p>
 
-<h2 id="euskera">El euskera, bien hecho</h2>
+<h2 id="euskera">Diseño web en euskera y castellano</h2>
 <p>En Euskadi una web en castellano y euskera no es un extra: es lo que esperan muchos clientes, y en varios municipios de Gipuzkoa hay ayudas para pagarla. Hacerla bien significa una página propia en cada idioma (no un traductor automático encima), etiquetas para que Google sepa qué idioma enseñar y una traducción revisada. Lo explico en <a href="web-bilingue-euskera-castellano.html">cómo hacer una web en euskera y castellano</a> y tienes la lista de <a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">ayudas abiertas en Gipuzkoa</a>.</p>
+<p>Si lo que buscas es diseño web en euskera, conviene decidirlo antes de empezar: el menú, los textos, los títulos que enseña Google y el formulario van en los dos idiomas, no solo la portada. Un caso que puedes abrir es el de <a href="caso-a-berri.html">A.Berri, una casa rural de Getaria</a>, con la web en castellano, euskera e inglés y una dirección propia para cada idioma.</p>
 
 <h2 id="incluir">Qué debe incluir, sea quien sea quien la haga</h2>
 <ul class="check">
