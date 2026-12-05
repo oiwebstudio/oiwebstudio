@@ -286,6 +286,18 @@ ${cta("¿No sabes cuál te conviene?", "Cuéntame tu negocio y te digo, sin comp
   lede: "Crear una web no es tan difícil como parece, pero tiene un orden. Estos son los pasos, qué prepara cada uno y en cuáles conviene pedir ayuda, tanto si la haces tú como si se la encargas a alguien.",
   img: "errotatxo-desk", min: 8,
   cuerpo: `
+<h2 id="resumen">Los 8 pasos, en corto</h2>
+<ol>
+<li><a href="#objetivo">Decide para qué la quieres</a>: que te llamen, reserven, compren o pidan presupuesto.</li>
+<li><a href="#material">Reúne el material</a>: textos, fotos reales y tus datos.</li>
+<li><a href="#dominio">Elige el dominio</a> y regístralo a tu nombre.</li>
+<li><a href="#hosting">Contrata el alojamiento</a>, rápido y con https.</li>
+<li><a href="#estructura">Decide la estructura</a>: una página o varias.</li>
+<li><a href="#diseno">Diseña y construye</a>: por tu cuenta o encargándola.</li>
+<li><a href="#publicar">Publica</a> y date a conocer a Google.</li>
+<li><a href="#mantener">Mantenla viva</a> con horarios, precios y fotos al día.</li>
+</ol>
+
 <h2 id="objetivo">1. Decide para qué la quieres</h2>
 <p>Antes de tocar nada, responde a una pregunta: <strong>¿qué quieres que haga quien entre?</strong> Que te llame, que reserve, que compre, que pida presupuesto. Una web que intenta hacerlo todo no consigue nada. Elige una acción principal y haz que todo lleve a ella.</p>
 
@@ -308,15 +320,26 @@ ${cta("¿No sabes cuál te conviene?", "Cuéntame tu negocio y te digo, sin comp
 <h2 id="estructura">5. Decide la estructura</h2>
 <p>Una landing de una página o una web con varias, según lo que tengas que contar. Hay una guía sobre <a href="landing-page-o-web-completa.html">cuándo elegir cada una</a>. Si dudas, empieza por lo mínimo: portada con lo esencial, servicios, quién eres, contacto y mapa.</p>
 
+<h3>Si es para un negocio local</h3>
+<p>Escribe en texto, no dentro de una imagen, a qué te dedicas y en qué pueblo estás. Pon el horario, el mapa y un botón para llamar o escribir por WhatsApp que se vea en el móvil. La lista completa está en <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.</p>
+
 ${figura("errotatxo-desk", "errotatxo.com · caso real", "Web de la panadería Errotatxo de Tolosa, un caso real de OI Studio", "Lo primero que se ve: qué es, dónde está y cómo contactar. El resto, debajo.")}
 
 <h2 id="diseno">6. Diseña y construye</h2>
+<h3 id="donde">Dónde crear la página web: tres caminos</h3>
+<ul>
+<li><strong>Un constructor por suscripción</strong>, como Wix o Squarespace. Eliges plantilla y colocas bloques. Sirve para empezar ya si tienes horas, sabiendo que la web vive en esa plataforma: llevártela a otro sitio suele significar rehacerla.</li>
+<li><strong>WordPress en tu propio alojamiento.</strong> Tienes más libertad y la puedes cambiar de proveedor, pero las actualizaciones, las copias y la seguridad corren de tu cuenta.</li>
+<li><strong>Encargarla a un profesional.</strong> Tú pones el material y las decisiones; el diseño y la parte técnica los hace otra persona. Antes de aceptar, pregunta a nombre de quién queda el dominio y qué incluye la cuota.</li>
+</ul>
+<p>Los tres, comparados con más detalle: <a href="wordpress-wix-o-web-a-medida.html">WordPress, Wix o web a medida</a>.</p>
+
 <p>Aquí está el gran dilema: hacerlo tú con un constructor o encargarlo. Compara con honestidad:</p>
 ${tabla(["", "La haces tú", "La encargas"], [
-  ["Coste de entrada", "Bajo (suscripción mensual)", "Un pago único desde unos 420 €"],
+  ["Coste de entrada", "Bajo (suscripción mensual)", "Un pago único desde 420 € + IVA, al publicar"],
   ["Tiempo tuyo", "Muchas horas, y aprender la herramienta", "Una conversación y reunir material"],
   ["Resultado", "Correcto, pero suele parecerse a otras", "A medida, pensado para tu negocio y para Google"],
-  ["Después", "Cuota mensual mientras la tengas", "Tuya, con mantenimiento opcional"],
+  ["Después", "Cuota mensual mientras la tengas", "Tuya, con alojamiento y cambios por 28 €/mes + IVA"],
 ])}
 <p>Hagas lo que hagas, cuida tres cosas: que <strong>se vea perfecta en el móvil</strong> (es desde donde te buscan), que <strong>cargue rápido</strong> y que el <strong>teléfono y el botón de contacto</strong> estén siempre a la vista.</p>
 
@@ -340,6 +363,7 @@ ${cta("¿Prefieres que te la haga yo?", "Cuéntame tu negocio y en 48 horas tien
     ["¿Qué necesito para empezar?", "Saber qué quieres que haga quien entre, unas cuantas fotos reales, los textos básicos de qué haces y dónde, y tus datos de contacto y legales."],
     ["¿El dominio tiene que estar a mi nombre?", "Sí, conviene. Si lo registra otra persona a su nombre, la web depende de ella. A tu nombre, la web es tuya y la puedes llevar a otro proveedor cuando quieras."],
     ["¿Cómo abro una página web para mi negocio si nunca he hecho una?", "Siguiendo este orden: decide qué quieres que haga quien entre, reúne textos y fotos, registra el dominio a tu nombre, elige el alojamiento, construye la web y publícala con tu ficha de Google. Si no quieres hacerlo tú, puedes encargar solo la parte técnica y aportar tú el material."],
+    ["¿Dónde puedo crear la página web de mi negocio?", "Tienes tres caminos: un constructor por suscripción como Wix o Squarespace, WordPress en un alojamiento propio o encargarla a un profesional. Los dos primeros te piden horas; al encargarla, tu parte es reunir el material y decidir. En los tres casos, registra el dominio a tu nombre."],
     ["¿Cómo consigo que aparezca en Google?", "Con una web rápida, con tu zona y tus servicios bien escritos, una ficha de Google Business cuidada, reseñas y enlaces de tus redes. No hay atajos: es constancia y datos correctos."],
   ],
   cierre: `Sigue leyendo: <a href="pagina-web-para-autonomos.html">página web para autónomos</a> y <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.`,
