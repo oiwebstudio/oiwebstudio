@@ -16,3 +16,9 @@ Lo que entra y lo que sale queda en `euskera/entradaN.txt` y `euskera/salidaN.tx
 - «Estudio en Tolosa» sale como «Tolosan ikasten dut» («estudio», del verbo estudiar). La forma buena ya publicada es «Estudioa Tolosan».
 - «Precio cerrado desde 420 € + IVA, propuesta en 48 h.» pierde «desde» y «propuesta». Con frase completa sale bien: «Precio cerrado desde 420 € + IVA y propuesta en 48 horas.» → «Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan.»
 - Si solo cambia un trozo, se traduce ese trozo y se reutiliza la salida ya publicada del resto.
+
+## Publicar
+
+1. `node herramientas/sitio/lastmod-sitemap.mjs` antes de `git add`, porque con los cambios ya en el índice no los ve.
+2. Commit solo con rutas explícitas y push a main. El despliegue genera `web/eu/` y avisa a IndexNow solo de las páginas cambiadas en el último commit.
+3. Si GitHub Actions está caído al hacer push, el despliegue puede no crearse aunque vuelva (pasó el 7/12/2026). Hay que relanzarlo a mano: Actions → «Desplegar web» → Run workflow, o un commit nuevo dentro de `web/` o `herramientas/sitio/`.
