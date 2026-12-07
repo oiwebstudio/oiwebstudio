@@ -94,7 +94,7 @@ ${cta("¿Quieres ver cómo quedaría la tuya?", "Dime el nombre de tu negocio y 
   img: "stock/art-precio-web", min: 7,
   cuerpo: `
 <h2 id="posible">¿Se puede tener una buena web sin gastar mucho?</h2>
-<p>Sí, si el alcance es pequeño. Un negocio local con uno o dos servicios claros no necesita veinte páginas: necesita una <a href="landing-page-o-web-completa.html">landing bien hecha</a> con lo esencial. Eso se puede hacer por unos cientos de euros, o menos, cuando la hace una sola persona sin estructura de agencia.</p>
+<p>Sí, si el alcance es pequeño. Un negocio local con uno o dos servicios claros no necesita veinte páginas: necesita una <a href="landing-page-o-web-completa.html">landing bien hecha</a> con lo esencial. Eso se puede hacer por unos cientos de euros, o menos, cuando la hace un estudio pequeño sin estructura de agencia.</p>
 <p>Lo que sube el precio es el alcance (reservas, tienda, varios idiomas, muchas páginas), no la calidad del trabajo. Por eso la pregunta útil no es «¿cuánto cuesta?» sino «¿qué incluye por ese precio?».</p>
 
 <h2 id="trampas">Las trampas más habituales</h2>
@@ -111,7 +111,7 @@ ${cta("¿Quieres ver cómo quedaría la tuya?", "Dime el nombre de tu negocio y 
 ${tabla(["Qué compras", "Orden de precio", "Qué suele pasar"], [
   ["Web gratis de plataforma", "0 € al principio", "Publicidad ajena, dominio de la plataforma y cuotas si quieres quitarla"],
   ["Plantilla con cuota mensual", "10–40 €/mes", "Pagas mientras la uses; si te vas, te quedas sin web"],
-  ["Landing a medida (1 página)", "Desde 420 € + IVA <a href=\"precios.html\">en OI Studio</a>", "Pago único, dominio y alojamiento el primer año"],
+  ["Landing a medida (1 página)", "Desde 420 € + IVA <a href=\"precios.html\">en OI Studio</a>", "Pago único; dominio y alojamiento dentro de la cuota de 28 €/mes que lleva cada web"],
   ["Web a medida de varias páginas", "Desde 540 € + IVA <a href=\"precios.html\">en OI Studio</a>", "Pago único, más contenido y SEO básico"],
 ])}
 <p>Son órdenes de magnitud, no ofertas: las cuotas de las plataformas cambian y conviene mirarlas en cada caso. El mercado completo, con rangos de freelance y agencia, está en la <a href="precio-diseno-web-profesional.html">guía de precios</a>.</p>
@@ -146,14 +146,14 @@ ${cta("¿Cuánto costaría tu web?", "Cuéntame tu negocio y te doy el precio ce
 {
   slug: "diseno-web-donostia-agencia-o-freelance",
   fecha: FECHA,
-  title: "Diseñador web freelance en Donostia o agencia: cuál elegir",
+  title: "Diseño web en Donostia: ¿agencia o freelance?",
   headline: "Diseñador web freelance en Donostia o agencia: cuál elegir",
   desc: "Diseñador web freelance, estudio pequeño o agencia en Donostia-San Sebastián: qué cambia en precio, trato y plazos, y qué preguntar antes de elegir.",
   ogdesc: "Diseñador web freelance o agencia en Donostia: qué cambia en precio, trato y resultado, y cómo elegir.",
   keywords: "diseño web Donostia, diseño web San Sebastián, diseñador web freelance Donostia, agencia diseño web San Sebastián, páginas web Donostia, crear página web Donosti",
   crumb: "Diseño web en Donostia",
-  h1: "Diseñador web freelance en Donostia <em>o agencia</em>",
-  lede: "En Donostia hay desde grandes agencias hasta diseñadores web freelance que trabajan solos desde casa. Para el negocio de un barrio la mejor opción no es siempre la más grande: depende de qué necesitas, cuánto quieres gastar y con quién prefieres hablar.",
+  h1: "¿Agencia o freelance para tu web en Donostia?",
+  lede: "Si buscas diseño web en Donostia, hay desde grandes agencias hasta diseñadores freelance que trabajan solos desde casa. Para el negocio de un barrio la mejor opción no es siempre la más grande: depende de qué necesitas, cuánto quieres gastar y con quién prefieres hablar.",
   img: "pedala-desk", min: 7,
   cuerpo: `
 <h2 id="opciones">Agencia, freelance o estudio pequeño: qué cambia</h2>
@@ -162,13 +162,13 @@ ${tabla(["", "Agencia", "Freelance / estudio pequeño"], [
   ["Plazos", "Más largos, por procesos", "Más cortos y flexibles"],
   ["Precio orientativo", "1.500–6.000 € una web completa", "300–1.500 € una web completa"],
   ["Alcance", "Proyectos grandes, varias disciplinas", "Webs de negocio, ajustadas y claras"],
-  ["Riesgo", "Cuotas y permanencias en algunas", "Depende de una sola persona"],
+  ["Riesgo", "Cuotas y permanencias en algunas", "Conviene pedir por escrito cómo te llevas la web"],
 ])}
 <p>Son rangos del mercado español para negocios locales (hay más detalle en la <a href="precio-diseno-web-profesional.html">guía de precios</a>). Una agencia tiene sentido si necesitas marca, campañas, tienda compleja o varias personas trabajando a la vez. Para la web de un comercio, un despacho o una consulta, lo habitual es que un freelance o un estudio pequeño te dé justo lo que necesitas por menos.</p>
 
 <h2 id="freelance">Cuándo te conviene un diseñador web freelance</h2>
 <p>Un diseñador web freelance te conviene si tu negocio necesita una web clara, quieres hablar siempre con la misma persona y prefieres un precio cerrado a un proyecto por fases. Te conviene menos si necesitas a la vez marca, campañas y una tienda complicada, o si no puedes esperar a que esa persona vuelva de unas vacaciones.</p>
-<p>El riesgo de depender de una sola persona se reduce con tres cosas que puedes pedir desde el principio:</p>
+<p>El riesgo de quedar atado a quien hace la web se reduce con tres cosas que puedes pedir desde el principio:</p>
 <ul class="check">
 <li><strong>El dominio a tu nombre,</strong> para que la dirección de tu web siga siendo tuya pase lo que pase.</li>
 <li><strong>Copias de seguridad,</strong> y saber quién las guarda y cómo se recuperan.</li>
@@ -187,7 +187,7 @@ ${tabla(["", "Agencia", "Freelance / estudio pequeño"], [
 
 <h2 id="cerca">¿Importa que esté en Donostia?</h2>
 <p>Menos de lo que parece. El trabajo se hace a distancia y las reuniones caben en una videollamada o en un café. Lo que sí ayuda a un negocio local es que quien hace la web conozca cómo busca la gente de la zona: los nombres de los barrios, cómo se llama cada cosa y qué se espera de un local de Gros, del Centro o de Egia.</p>
-<p>OI Studio es un estudio de diseño web con base en Tolosa, a unos 26 km de Donostia. Si quieres que la primera reunión sea en tu local, me acerco; si no, lo hacemos todo desde el móvil. Tienes los detalles en la <a href="zonas/donostia-san-sebastian.html">página de diseño web en Donostia</a>.</p>
+<p>OI Studio es un estudio de diseño web con base en Tolosa. Si quieres que la primera reunión sea en tu local, me acerco; si no, lo hago todo desde el móvil. Tienes los detalles en la <a href="zonas/donostia-san-sebastian.html">página de diseño web en Donostia</a>.</p>
 
 ${figura("pedala-desk", "pedala · muestra", "Muestra de web de tienda de bicicletas con cartel en blanco y negro", "Una de mis muestras (marca inventada): un negocio de barrio con personalidad propia.")}
 
@@ -201,9 +201,9 @@ ${cta("¿Tienes un negocio en Donostia?", "Cuéntame qué haces y te preparo una
   faq: [
     ["¿Cuánto cuesta una página web en Donostia?", "Depende de quién la haga y del alcance: en agencia, entre 1.500 y 6.000 € una web completa; con un freelance o estudio pequeño, entre 300 y 1.500 €. En OI Studio, 420 € + IVA una web de una página y 540 € + IVA una web con secciones, y cada web lleva una cuota de 28 €/mes con dominio, alojamiento, copias y hasta 3 cambios al mes."],
     ["¿Agencia o freelance para un negocio pequeño?", "Para un comercio, un despacho o una consulta suele bastar un freelance o estudio pequeño: trato directo, plazos cortos y menos coste. La agencia compensa en proyectos grandes con varias disciplinas."],
-    ["¿Cuándo conviene un diseñador web freelance en Donostia?", "Cuando necesitas una web clara para un negocio, quieres hablar siempre con la misma persona y prefieres un precio cerrado. Pide el dominio a tu nombre, copias de seguridad y por escrito qué pasa si lo dejáis, para no depender de una sola persona."],
+    ["¿Cuándo conviene un diseñador web freelance en Donostia?", "Cuando necesitas una web clara para un negocio, quieres hablar siempre con la misma persona y prefieres un precio cerrado. Pide el dominio a tu nombre, copias de seguridad y por escrito qué pasa si lo dejáis, para no quedar atado a nadie."],
     ["¿Tiene que estar el diseñador en Donostia?", "No. El trabajo se hace a distancia. Lo importante es que conozca cómo busca la gente de tu zona y que sea una persona con quien puedas hablar."],
-    ["¿Trabajáis con negocios de Donostia?", "Sí. OI Studio trabaja con negocios de toda Gipuzkoa. Estoy en Tolosa, a 26 km, y me acerco a Donostia si prefieres la primera reunión en tu local."],
+    ["¿Trabajáis con negocios de Donostia?", "Sí. OI Studio trabaja con negocios de toda Gipuzkoa. Estoy en Tolosa y me acerco a Donostia si prefieres la primera reunión en tu local."],
   ],
   cierre: `Sigue leyendo: <a href="como-elegir-disenador-web-gipuzkoa.html">8 preguntas para elegir diseñador web en Gipuzkoa</a> y <a href="seo-local-tolosa-google-maps.html">cómo aparecer en Google cuando buscan tu negocio</a>.`,
 },
@@ -304,7 +304,7 @@ ${tabla(["Texto", "Para qué sirve", "¿Siempre hace falta?"], [
 <li>Los datos del Registro Mercantil, si la empresa está inscrita.</li>
 <li>Si tu profesión está regulada (fisioterapia, psicología, abogacía…): el <strong>colegio profesional, el número de colegiado</strong> y el título.</li>
 </ul>
-<p>Suele ponerse en un enlace del pie de página, visible desde todas las páginas. Aunque no vendas online, si tu web promociona tu actividad, te afecta.</p>
+<p>Suele ponerse en un enlace del pie de página, visible desde todas las páginas. Aunque no vendas online, si tu web promociona una actividad económica, normalmente te afecta.</p>
 
 <h2 id="privacidad">La política de privacidad</h2>
 <p>En cuanto la web recoge datos personales (un formulario de contacto, una reserva, un enlace a tu correo), el Reglamento General de Protección de Datos (RGPD) exige informar de:</p>
@@ -319,11 +319,11 @@ ${tabla(["Texto", "Para qué sirve", "¿Siempre hace falta?"], [
 <p>Si el formulario se basa en el consentimiento, la casilla de aceptar la política <strong>no debe venir marcada de antemano</strong>.</p>
 
 <h2 id="cookies">Las cookies</h2>
-<p>Las cookies <strong>técnicas</strong> (las imprescindibles para que la web funcione o recordar el idioma) no necesitan consentimiento. Las de <strong>analítica y publicidad</strong> sí, con un aviso que permita aceptar o rechazar con la misma facilidad y que no cargue nada antes de que decidas.</p>
+<p>Las cookies <strong>técnicas</strong> (las imprescindibles para que la web funcione o recordar el idioma que elige el visitante) no necesitan consentimiento. Las de <strong>analítica y publicidad</strong> sí, con un aviso que permita aceptar o rechazar con la misma facilidad y que no cargue nada antes de que decidas.</p>
 <p>La forma más sencilla de cumplir es no usarlas: una web sin analítica ni publicidad, como esta, puede ahorrarse el banner. Si usas Google Analytics, píxeles de Meta o mapas y vídeos incrustados que instalan cookies, necesitas el aviso.</p>
 
 <h2 id="terceros">Un detalle que se olvida: los servicios de terceros</h2>
-<p>Cada vez que tu web carga algo de Google, Meta u otro servicio, el navegador del visitante les envía su dirección IP. Un tribunal de Múnich (2022) condenó a una web por cargar Google Fonts desde los servidores de Google sin consentimiento. La solución es sencilla: alojar las fuentes y las librerías en tu propio dominio. Es lo que he hecho en esta web.</p>
+<p>Cada vez que tu web carga algo de Google, Meta u otro servicio, el navegador del visitante les envía su dirección IP. En 2022 un tribunal regional de Múnich (Alemania) condenó a una web a pagar 100 € por cargar Google Fonts desde los servidores de Google sin consentimiento. Esa sentencia no obliga en España, pero parte de que la IP del visitante es un dato personal, algo que también recoge el RGPD. La solución es sencilla: alojar las fuentes y las librerías en tu propio dominio. Es lo que he hecho en esta web.</p>
 
 <h2 id="errores">Errores habituales</h2>
 <ul class="check">
@@ -336,10 +336,10 @@ ${tabla(["Texto", "Para qué sirve", "¿Siempre hace falta?"], [
 
 ${consejo("Los textos legales buenos son cortos y están hechos con tus datos reales. Mejor un aviso legal sencillo y cierto que uno larguísimo copiado de otra web. Y que lo revise tu gestoría o un abogado.")}
 
-<h2 id="mi-caso">Cómo lo resuelvo yo</h2>
+<h2 id="mi-caso">Qué debería hacer quien te haga la web</h2>
 <p>Quien te haga la web debería preparar el aviso legal y la política de privacidad con los datos reales de tu negocio, y conviene que tu gestoría los revise antes de publicar. Cuando una web no usa cookies de seguimiento, como esta, tampoco hace falta banner. Si estás empezando como autónomo, la <a href="pagina-web-para-autonomos.html">guía de web para autónomos</a> te explica qué datos tienes que tener a mano.</p>
 
-${cta("¿Quieres una web con todo en regla?", "Cuéntame tu negocio y te digo qué datos necesito para los textos legales.", "Pedir presupuesto")}
+${cta("¿Quieres una web con todo en regla?", "Cuéntame tu negocio y te digo qué te recomiendo y cuánto cuesta, con precio cerrado en 48 horas.", "Pedir presupuesto")}
 `,
   faq: [
     ["¿Es obligatorio el aviso legal en una web?", "Sí, si la web se usa para una actividad económica. Debe mostrar nombre o denominación, domicilio, NIF y un medio de contacto, y en profesiones reguladas, el colegio y el número de colegiado."],

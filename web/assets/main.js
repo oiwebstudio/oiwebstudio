@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // En el móvil, mientras se ve el héroe (que ya tiene sus botones), el flotante
   // de WhatsApp espera: así no tapa los sectores ni los botones de la cabecera.
-  const arriba = () => document.documentElement.classList.toggle('flotante-arriba', window.innerWidth < 760 && window.scrollY < window.innerHeight * 0.5);
+  const arriba = () => document.documentElement.classList.toggle('flotante-arriba', !!document.getElementById('iniPreg') && window.innerWidth < 760 && window.scrollY < window.innerHeight * 0.5);
   window.addEventListener('scroll', arriba, { passive: true });
   window.addEventListener('resize', arriba, { passive: true });
   arriba();
@@ -459,6 +459,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // Tablas: el aviso «Desliza para ver toda la tabla» solo sale si de verdad no cabe (7/12/2026)
+  const marcarTablas = () => document.querySelectorAll('.tbl-wrap').forEach(w => w.classList.toggle('desborda', w.scrollWidth > w.clientWidth + 1));
+  if (document.querySelector('.tbl-wrap')) {
+    marcarTablas();
+    window.addEventListener('resize', marcarTablas, { passive: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(marcarTablas);
+  }
+
   // Párrafos en cascada palabra a palabra (par-word-cascade, biblioteca-animaciones)
   // En páginas de artículo, cascadea todos los párrafos del cuerpo del texto.
   document.querySelectorAll('.art p').forEach(p => p.classList.add('par-cascade'));
@@ -472,11 +480,16 @@ document.addEventListener('DOMContentLoaded', () => {
       // en un span, y cada elemento inline se envuelve entero como una unidad.
       let i = 0;
       const frag = document.createDocumentFragment();
+      let trasElemento = false;
       Array.from(el.childNodes).forEach(node => {
         if (node.nodeType === Node.TEXT_NODE) {
+          let primera = true; const pegada = trasElemento; trasElemento = false;
           node.textContent.split(/(\s+)/).forEach(part => {
             if (part === '') return;
-            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); primera = false; return; }
+            // «</strong>.» o «</a>,»: la puntuación pegada al elemento no lleva span propio (saltaría sola de línea)
+            if (primera && pegada) { frag.appendChild(document.createTextNode(part)); primera = false; return; }
+            primera = false;
             const span = document.createElement('span');
             span.textContent = part;
             span.style.transitionDelay = Math.min(i * 0.06, 1.1).toFixed(3) + 's';
@@ -485,6 +498,8 @@ document.addEventListener('DOMContentLoaded', () => {
           });
         } else {
           const span = document.createElement('span');
+          span.style.display = 'inline'; // negritas y enlaces se parten como el resto del texto
+          trasElemento = true;
           span.style.transitionDelay = Math.min(i * 0.06, 1.1).toFixed(3) + 's';
           span.appendChild(node.cloneNode(true));
           i++;
@@ -610,14 +625,14 @@ document.addEventListener('DOMContentLoaded', () => {
         salida.className = 'form-note form-fallback';
         form.appendChild(salida);
       }
-      const asunto = encodeURIComponent('Presupuesto web — ' + ((data.get('nombre') || '').toString().trim() || 'nuevo contacto'));
+      const asunto = encodeURIComponent((enEuskera ? 'Web aurrekontua — ' : 'Presupuesto web — ') + ((data.get('nombre') || '').toString().trim() || (enEuskera ? 'kontaktu berria' : 'nuevo contacto')));
       salida.textContent = '';
-      const t1 = document.createTextNode('¿No se ha abierto WhatsApp? ');
+      const t1 = document.createTextNode(enEuskera ? 'Ez al da WhatsApp ireki? ' : '¿No se ha abierto WhatsApp? ');
       const a = document.createElement('a');
       a.className = 'link-terra';
       a.href = 'mailto:contactoiwebstudio@gmail.com?subject=' + asunto + '&body=' + encodeURIComponent(texto);
-      a.textContent = 'Envíamelo por email';
-      const t2 = document.createTextNode(' con el mismo mensaje.');
+      a.textContent = enEuskera ? 'E-mailez bidal iezadazu' : 'Envíamelo por email';
+      const t2 = document.createTextNode(enEuskera ? ' mezu berarekin.' : ' con el mismo mensaje.');
       salida.append(t1, a, t2);
     });
   }

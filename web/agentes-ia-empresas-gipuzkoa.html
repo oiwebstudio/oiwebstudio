@@ -23,8 +23,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
-<link rel="stylesheet" href="assets/styles.css?v=32"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -60,7 +61,7 @@
   .tbl tr:last-child td{border-bottom:none;}
   .tbl td:first-child{color:var(--ink);font-weight:600;}
   .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#c25b4a;font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
   .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
   .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
   .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
@@ -161,7 +162,7 @@
           "name": "¿Cuánto cuesta un agente de IA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende de lo que haga y de con qué herramienta. Lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona."
+            "text": "Lo ya montado tiene precio cerrado: presencia en Google y en las IAs, 120 € + IVA una vez; agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de lo que haga y de con qué herramienta: lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona."
           }
         },
         {
@@ -278,6 +279,8 @@
 </div>
 </div>
 
+<main>
+
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> / Agentes de IA para empresas</p>
@@ -294,10 +297,10 @@
 <article class="art">
 <h2 id="que-es">Qué es un agente de IA (y en qué se diferencia de un chatbot)</h2>
 <p>Un <strong>chatbot</strong> contesta preguntas. Un <strong>agente</strong> además hace cosas: lee un correo, mira tu calendario, rellena una hoja, prepara una respuesta o avisa a una persona, siguiendo unas reglas que pones tú. La diferencia importa porque un agente toca tus datos y tus clientes: hay que decidir muy bien qué puede hacer solo y qué tiene que pasar por ti.</p>
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabla: Aspecto, Chatbot, Agente de IA">
 <table class="tbl">
 <thead>
-<tr><th></th><th>Chatbot</th><th>Agente de IA</th></tr>
+<tr><th>Aspecto</th><th>Chatbot</th><th>Agente de IA</th></tr>
 </thead>
 <tbody>
 <tr><td>Qué hace</td><td>Contesta</td><td>Contesta y hace tareas: leer, ordenar, preparar, avisar</td></tr>
@@ -319,12 +322,12 @@
 <p><button type="button" class="btn btn--accent" onclick="window.OIAsistente&&window.OIAsistente.abrir()">Habla con la IA</button></p>
 
 <h2 id="los-mios">Los agentes que uso yo cada día</h2>
-<div class="ia-cifras"><div><b data-cuenta="36">36</b><span>agentes de IA</span></div><div><b data-cuenta="11">11</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
-<p>OI Studio funciona con <strong>36 agentes de IA repartidos en 11 departamentos</strong>: comercial, diseño, SEO, administración, posventa, seguridad… Uno busca negocios con la web vieja, otro revisa cada diseño antes de que lo vea nadie, otro mira el SEO cada mañana y hay uno por cada cliente en obra. Un bot de Telegram me transcribe los audios y los apunta donde toca.</p>
+<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
+<p>OI Studio funciona con <strong>44 agentes de IA repartidos en 12 departamentos</strong>: comercial, diseño, SEO, administración, posventa, seguridad… Uno busca negocios con la web vieja, otro revisa cada diseño antes de que lo vea nadie, otro mira el SEO cada mañana y hay uno por cada cliente en obra. Un bot de Telegram me transcribe los audios y los apunta donde toca.</p>
 <p>La regla que no se salta: <strong>ningún agente manda nada a un cliente sin que yo lo vea y diga «sí»</strong>. Lo cuento entero, con lo que ha fallado, en <a href="como-funciona-oi-studio-agentes-ia.html">cómo funciona OI Studio con agentes de IA</a>.</p>
 
 <h2 id="cuales">Cuáles compensan en un negocio pequeño</h2>
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabla: Agente, Qué te quita, Hoy">
 <table class="tbl">
 <thead>
 <tr><th>Agente</th><th>Qué te quita</th><th>Hoy</th></tr>
@@ -333,7 +336,7 @@
 <tr><td><strong>Asistente con IA en tu web</strong></td><td>Las mismas preguntas de siempre (horario, precios, cómo llegar), a cualquier hora</td><td>Funciona: es el de esta web. Para la tuya, a medida</td></tr>
 <tr><td><strong>Respuestas a reseñas</strong></td><td>Contestar cada opinión de Google con tu tono</td><td>Funciona: la IA escribe el borrador y tú das el visto bueno</td></tr>
 <tr><td><strong>Correos y presupuestos en borrador</strong></td><td>Escribir desde cero las mismas respuestas</td><td>A medida: la IA prepara, tú revisas y mandas</td></tr>
-<tr><td><strong>WhatsApp que contesta lo básico</strong></td><td>Contestar veinte veces el horario y los precios</td><td>A medida, con el asistente que ya trae WhatsApp Business</td></tr>
+<tr><td><strong>WhatsApp que contesta lo básico</strong></td><td>Contestar veinte veces el horario y los precios</td><td>A medida, con las respuestas rápidas de WhatsApp Business o con un asistente de IA</td></tr>
 <tr><td><strong>Teléfono que se atiende solo</strong></td><td>Las llamadas que no puedes coger</td><td>A medida, con una recepcionista con IA de las que ya existen</td></tr>
 <tr><td><strong>Papeleo</strong></td><td>Pasar facturas de gastos a una hoja para la gestoría</td><td>A medida</td></tr>
 </tbody>
@@ -357,7 +360,7 @@
 </div>
 
 <h2 id="cuanto">Cuánto cuesta un agente de IA</h2>
-<p>Depende de qué haga y de con qué herramienta, así que no te doy una cifra sin mirarlo: lo estudio y <strong>te digo el precio en 24 horas</strong>, y pagas al final, cuando funciona. Para que te hagas una idea de lo que pesa cada parte:</p>
+<p>Lo que ya está montado tiene precio cerrado: la presencia en Google y en las IAs, 120 € + IVA una vez, y la agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de qué haga y de con qué herramienta: lo estudio y <strong>te digo el precio en 24 horas</strong>, y pagas al final, cuando funciona. Para que te hagas una idea de lo que pesa cada parte:</p>
 <ul>
 <li><strong>El modelo de IA.</strong> El asistente de esta web usa la capa gratis de Cloudflare, con un tope de mensajes al día; para la mayoría de negocios pequeños llega de sobra.</li>
 <li><strong>Las herramientas de terceros.</strong> Una recepcionista telefónica con IA cuesta, según los propios proveedores, entre unos 29 y 99 € al mes con los minutos incluidos (lo pagas tú, a ellos). El asistente de WhatsApp Business, Meta lo cobra por uso.</li>
@@ -394,7 +397,7 @@
 </details>
 <details>
 <summary>¿Cuánto cuesta un agente de IA?</summary>
-<p>Depende de lo que haga y de con qué herramienta. Lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona.</p>
+<p>Lo ya montado tiene precio cerrado: presencia en Google y en las IAs, 120 € + IVA una vez; agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de lo que haga y de con qué herramienta: lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona.</p>
 </details>
 <details>
 <summary>¿Puedo probar uno antes?</summary>
@@ -431,13 +434,16 @@
 </style>
 <h2 id="rel-t" class="rel__h">Sigue leyendo</h2>
 <ul class="rel__grid">
-<li><a href="como-funciona-oi-studio-agentes-ia.html"><span class="rel__k">Automatizaciones</span><b>Cómo funciona OI Studio con 36 agentes de IA</b><span>Mi estudio funciona con 36 agentes de IA en 11 departamentos. Qué hace cada uno, qué decido yo, qué ha fallado…</span></a></li>
+<li><a href="como-funciona-oi-studio-agentes-ia.html"><span class="rel__k">Automatizaciones</span><b>Cómo funciona OI Studio con 44 agentes de IA</b><span>Mi estudio funciona con 44 agentes de IA en 12 departamentos. Qué hace cada uno, qué decido yo, qué ha fallado…</span></a></li>
 <li><a href="ia-para-negocios-gipuzkoa.html"><span class="rel__k">Automatizaciones</span><b>IA y automatización para negocios pequeños en Gipuzkoa</b><span>IA y automatización para negocios pequeños de Gipuzkoa: Google y las IAs, reseñas respondidas y reservas. Qué…</span></a></li>
 <li><a href="inteligencia-artificial-negocio-pequeno.html"><span class="rel__k">Automatizaciones</span><b>Inteligencia artificial en un negocio pequeño: qué funciona</b><span>Para qué sirve hoy la inteligencia artificial en un negocio pequeño, para qué no, qué exige la ley si hablas…</span></a></li>
 </ul>
 </div>
 </section>
 <!-- RELACIONADOS:fin -->
+
+</main>
+
 <footer class="footer">
 <div class="container">
 <div class="footer__grid">
@@ -476,6 +482,8 @@
 <li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
 <li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
 <li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
 <li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
 </ul>
 </details>
@@ -489,6 +497,8 @@
 <li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
 <li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
 <li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
 </ul>
 </details>
 <details class="foot-g">
@@ -518,12 +528,12 @@
 <div class="footer__mark" aria-hidden="true">OI STUDIO</div>
 </footer>
 
-<script src="assets/i18n.js?v=59"></script>
-<script src="assets/main.js?v=21"></script>
-<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20leido%20un%20articulo%20de%20vuestra%20web%20y%20quiero%20mas%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<script src="assets/i18n.js?v=61"></script>
+<script src="assets/main.js?v=22"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>
-<script src="/assets/analitica.js?v=1" defer></script>
+<script src="/assets/analitica.js?v=2" defer></script>
 <script type="module" src="/assets/globo-ia.js?v=1"></script>
 <script src="/assets/js/oi-asistente.js?v=1" data-api="https://oi-asistente.oi-studio-web.workers.dev" data-negocio="oiwebstudio" data-boton="no" defer></script>
 </body>

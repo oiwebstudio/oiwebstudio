@@ -1,0 +1,2 @@
+marco_aldia2	«Weba egunean»: zaindu zure webgunea
+marco_aldia3	Web egunean: zaindu zure webgunea (zerbitzuaren izena, Web egunean, ez da itzultzen)

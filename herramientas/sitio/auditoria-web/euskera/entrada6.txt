@@ -1,0 +1,3 @@
+z_precio_a	Precio cerrado desde 420 € + IVA, propuesta en 48 h.
+z_precio_b	Precio cerrado desde 420 € + IVA y propuesta en 48 horas.
+z_precio_c	El precio es cerrado, desde 420 € más IVA, y la propuesta llega en 48 horas.

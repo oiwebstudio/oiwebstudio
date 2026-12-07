@@ -128,7 +128,7 @@
     var fuera = (movil && T > 6.4) ? (T - 6.4) * 1.6 : 0;      // en el móvil las palabras son más anchas que la pantalla: se empujan hasta fuera
     A.style.transform = 'translate3d(' + ((val('aX', T) + fuera) * W) + 'px,' + yT(val('aY', T)) + 'px,0)';
     B.style.transform = 'translate3d(' + ((val('bX', T) - fuera) * W) + 'px,' + yT(val('bY', T)) + 'px,0)';
-    cap.style.transform = 'translate3d(0,' + yT(val('cY', T)) + 'px,0)';
+    cap.style.transform = 'translate3d(0,' + (yT(val('cY', T)) - (movil ? 11 : 0)) + 'px,0)';
     cap.style.opacity = val('cO', T);
 
     var vivo = T > 1.3 && T < 8.2;

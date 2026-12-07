@@ -14,7 +14,8 @@ const WEB = path.resolve("web");
 const base = fs.readFileSync(path.join(WEB, "cuanto-tarda-hacer-pagina-web.html"), "utf8");
 const trozo = (a, b) => { const i = base.indexOf(a), j = base.indexOf(b, i); if (i < 0 || j < 0) throw new Error("carcasa: " + a.slice(0, 30)); return base.slice(i, j); };
 const estilos = trozo("<style>", "</style>") + "</style>";
-const nav = trozo('<div class="nav-wrap">', '<div class="container">\n<header class="art-hero">');
+/* El contenido va dentro de <main> (auditoría 7/12/2026, B03-12): se quita de la carcasa y se abre aquí; pagina() lo cierra antes del pie. */
+const nav = trozo('<div class="nav-wrap">', '<div class="container">\n<header class="art-hero">').replace(/<main>\s*/, "").replace(/\s*$/, "\n\n") + "<main>\n\n";
 const pie = trozo('<footer class="footer">', '<script src="assets/i18n.js');
 const wa = trozo('<a class="wa-float"', "</body>");
 const fuentes = trozo('<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>', '<link rel="stylesheet" href="assets/styles.css');
@@ -43,7 +44,10 @@ export const figura = (img, url, alt, cap) => `<figure>
 </div>
 <figcaption>${cap}</figcaption>
 </figure>`;
-export const tabla = (cab, filas) => `<div class="tbl-wrap">
+/* Tabla con scroll lateral en el móvil: se recorre con teclado y se llama «Tabla: cabeceras» (o el nombre que se le pase),
+   para que dos tablas de una página no se llamen igual (auditoría 7/12/2026, B11-03). */
+const nombreTabla = (cab) => { const t = cab.map((c) => String(c).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim()).filter(Boolean); return t.length ? "Tabla: " + t.join(", ") : "Tabla"; };
+export const tabla = (cab, filas, etiqueta) => `<div class="tbl-wrap" tabindex="0" role="region" aria-label="${(etiqueta || nombreTabla(cab)).replace(/&/g, "&amp;").replace(/"/g, "&quot;")}">
 <table class="tbl">
 <thead>
 <tr>${cab.map((c) => `<th>${c}</th>`).join("")}</tr>
@@ -95,7 +99,7 @@ export function pagina(a) {
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
-${fuentes}<link rel="stylesheet" href="assets/styles.css?v=32"/>
+${fuentes}<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\\.)oiwebstudio\\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 ${estilos}
 <script type="application/ld+json">
@@ -129,8 +133,10 @@ ${a.faq.map(([q, r]) => `<details>\n<summary>${q}</summary>\n<p>${r}</p>\n</deta
 </article>
 </div>
 
-${pie}<script src="assets/i18n.js?v=59"></script>
-<script src="assets/main.js?v=21"></script>
+</main>
+
+${pie}<script src="assets/i18n.js?v=61"></script>
+<script src="assets/main.js?v=22"></script>
 ${wa}</body>
 </html>
 `;
@@ -142,7 +148,7 @@ export const ARTICULOS = [
   slug: "pagina-web-para-autonomos",
   title: "Página web para autónomos: qué necesitas y cuánto cuesta",
   headline: "Página web para autónomos: qué necesitas, qué incluir y cuánto cuesta",
-  desc: "Qué debe tener la web de un autónomo, cuándo compensa una landing y cuándo una web completa, qué datos legales incluir y cuánto cuesta en 2026.",
+  desc: "Qué debe tener la web de un autónomo, landing o web completa, qué datos legales incluir y cuánto cuesta: desde 420 € + IVA, precio cerrado.",
   ogdesc: "Lo mínimo que tiene que tener la web de un autónomo, qué incluir por ley y cuánto cuesta hacerla bien.",
   keywords: "página web para autónomos, web para autónomos, crear página web autónomo, cuánto cuesta una web para autónomos, landing autónomo, web negocio local",
   crumb: "Web para autónomos",
@@ -151,7 +157,7 @@ export const ARTICULOS = [
   img: "maila-desk", min: 7,
   cuerpo: `
 <h2 id="necesita">¿Necesita web un autónomo?</h2>
-<p>Depende de cómo te llegan los clientes. Si todo lo que haces te viene por recomendación y no quieres crecer, puedes funcionar sin web. Pero hasta el cliente recomendado <strong>te busca en Google antes de llamarte</strong>: quiere ver que existes, que el teléfono es el tuyo y que hay trabajos o reseñas que lo respalden.</p>
+<p>Depende de cómo te llegan los clientes. Si todo lo que haces te viene por recomendación y no quieres crecer, puedes funcionar sin web. Pero hasta el cliente recomendado <strong>te busca en Google antes de llamarte</strong>: quiere ver que existes, que el teléfono es el tuyo y que hay trabajos o reseñas que lo respalden. Si hoy solo tienes Instagram, en <a href="pagina-web-o-solo-instagram.html">página web o solo Instagram</a> está lo que te falta.</p>
 <p>Donde más se nota es en los oficios y servicios locales: fontanería, electricidad, reformas, fisioterapia, estética, fotografía, asesoría, clases particulares. El cliente nuevo busca «lo que haces + su ciudad», mira tres opciones y llama a la que parece más seria y más fácil de contactar.</p>
 
 <h2 id="minimo">Lo mínimo que debe tener</h2>
@@ -175,13 +181,12 @@ ${tabla(["Opción", "Cuándo encaja", "Desde"], [
 ])}
 <p>Para la mayoría de autónomos que empiezan, una landing bien hecha es suficiente. Se puede ampliar más adelante cuando haya algo que contar. Hay una guía entera sobre <a href="landing-page-o-web-completa.html">cuándo elegir cada una</a>.</p>
 
-${figura("maila-desk", "maila · muestra", "Muestra de web de un carpintero de escaleras a medida", "Un oficio o servicio local: lo que haces, dónde, cómo contactar y trabajos reales a la vista.")}
+${figura("maila-desk", "maila · muestra", "Muestra de web de un carpintero de escaleras a medida", "Un oficio o servicio local: lo que haces, dónde, cómo contactar y los trabajos a la vista.")}
 
 <h2 id="coste">Cuánto cuesta y qué más se paga</h2>
 <ul class="check">
-<li><strong>La web.</strong> Un pago único: desde 420 € una web de una página y desde 540 € una web con secciones, más IVA, con el <a href="precios.html">precio cerrado por escrito</a>. Aparte va la cuota de 28 €/mes del alojamiento y el mantenimiento, que es obligatoria con cualquier web.</li>
-<li><strong>Dominio y alojamiento.</strong> El primer año van incluidos; después son unos 20 € al año si solo quieres mantenerlos.</li>
-<li><strong>Mantenimiento.</strong> Opcional: 28 € al mes, con hasta tres cambios al mes, si prefieres que te encargues de cambios y actualizaciones a otra persona.</li>
+<li><strong>La web.</strong> Un pago único: desde 420 € una web de una página y desde 540 € una web con secciones, más IVA, con el <a href="precios.html">precio cerrado por escrito</a>. Aparte va la cuota mensual del alojamiento y el mantenimiento, que es obligatoria con cualquier web nueva.</li>
+<li><strong>Cuota.</strong> 28 € al mes (40 € con tienda online), sin permanencia: dominio y alojamiento, copias de seguridad y hasta tres cambios al mes.</li>
 <li><strong>Tu tiempo.</strong> Reunir fotos y contar qué haces. Es lo que más se subestima y lo que más se nota en el resultado.</li>
 </ul>
 <p>Más detalle, partida por partida, en la <a href="precio-diseno-web-profesional.html">guía de precios de una web profesional</a> y en <a href="cuanto-cuesta-mantener-una-web-al-ano.html">cuánto cuesta mantenerla al año</a>.</p>
@@ -197,7 +202,7 @@ ${consejo("Antes de pagar por una web, escribe en un papel qué le preguntan sie
 ${cta("¿Tienes un servicio y quieres que te encuentren?", "Cuéntame qué haces y dónde, y en 48 horas tienes una propuesta con el precio cerrado. Funciona igual a distancia que en persona.", "Solicitar presupuesto")}
 `,
   faq: [
-    ["¿Cuánto cuesta una página web para un autónomo?", "Una web de una página cuesta desde 420 € + IVA y una web con secciones, de varias páginas, desde 540 € + IVA, con el precio cerrado por escrito; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia)."],
+    ["¿Cuánto cuesta una página web para un autónomo?", "Una web de una página cuesta desde 420 € + IVA y una web con secciones, de varias páginas, desde 540 € + IVA, con el precio cerrado por escrito; después, la cuota de 28 €/mes que lleva cada web (40 €/mes con tienda online): alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia."],
     ["¿Puedo hacerla yo mismo?", "Sí, con un constructor de webs se puede. Cuesta tiempo, y lo habitual es que quede genérica, lenta en el móvil y sin planteamiento para aparecer en Google. Si tu hora vale dinero, suele compensar encargarla."],
     ["¿Qué datos legales tiene que llevar?", "Datos identificativos del titular (nombre, domicilio, NIF, contacto), política de privacidad si hay formularios y aviso de cookies si usas analítica o publicidad. Lo concreto conviene validarlo con tu gestor."],
     ["¿Trabajas con autónomos de fuera de Gipuzkoa?", "Sí. El estudio está en Tolosa, pero el proceso funciona a distancia, con videollamada, WhatsApp y un enlace privado para revisar la web. El precio es el mismo."],
@@ -239,7 +244,7 @@ ${tabla(["Tu situación", "Lo que suele funcionar", "Por qué"], [
 </ul>
 <p>Una landing bien hecha tiene lo esencial: qué haces y dónde, fotos reales, reseñas, precios orientativos si se pueden dar, horario, mapa y un botón de contacto visible en el móvil.</p>
 
-${figura("ahamen-desk", "ahamen · muestra", "Muestra de web de taberna de pintxos en Tolosaldea, con carta, horario y ubicación", "Un negocio de local con carta, horario y ubicación puede funcionar con una página o con pocas.")}
+${figura("ahamen-desk", "ahamen · muestra", "Muestra de web de taberna de pintxos en Tolosaldea, con carta, horario y ubicación", "Un negocio con local, carta, horario y ubicación puede funcionar con una página o con pocas.")}
 
 <h2 id="completa">Cuándo hace falta una web completa</h2>
 <ul class="check">
@@ -254,9 +259,9 @@ ${figura("ahamen-desk", "ahamen · muestra", "Muestra de web de taberna de pintx
 
 <h2 id="precio">Cuánto cuesta cada una</h2>
 ${tabla(["Opción", "Precio", "Incluye"], [
-  ["Landing", "Desde 420 € + IVA", "Una página a medida, adaptada a móvil, formulario de contacto, botón de WhatsApp y dominio y hosting el primer año"],
+  ["Landing", "Desde 420 € + IVA", "Una página a medida, adaptada a móvil, formulario de contacto, botón de WhatsApp; dominio y alojamiento dentro de la cuota de 28 €/mes que lleva cada web"],
   ["Web de negocio", "Desde 540 € + IVA", "Varias páginas, todo lo de la landing y más contenido"],
-  ["Tienda online", "Desde 880 € + IVA", "Todo lo anterior, hasta 50 productos cargados, pago con tarjeta y Bizum"],
+  ["Tienda online", "Desde 880 € + IVA", "Todo lo anterior, hasta 50 productos cargados, pago con tarjeta y Bizum; cuota de 40 €/mes"],
 ])}
 <p>Se puede empezar por una landing y ampliar más adelante cuando haya algo más que contar. Todo está en la <a href="precios.html">página de precios</a>.</p>
 
@@ -315,7 +320,7 @@ ${cta("¿No sabes cuál te conviene?", "Cuéntame tu negocio y te digo, sin comp
 <p>El dominio es la dirección (por ejemplo <code>minegocio.com</code>). Mejor corto, fácil de decir por teléfono y <strong>registrado a tu nombre</strong>, no al de quien te hace la web: así la web es tuya si algún día cambias de proveedor. Si tu negocio es local, un .com o un .es funcionan igual de bien.</p>
 
 <h2 id="hosting">4. Contrata el alojamiento</h2>
-<p>El alojamiento (hosting) es donde vive la web. Para un negocio local no hace falta nada grande: lo que importa es que sea rápido, tenga <strong>https</strong> (el candado) y copias de seguridad. Una web estática o ligera cuesta muy poco y carga en menos de dos segundos.</p>
+<p>El alojamiento (hosting) es donde vive la web. Para un negocio local no hace falta nada grande: lo que importa es que sea rápido, tenga <strong>https</strong> (el candado) y copias de seguridad. Una web ligera sale barata de alojar y carga rápido en el móvil.</p>
 
 <h2 id="estructura">5. Decide la estructura</h2>
 <p>Una landing de una página o una web con varias, según lo que tengas que contar. Hay una guía sobre <a href="landing-page-o-web-completa.html">cuándo elegir cada una</a>. Si dudas, empieza por lo mínimo: portada con lo esencial, servicios, quién eres, contacto y mapa.</p>
@@ -334,7 +339,7 @@ ${figura("errotatxo-desk", "errotatxo.com · caso real", "Web de la panadería E
 </ul>
 <p>Los tres, comparados con más detalle: <a href="wordpress-wix-o-web-a-medida.html">WordPress, Wix o web a medida</a>.</p>
 
-<p>Aquí está el gran dilema: hacerlo tú con un constructor o encargarlo. Compara con honestidad:</p>
+<p>La duda de fondo: hacerla tú con un constructor o encargarla. Así se comparan:</p>
 ${tabla(["", "La haces tú", "La encargas"], [
   ["Coste de entrada", "Bajo (suscripción mensual)", "Un pago único desde 420 € + IVA, al publicar"],
   ["Tiempo tuyo", "Muchas horas, y aprender la herramienta", "Una conversación y reunir material"],
@@ -354,7 +359,7 @@ ${tabla(["", "La haces tú", "La encargas"], [
 <h2 id="mantener">8. Mantenla viva</h2>
 <p>Una web no se queda hecha para siempre: cambian horarios, precios, fotos y servicios. Revisa una vez al trimestre que todo siga bien y actualiza lo que haya cambiado. Si prefieres no ocuparte, el mantenimiento se puede encargar; la <a href="cuanto-cuesta-mantener-una-web-al-ano.html">guía de costes de mantenimiento</a> explica cuánto suele costar.</p>
 
-${consejo("El error más común no es técnico: es publicar la web y no volver a mirarla. Con un horario antiguo o una foto de hace diez años pierdes más clientes de los que ganas con la web.")}
+${consejo("El error más común no es técnico: es publicar la web y no volver a mirarla. Con un horario antiguo o una foto de hace diez años pierdes clientes que ya te habían encontrado.")}
 
 ${cta("¿Prefieres que te la haga yo?", "Cuéntame tu negocio y en 48 horas tienes una propuesta con el precio cerrado. Funciona igual a distancia que en persona.", "Solicitar presupuesto")}
 `,

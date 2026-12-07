@@ -1,0 +1,14 @@
+v_hero1	Para negocios de Tolosa, Tolosaldea, Donostia y el resto de Gipuzkoa hago webs a medida, automatizaciones con inteligencia artificial y marca, en castellano y euskera.
+v_hero2	Para negocios de Tolosa, Tolosaldea, Donostia y el resto de Gipuzkoa hago webs a medida, automatizaciones con IA y también la marca, en castellano y euskera.
+v_sob2	Decidí especializarme en webs bonitas y rápidas, que ayuden a esos negocios a generar confianza y atraer clientes de forma sencilla, y también en las automatizaciones con IA y en el branding que las acompañan.
+v_desde1	Desde, más IVA, precio cerrado
+v_desde2	Precio mínimo cerrado, más IVA
+v_irun1	Irun tiene una particularidad que comparten pocos sitios de Gipuzkoa.
+v_irun3	Una versión en francés llega a ese público.
+v_mira	La de 2026 cerró el 30 de octubre; mírala otra vez el año que viene.
+v_mira2	La de 2026 fue del 15 de abril al 27 de mayo; mírala otra vez el año que viene.
+v_irun_ay	Se convoca cada año: hasta el 75 % si la web queda solo en euskera (máximo 1.000 €) y el 50 % si es bilingüe (máximo 600 €).
+v_zar_ay	Se convoca cada año: el 50 % si la web está solo en euskera (hasta 450 €) o el 40 % si se abre siempre en euskera y ofrece otros idiomas (hasta 360 €).
+v_aldia	Con el servicio Web al día te la pongo al día sin rehacerla (120 € + IVA, una vez) y la cuido cada mes por 28 €/mes + IVA (primer año a precio fijo con compromiso de 12 meses; después, mes a mes y sin permanencia).
+v_aldia2	Vale para Wix, Squarespace, WordPress o la que te hizo otro.
+v_agencias	Aquí hay agencias de sobra.

@@ -36,6 +36,7 @@
   var lineas = $("c-lineas"), total = $("c-total"), mes = $("c-mes"), aparte = $("c-aparte"), dominio = $("c-dominio");
   var wa = $("c-wa"), cant = $("c-cant"), num = $("c-num"), pMant = $("c-p-mant"), flota = $("c-flota");
   var notas = { ninguna: $("c-nota-ninguna"), mant: $("c-nota-mant"), presencia: $("c-nota-presencia") };
+  var dominioBase = dominio.textContent;
 
   var fila = function (izq, der) {
     var d = document.createElement("div");
@@ -108,6 +109,7 @@
     aparte.hidden = !porPresupuestar.length;
     aparte.textContent = porPresupuestar.length ? rellenar(txt("aparte"), { cosas: porPresupuestar.join(", ") }) : "";
     dominio.hidden = !t.web;
+    dominio.textContent = dominioBase.replace("28", precioMant);
 
     var texto = rellenar(txt("wa"), {
       lineas: partes.join(", "),

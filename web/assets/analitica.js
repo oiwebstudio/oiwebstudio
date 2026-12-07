@@ -42,7 +42,17 @@
 
   var aviso = null;
   var cerrar = function () { if (aviso) { aviso.remove(); aviso = null; } };
-  var elegir = function (v) { guardar(v); cerrar(); if (v === 'si') cargarGoogle(); };
+  var retirar = function () {
+    window['ga-disable-' + ID] = true;
+    var base = location.hostname.replace(/^www./, '');
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (n === '_ga' || n === '_gid' || n.indexOf('_ga_') === 0) {
+        ['', ';domain=' + base, ';domain=.' + base].forEach(function (d) { document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d; });
+      }
+    });
+  };
+  var elegir = function (v) { guardar(v); cerrar(); if (v === 'si') cargarGoogle(); else retirar(); };
 
   var estilo = function () {
     if (document.getElementById('oi-cookies-css')) return;

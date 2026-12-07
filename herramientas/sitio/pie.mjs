@@ -39,6 +39,8 @@ const GUIAS = [
   ["seo-local-tolosa-google-maps.html", "SEO local y Google Maps"],
   ["google-business-profile-guia.html", "Guía de Google Business Profile"],
   ["ayudas-subvenciones-pagina-web-gipuzkoa.html", "Ayudas para tu web en Gipuzkoa"],
+  ["diseno-web-profesional-que-incluye.html", "Diseño web profesional: qué incluye"],
+  ["web-bilingue-euskera-castellano.html", "Página web en euskera y castellano"],
 ];
 
 const I = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -93,6 +95,8 @@ ${grupo("foot_servicios", "Servicios", [
   li("diseno-grafico-gipuzkoa.html", "Diseño gráfico y catálogos", "ft_graf"),
   li("carteleria-rotulacion-gipuzkoa.html", "Cartelería y rotulación", "ft_rotu"),
   li("dominio-alojamiento-correo-profesional.html", "Dominio, alojamiento y correo", "ft_dom"),
+  li("revision-web-gratis.html", "Revisión gratis de tu web"),
+  li("mantenimiento-web-al-dia.html", "Web al día: cuidar tu web"),
   li("servicios.html", "Todos los servicios", "ft_todos"),
 ].join("\n"))}
 ${grupo("foot_guias", "Guías", GUIAS.map(([h, t]) => li(h, t)).join("\n"))}

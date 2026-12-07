@@ -9,6 +9,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { MARCO_EU } from "./euskera-zonas.mjs";
 
 const WEB = path.resolve("web");
 const i18n = fs.readFileSync(path.join(WEB, "assets/i18n.js"), "utf8");
@@ -29,7 +30,18 @@ for (const f of sueltas) {
     .replace(/href="eu\/(?!(?:index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding)\.html)([^"]*)"/g, 'href="$1"')
     .replace(/(<([a-z0-9]+)\b[^>]*\bdata-t="([a-z_0-9]+)"[^>]*>)([\s\S]*?)(<\/\2>)/g, (m, open, tag, k, inner, close) => (DICT[k] != null ? open + DICT[k] + close : m))
     .replace(CON_EU, (m, p, hash = "") => `href="eu/${p}.html${hash}"`);
-  h = traducir(h.slice(0, ini)) + h.slice(ini, pie) + traducir(h.slice(pie));
+  /* 7/12/2026 (revisión de la auditoría): los enlaces del pie sin data-t (guías, revisión gratis, web al día) van en euskera
+     con los mismos pares de Itzultzaile que usan las páginas de web/eu/ (MARCO_EU de euskera-zonas.mjs). */
+  const PIE_EU = new Map(MARCO_EU);
+  const pieEu = (s) => s.replace(/(<a\b[^>]*>)([^<]+)(<\/a>)/g, (m, a, t, c) => (!/\bdata-t=/.test(a) && PIE_EU.has(t) ? a + PIE_EU.get(t) + c : m));
+  h = traducir(h.slice(0, ini)) + h.slice(ini, pie) + pieEu(traducir(h.slice(pie)));
+  /* 7/12/2026 (auditoría B11-06, B11-07): la entrada «IA» del menú y del pie lleva a la página de IA en euskera, las etiquetas
+     aria-label van en euskera (las mismas de web/eu/index.html) y el WhatsApp precargado en euskera (Itzultzaile Neuronala). */
+  h = h.replace(/href="(?:eu\/)?ia-para-negocios-gipuzkoa\.html"(?=[^>]*data-t="(?:nav_ia|ft_ia)")/g, 'href="adimen-artifiziala-negozioentzat-gipuzkoa.html"')
+    .replaceAll('aria-label="Abrir menú"', 'aria-label="Ireki menua"')
+    .replaceAll('aria-label="Escribir por WhatsApp"', 'aria-label="Idatzi WhatsApp bidez"')
+    .replaceAll('aria-label="Llamar al 611 49 74 09"', 'aria-label="Deitu 611 49 74 09 zenbakira"')
+    .replace(/(<a class="wa-float" href=")[^"]*"/, `$1https://wa.me/34611497409?text=${encodeURIComponent("Kaixo, zure webguneko artikulu bat irakurri dut eta informazio gehiago nahi dut.")}"`);
   if (h !== antes) fs.writeFileSync(abs, h);
   console.log(f, h !== antes ? "traducida" : "sin cambios");
 }

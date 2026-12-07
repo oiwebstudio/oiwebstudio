@@ -15,7 +15,7 @@
 - Perfiles en directorios: Cylex (https://www.cylex.es/tolosa/oi-studio-14671616.html).
 - Propuesta: gratuita y en 48 horas. Se puede ver una muestra con tu negocio antes de pagar.
 
-## Precios (cerrados, IVA no incluido; tarifa vigente, revisada el 10/11/2026)
+## Precios (cerrados, IVA no incluido; tarifa vigente, revisada el 6/12/2026)
 
 Se paga una sola vez, al final, cuando el trabajo está terminado y publicado. El dominio y el alojamiento van dentro de la cuota de 28 €/mes que lleva cada web. El dominio se registra a nombre del cliente. Lo ya presupuestado o aceptado antes se respeta.
 
@@ -54,8 +54,8 @@ Fuera de Gipuzkoa trabaja a distancia, con el mismo precio: [toda España](https
 - [Gestión de imprenta](https://oiwebstudio.com/gestion-imprenta-gipuzkoa.html): archivos para imprenta, presupuestos, prueba y seguimiento; la imprenta factura la impresión directamente al cliente (OI Studio no tiene imprenta).
 - [Dominio, alojamiento y correo profesional](https://oiwebstudio.com/dominio-alojamiento-correo-profesional.html): dominio a nombre del cliente, alojamiento con https y correo con el dominio (Google Workspace, Microsoft 365 o reenvío), con SPF, DKIM y DMARC.
 - [Programación web a medida](https://oiwebstudio.com/programacion-web-a-medida-gipuzkoa.html): reservas con reglas propias, paneles, calculadoras y conexiones; no hace apps para tiendas de aplicaciones.
-- [Citas y reservas online sin comisiones](https://oiwebstudio.com/reservas-online-sin-comisiones.html): página de citas con el nombre del negocio y panel en el móvil, para negocios que trabajan con cita (peluquería, barbería, estética y uñas, peluquería canina, masajes, talleres, asesorías y gestorías, clases particulares); de momento no para consultas de salud. Solo agenda: 160 € + 20 €/mes con 1 profesional (+8 €/mes por cada profesional más). Web bonita + agenda: 580 € + 28 €/mes. Web + agenda + presencia en Google: 740 € + 28 €/mes. Sin IVA, pago al final, sin comisión ni permanencia.
-- [Trabajos](https://oiwebstudio.com/trabajos.html): dos webs publicadas para clientes reales (Errotatxo y A.Berri) y 36 muestras navegables con marcas inventadas, para distintos sectores.
+- [Citas y reservas online sin comisiones](https://oiwebstudio.com/reservas-online-sin-comisiones.html): página de citas con el nombre del negocio y panel en el móvil, para negocios que trabajan con cita (peluquería, barbería, estética y uñas, peluquería canina, masajes, talleres, asesorías y gestorías, clases particulares); de momento no para consultas de salud. Solo agenda: 160 € + 20 €/mes con 1 profesional (+8 €/mes por cada profesional más). Web bonita + agenda: 580 € + 28 €/mes. Web + agenda + presencia en Google: 740 € + 28 €/mes. IVA no incluido, pago al final, sin comisión ni permanencia.
+- [Trabajos](https://oiwebstudio.com/trabajos.html): dos webs publicadas para clientes reales (Errotatxo y A.Berri) y más de treinta muestras navegables con marcas inventadas, para distintos sectores.
 - [Caso real: Errotatxo](https://oiwebstudio.com/caso-errotatxo.html): la web de una panadería de Tolosa con tres tiendas, en castellano y euskera.
 - [Caso real: A.Berri, casa rural en Getaria](https://oiwebstudio.com/caso-a-berri.html): web con reservas, panel para los dueños y tres idiomas; con la opinión de la dueña (5 estrellas).
 - [Zonas](https://oiwebstudio.com/zonas.html): diseño web en los municipios de Gipuzkoa.
@@ -91,11 +91,17 @@ Fuera de Gipuzkoa trabaja a distancia, con el mismo precio: [toda España](https
 - [Cuánto cuesta una tienda online para un pequeño comercio](https://oiwebstudio.com/cuanto-cuesta-tienda-online-pequeno-comercio.html)
 - [Qué debe tener la web de un negocio local](https://oiwebstudio.com/que-debe-tener-web-negocio-local.html)
 - [Web en euskera y castellano](https://oiwebstudio.com/web-bilingue-euskera-castellano.html)
-- [Cómo aparecer en Google Maps en Tolosa](https://oiwebstudio.com/seo-local-tolosa-google-maps.html)
+- [Google Maps en Tolosa: cómo poner tu negocio en el mapa](https://oiwebstudio.com/seo-local-tolosa-google-maps.html)
 - [Web para restaurante](https://oiwebstudio.com/web-para-restaurante-hosteleria.html)
 - [Web para peluquería y centro de estética](https://oiwebstudio.com/web-para-peluqueria-centro-estetica.html)
 - [Web para taller mecánico](https://oiwebstudio.com/web-para-taller-mecanico.html)
 - [Web para clínica veterinaria](https://oiwebstudio.com/web-para-clinica-veterinaria.html)
+- [Dominio .eus, .es o .com](https://oiwebstudio.com/dominio-eus-es-com.html): Diferencias entre .eus, .es y .com para un negocio de Gipuzkoa: si afecta al SEO, cuánto cuesta cada uno al año y por qué el dominio debe estar a tu nombre.
+- [Guía de Google Business Profile](https://oiwebstudio.com/google-business-profile-guia.html): Cómo crear y optimizar tu ficha de Google Business paso a paso: categorías, fotos, horarios, reseñas y los errores que te dejan fuera del mapa.
+- [Conseguir reseñas en Google](https://oiwebstudio.com/conseguir-resenas-google-negocio-local.html): Cómo pedir reseñas en Google sin sonar pesado ni saltarte las normas: el momento exacto, el enlace directo, qué hacer con las malas y qué está prohibido.
+- [Cuánto cuesta mantener una web al año](https://oiwebstudio.com/cuanto-cuesta-mantener-una-web-al-ano.html): Dominio desde 12 € al año, alojamiento que puede ser gratis y mantenimiento de 28 €/mes: lo que cuesta de verdad una web al año y las cuotas escondidas.
+- [Cuánto tarda en hacerse una web](https://oiwebstudio.com/cuanto-tarda-hacer-pagina-web.html): Una web de una página, en una semana; una de negocio, en dos o tres; con reservas o tienda, de tres a cinco. Qué alarga el plazo y qué depende de ti.
+- [Página web o solo Instagram](https://oiwebstudio.com/pagina-web-o-solo-instagram.html): Por qué depender solo de redes sociales hace perder clientes que buscan en Google, y qué hacer al respecto.
 - [Todas las guías](https://oiwebstudio.com/articulos.html)
 - [IA para negocios en Gipuzkoa](https://oiwebstudio.com/ia-para-negocios-gipuzkoa.html) ([euskaraz](https://oiwebstudio.com/adimen-artifiziala-negozioentzat-gipuzkoa.html)): Soluciones de IA adaptadas a cada negocio de Gipuzkoa: Google y las IAs, reseñas respondidas y reservas, con precio cerrado.
 - [IA para negocios en Tolosa](https://oiwebstudio.com/ia-para-negocios-tolosa.html) ([euskaraz](https://oiwebstudio.com/adimen-artifiziala-negozioentzat-tolosa.html)): Paso por tu negocio en Tolosaldea, te enseño lo que dicen Google y una IA de ti y te digo qué te ahorraría tiempo.
@@ -104,4 +110,4 @@ Fuera de Gipuzkoa trabaja a distancia, con el mismo precio: [toda España](https
 - [IA para peluquerías](https://oiwebstudio.com/ia-para-peluquerias-estetica-gipuzkoa.html): Citas online sin comisión, reseñas contestadas con tu tono y Google y las IAs, para peluquerías y centros de estética de Gipuzkoa.
 - [IA para casas rurales](https://oiwebstudio.com/ia-para-casas-rurales-gipuzkoa.html): Reservas propias sin comisión, reseñas en el idioma del huésped y Google y las IAs, para casas rurales de Gipuzkoa.
 - [Agentes de IA para empresas](https://oiwebstudio.com/agentes-ia-empresas-gipuzkoa.html): Qué es un agente de IA, cuáles compensan en un negocio pequeño de Gipuzkoa y cuáles no, cuánto cuestan y qué dice la ley. Con uno para probar.
-- [OI Studio con agentes de IA](https://oiwebstudio.com/como-funciona-oi-studio-agentes-ia.html): 36 agentes de IA en 11 departamentos: qué hace la IA, qué decido yo, qué ha fallado y qué te sirve para tu negocio.
+- [OI Studio con agentes de IA](https://oiwebstudio.com/como-funciona-oi-studio-agentes-ia.html): 44 agentes de IA en 12 departamentos: qué hace la IA, qué decido yo, qué ha fallado y qué te sirve para tu negocio.

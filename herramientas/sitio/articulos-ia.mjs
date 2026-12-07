@@ -32,7 +32,7 @@ const porQueResenas = `
 <p>Una respuesta a una reseña no es solo para quien la escribió. La lee también <strong>el próximo cliente</strong>, el que todavía no te conoce y está mirando tu ficha antes de decidir. Estas son las razones, con su fuente:</p>
 <ul class="check">
 <li><strong>Las reseñas cuentan para salir en Google.</strong> Según ${F_GOOGLE}, tener más reseñas y buenas valoraciones puede mejorar tu posición en las búsquedas locales, y contestarlas demuestra que valoras lo que te dicen tus clientes.</li>
-<li><strong>Contestar ayuda a subir la nota.</strong> Un estudio con miles de hoteles (Proserpio y Zervas, ${F_HBR}) vio que los que empezaron a responder subieron de media algo más de una décima de estrella, sin cambiar nada más. Los autores lo explican así: cuando el cliente ve que el dueño lee y contesta, se lo piensa más antes de dejar una queja sin fundamento.</li>
+<li><strong>Contestar ayuda a subir la nota.</strong> Un estudio de reseñas de hoteles en TripAdvisor (Proserpio y Zervas, ${F_HBR}) vio que los que empezaron a responder subieron de media algo más de una décima de estrella, sin cambiar nada más. Los autores lo explican así: cuando el cliente ve que el dueño lee y contesta, se lo piensa más antes de dejar una queja sin fundamento.</li>
 <li><strong>Una mala sin contestar se queda ahí años.</strong> Una respuesta tranquila, que no discute y ofrece hablarlo, convierte la queja en una prueba de que cuidas a la gente.</li>
 <li><strong>Es lo que leen las IAs.</strong> Cuando alguien pregunta a una IA con buscador «dónde comer» o «qué peluquería», lo que encuentra de ti es tu ficha: tu nota y tus opiniones. Cuanto mejor cuidada, mejor.</li>
 </ul>
@@ -50,7 +50,7 @@ ${ejemplos.map((e) => `<li>${e}</li>`).join("\n")}
 <p>Estas te las monto para tu caso: no son un programa ya hecho. Antes te digo si de verdad te compensa, se prueban contigo y no pagas nada hasta que funcionan. Si prefieres pensarlo antes por tu cuenta, en <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> repaso tarea por tarea cuáles compensan y cuáles no. Y si lo que te preguntas es si te hace falta algo que haga tareas solo, lo cuento en <a href="agentes-ia-empresas-gipuzkoa.html">agentes de IA para empresas en Gipuzkoa</a>.</p>`;
 
 const EJ = {
-  whatsapp: "<strong>Un WhatsApp que contesta lo de siempre</strong> (horario, precios, cómo reservar) con el asistente de IA que ya trae WhatsApp Business. Pasa a una persona lo que no sabe y avisa de que es una IA.",
+  whatsapp: "<strong>Un WhatsApp que contesta lo de siempre</strong> (horario, precios, cómo reservar) con las respuestas rápidas y el mensaje de ausencia de WhatsApp Business, o con un asistente de IA si de verdad te compensa. Si lleva IA, pasa a una persona lo que no sabe y avisa de que es una IA.",
   telefono: "<strong>Un teléfono que se atiende solo</strong> cuando no puedes cogerlo: toma el recado, da el horario y manda el enlace para reservar. Al empezar dice que es un asistente con IA.",
   presupuestos: "<strong>Presupuestos y correos en borrador</strong>: la IA prepara la respuesta con tus precios y tú la revisas y la mandas. Nunca sale nada solo.",
   facturas: "<strong>Facturas de gastos sin teclear</strong>: haces una foto y la IA pasa el proveedor, la base y el IVA a una hoja para tu gestoría.",
@@ -124,7 +124,7 @@ export const ARTICULOS_IA = [
   area: ["Gipuzkoa", "Tolosaldea", "Donostia / San Sebastián"],
   cuerpo: `
 <h2 id="que-funciona">Lo que ya funciona hoy</h2>
-<p>No vendo una IA que haga de todo. Vendo tres cosas que funcionan hoy, para negocios pequeños, cada una con su precio:</p>
+<p>No vendo una IA que haga de todo. Vendo cuatro cosas que funcionan hoy, para negocios pequeños, cada una con su precio:</p>
 ${tablaSoluciones([["<strong>Carta en idiomas</strong> (restaurantes)", "Tu carta en euskera, castellano, francés e inglés, en la web y en Google", "La IA traduce; el euskera pasa por Itzultzaile y lo reviso todo yo", "60 €, una vez. Los cambios de platos, dentro de la cuota"]])}
 <p>No te prometo ningún puesto en Google ni que una IA te nombre. Lo que sí hago es que tus datos estén bien y digan lo mismo en todas partes, que es lo que leen Google y las IAs.</p>
 ${avisoIA}
@@ -244,7 +244,7 @@ ${cta("Te enseño lo que dice una IA de tu negocio", "Por WhatsApp o por videoll
   cuerpo: `
 <h2 id="resenas">Reseñas contestadas, con tu tono</h2>
 <p>Cada opinión nueva en Google te llega con la respuesta ya escrita: corta, con el nombre de quien la dejó, en su idioma y sin frases de plantilla. Tú dices «vale» (o la cambias) y la publico.</p>
-${tabla(["Paso", "Quién"], [["Redacta el borrador", "La IA"], ["Lo revisa y lo ajusta a tu tono", "Yo"], ["Dice «vale»", "Tú"], ["Lo publica en tu ficha", "Yo"]])}
+${tabla(["Paso", "Quién"], [["Redacta el borrador", "La IA"], ["Lo revisa y lo ajusta a tu tono", "Yo"], ["Dice «vale»", "Tú"], ["Lo publica en tu ficha", "Yo"]], "Qué parte hace la IA")}
 <p>Las malas van aparte: borrador tranquilo, sin discutir, y te aviso para que lo hablemos antes. Va dentro de la cuota de 28 €/mes de tu web.</p>
 ${porQueResenas}
 
@@ -256,7 +256,7 @@ ${porQueResenas}
 <p>Le pregunto a una IA con buscador lo que preguntaría un cliente («¿dónde comer txuleta cerca de aquí?», «¿qué restaurante abre el lunes?») y lo comparo con tu ficha: horario, web, teléfono y si te nombra. Te lo enseño gratis; si quieres que lo arregle yo, es la presencia en Google: <strong>120 € + IVA</strong>, una vez, con la ficha completa, el QR de reseñas, Bing y Apple Maps.</p>
 
 <h2 id="reservas">Reservas de mesa, sin IA</h2>
-<p>Las reservas no llevan IA, y es a propósito: tu cliente elige día, hora y personas, y la petición te llega al móvil con todo escrito. Confirmas tú cuando puedes, sin coger el teléfono en pleno servicio y sin comisión por reserva. Pack restaurante (web con secciones, reservas y carta editable): <strong>740 € + 28 €/mes</strong>; si te basta una página, 580 € + 28 €/mes.</p>
+<p>Las reservas no llevan IA, y es a propósito: tu cliente elige día, hora y personas, y la petición te llega al móvil con todo escrito. Confirmas tú cuando puedes, sin coger el teléfono en pleno servicio y sin comisión por reserva. Pack restaurante (web con secciones, reservas y carta editable): <strong>740 € + 28 €/mes</strong>; si te basta una página, 580 € + 28 €/mes. Todo + IVA.</p>
 ${figura("hauspo-desk", "hauspo · muestra", "Muestra de web de restaurante HAUSPO Jatetxea, con reservas de mesa", "HAUSPO, una de mis muestras de restaurante. <a href=\"https://hauspo-reservas-demo.oi-studio-web.workers.dev/es/\" rel=\"noopener\">Prueba la demo de reservas</a> (restaurante inventado, con datos de ejemplo).")}
 ${avisoIA}
 ${aMedida([EJ.telefono, EJ.whatsapp, EJ.facturas])}
@@ -322,13 +322,13 @@ ${cta("Te enseño gratis qué dice una IA de tu peluquería", "Y si tu horario d
   keywords: "ia para casas rurales, reservas casa rural sin comision, responder reseñas casa rural, inteligencia artificial alojamiento rural, casa rural gipuzkoa reservas web",
   crumb: "IA para casas rurales",
   h1: "IA para casas rurales en Gipuzkoa",
-  lede: `${FRASE} En una casa rural se va mucho tiempo en lo mismo: cuadrar calendarios, contestar las mismas preguntas y responder opiniones en tres idiomas. Las reservas te las resuelvo sin IA; las respuestas, con IA y revisadas.`,
+  lede: `${FRASE} En una casa rural se va mucho tiempo en lo mismo: cuadrar calendarios, contestar las mismas preguntas y responder opiniones en varios idiomas. Las reservas te las resuelvo sin IA; las respuestas, con IA y revisadas.`,
   img: "aberri-desk", min: 5,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="reservas">Reservas propias, sin comisión y sin IA</h2>
 <p>Tu huésped ve las noches libres en tu web y te manda la solicitud; tú la aceptas desde el móvil. Puedes enlazar tus calendarios de las plataformas para no ofrecer una noche que ya está ocupada. No lleva IA: sigue tus precios y tus reglas.</p>
-<p>Es lo que tiene <a href="caso-a-berri.html">A.Berri</a>, una casa rural de Getaria con web y reservas hechas por mí (sin IA). Pack casa rural: <strong>740 € + 28 €/mes</strong>.</p>
+<p>Es lo que tiene <a href="caso-a-berri.html">A.Berri</a>, una casa rural de Getaria con web y reservas hechas por mí (sin IA). Pack casa rural: <strong>740 € + 28 €/mes</strong> + IVA.</p>
 ${figura("aberri-desk", "aberricasarural.com", "Web de la casa rural A.Berri de Getaria, con reservas propias", "A.Berri, en Getaria: web publicada, con reservas por solicitud y calendario.")}
 
 <h2 id="resenas">Reseñas en el idioma del huésped</h2>

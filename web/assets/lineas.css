@@ -151,6 +151,7 @@ html.js:not(.js-l3) .rm ~ .rm{display:none;}
 .pz-res h3{font-size:20px;margin:0 0 8px;}
 .pz-res p{margin:0 0 12px;font-size:15.5px;line-height:1.6;color:var(--text);}
 .pz-res .pz-cifra{font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em;margin:0 0 6px;}
+@media(max-width:620px){.pz-res .pz-cifra{font-size:18px;}}
 .ticket{margin:0 0 16px;padding:12px 16px;background:var(--bg-subtle);border:1px solid var(--border-strong);border-radius:var(--r-xs);}
 .ticket__k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:13px;color:var(--text-muted);margin:0 0 4px;}
 .ticket__k i{font-style:normal;}

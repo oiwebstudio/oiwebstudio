@@ -5,7 +5,8 @@
  * Si el fichero tiene cambios sin commitear que no son solo saltos de línea
  * ni la línea de analitica.js, se usa la fecha de modificación del fichero
  * (la de la edición real). En el despliegue, con el árbol limpio, sale solo
- * la del commit.
+ * la del commit. Las de /eu/ llevan la fecha de su original en castellano.
+ * Ejecutarlo antes de «git add» (con los cambios ya en el índice no los ve).
  *
  * Uso (desde la raíz del estudio):
  *   node herramientas/sitio/lastmod-sitemap.mjs --check   # muestra qué cambiaría
@@ -28,6 +29,9 @@ function ficheroDe(loc) {
 }
 
 function fechaDe(rel) {
+  // Las páginas en euskera (web/eu/) se generan en el despliegue y no están en git:
+  // llevan la fecha de su original en castellano (auditoría 7/12/2026, D3-07).
+  if (rel.startsWith("eu/")) rel = rel.slice(3);
   const ruta = `web/${rel}`;
   if (!fs.existsSync(path.join(RAIZ, rel))) return null;
   const cambios = git("diff", "--ignore-cr-at-eol", "-U0", "--", ruta)

@@ -461,7 +461,7 @@ const EU = {
   hx_conf: "Errotatxok eta A.Berrik badute berea.",
   hx_lema: "Istilu gutxiago.<br/>Ikuspen handiagoa.",
   hero_lede: "Dena neurrira eta pertsona berak egina, Tolosan. Prezioa itxita eta ordainketa amaieran.",
-  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egiten ditut webguneak, automatizazioak eta marka, gaztelaniaz eta euskaraz. OI Studio Tolosako web diseinuko estudio bat da. Prezioa itxita, lagina doan erabaki aurretik eta ordainketa amaieran.",
+  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egindako webak egiten ditut, IA duten automatizazioak eta baita marka ere, gaztelaniaz eta euskaraz. OI Studio Tolosako web diseinuko estudio bat da. Prezioa itxita, lagina doan erabaki aurretik eta ordainketa amaieran.",
   pre_cu_p: "Argitaratu ondoren denak egunean jarrai dezan. Webgune bakoitzak kuota hori darama, epe-konpromisorik gabe.",
   tra_mu_h2: "Ireki ditzakezun lagin gehiago",
   sob_mu_h2: "Nire lagin batzuk",
@@ -581,7 +581,8 @@ const EU = {
   pre_nav3: "3 · Packak erreserbekin",
   pre_op4: "Deitu gabe erreserbatzea nahi dut",
   pre_l1_h: "Webgunea",
-  pre_l1_p: "Aurkitu, deitu edo eros zaitzaten. Webgune bakoitzak 28 €-ko kuota du hilean, ostatua eta domeinua barruan direla.",
+  pre_l1_p: "Aurkitu, deitu edo eros zaitzaten. Webgune bakoitzak 28 €/hileko kuota du (40 €/hileko online denda), ostatua eta domeinua barruan direla.",
+  pre_aldia: "<strong>Baduzu web orririk eta ez dut nik egin?</strong> <a href=\"mantenimiento-web-al-dia.html\">Web al día</a> nire zerbitzuarekin eguneratu egiten dut, berregin gabe (120 € + BEZ, behin), eta hilero zaintzen dut 28 €/hileko + BEZa (lehen urtean prezio finkoan, 12 hilabeteko konpromisoarekin; gero, hilabetez hilabete eta iraunkortasunik gabe). Wix, Squarespace, WordPress edo beste bat egin dizuna.",
   p3_l4b: "Hilean 3 aldaketa arte",
   p3_l7: "Egiten dudan webgune bakoitzarekin doa",
   pre_l2_h: "Erreserbak eta gehigarriak",
@@ -690,7 +691,7 @@ const EU = {
   sob_h1: "Ingeniari mekanikoa, web-diseinua Tolosan",
   sob_lede: "Beti hitz egiten duzu zure webgunea eraikitzen duenarekin.",
   sob_brand: "OI Studio",
-  sob_rol: "Web diseinua eta garapena",
+  sob_rol: "Webguneak, IA duten automatizazioak eta brandinga",
   sob_k_form: "Prestakuntza",
   sob_v_form: "Ingeniaritza Mekanikoa",
   sob_k_base: "Kokalekua",
@@ -698,7 +699,7 @@ const EU = {
   sob_k_enf: "Ikuspegia",
   sob_v_enf: "Tokiko negozioak",
   sob_p1: "Ingeniaritza mekanikotik nator. Web-diseinua ikasten ari nintzela, ikusi nuen tokiko negozio on askok webgune zaharkituak edo hautsiak zituztela, edo batere ez.",
-  sob_p2: "Webgune moderno, azkar eta apaingarri alferrikakorik gabekoetan espezializatzea erabaki nuen, negozio horiei konfiantza sortzen eta bezeroak modu errazean erakartzen laguntzeko.",
+  sob_p2: "Webgune polit eta azkarretan espezializatzea erabaki nuen, negozio horiei konfiantza sortzen eta bezeroak modu errazean erakartzen lagunduko dietenak, bai eta <a href=\"automatizaciones.html\" class=\"link-terra\">IArekiko automatizazioetan</a> eta haiekin batera doazen <a href=\"branding.html\" class=\"link-terra\">brandingean</a> ere.",
   sob_p3: "Ingeniaritzak metodoarekin lan egiten irakatsi zidan: arazoa ulertzea tresna bat ukitu aurretik, bi aldiz neurtu eta behin moztu, inork ikusten ez baina denek nabaritzen dituzten xehetasunak zaintzea. Hori da eraikitzen dudan webgune bakoitzean aplikatzen dudana.",
   sob_quote: "“Nahiago ditut aldi berean proiektu gutxi ireki asko erdizka baino. Enkargu bakoitza amaieraraino zaintzen da.”",
   /* Sobre mí: «Leer más» (17/10/2026) */
@@ -839,7 +840,7 @@ const EU = {
   caso2_p: "Erreserbak bere webgunetik, hiru hizkuntzatan.",
   caso2_cita: "«Primeram gelditu da. Lan bikaina eta askarra.»",
   caso2_autor: "María Jesús, A.Berriko jabea",
-  opi_eyebrow: "Bezeroek diotena",
+  opi_eyebrow: "Bezero baten iritzia",
   opi_txt: "«Eskerrak eman nahi nizkizun webgunea eguneratzen egindako lan handiagaitik. Primeram gelditu da, nabegazio askarra eta diseñuak gure espektatibak bete deitu, lan bikaina eta askarra.»",
   opi_orig: "Bere hitzak, idatzi zituen bezala.",
   opi_autor: "A.Berri landetxea, Getaria",
@@ -1315,7 +1316,7 @@ const EU = {
   pr3_p4: "28 €/hileko",
   pr3_b: "BRANDING",
   pr3_b_p: "Logoa, identitatea eta aplikazioak.",
-  cuota_h: "KUOTA BAKARRA · 28 €/HILEAN",
+  cuota_h: "KUOTA · 28 €/HILEAN (40 €/HILEAN ONLINE DENDAREKIN)",
   cuota_p: "Argitaratu ondoren, guztiaz arduratzen naiz: ostatua eta domeinua, kopiak eta segurtasuna, hilean 3 aldaketa WhatsApp bidez, erreserbak edo komisiorik gabeko hitzorduak eta Googleren fitxa egunean. Iraunkortasunik gabe.",
   pr3_ver: "Ikusi prezio bakoitzak barne hartzen duen guztia",
   nav_webs: "Webguneak",
@@ -1333,7 +1334,7 @@ const EU = {
   pr3_a_g_s: "Googleko presentzian",
   pr3_a_r_s: "Kuotan sartuta",
   seo_auto: "Adimen artifizialeko nire automatizazioetako bat da: adimen artifizialak bilatzen zaituenak nola izendatzen zaituen ikusten laguntzen dit, eta konponketak nik egiten ditut.",
-  ln_a_p: "Komisiorik gabeko erreserbak, Googleko zure fitxa eta zure bezeroen iritzien erantzunak: lana kentzen dizu astero.",
+  ln_a_p: "Komisiorik gabeko erreserbak, Googleko zure fitxa egunean eta IArekin prestatutako erreseinen erantzunak: lana kentzen dizu astero.",
   br_niv1: "Logoa",
   br_niv2: "Nortasuna",
   br_niv3: "Marka osoa",
@@ -1372,7 +1373,7 @@ const EU = {
      castellano, que confunde a Google y a los lectores de pantalla). En esas
      páginas se oculta el selector y se fuerza el castellano.
      En cuanto se traduzca el cuerpo, el selector reaparece solo. */
-  const MARCO = 39;                      // claves de navegación + pie (menú nuevo: +4; SEO en menú y pie: +3; IA en menú y pie: +2, 14/11)
+  const MARCO = 58;                      // nodos data-t del menú (escritorio + móvil) y del pie en cada página; medido 6/12/2026: 58 en las guías sin cuerpo traducido. Si se toca el menú o el pie, volver a medir
   const MINIMO_PROPIO = 12;              // claves propias que exigimos al cuerpo
   const traducibles = [...nodes].filter(el => EU[el.dataset.t] != null).length;
   const paginaTraducida = traducibles - MARCO >= MINIMO_PROPIO;

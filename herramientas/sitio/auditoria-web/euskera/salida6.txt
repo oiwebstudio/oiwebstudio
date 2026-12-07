@@ -1,0 +1,3 @@
+z_precio_a	Prezio itxia: 420 €+ BEZ, 48 ordutan.
+z_precio_b	Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan.
+z_precio_c	Prezioa itxia da, 420 eurotik gora (gehi BEZa), eta proposamena 48 ordutan iristen da.

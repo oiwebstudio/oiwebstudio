@@ -56,7 +56,7 @@ const HUB = {
   "ia-para-casas-rurales-gipuzkoa": { cat: "Por sector", tag: "Casas rurales", img: "aberri-desk", alt: "Web de la casa rural A.Berri de Getaria", h2: "IA para casas rurales: reservas propias y reseñas", p: "Reservas sin comisión con calendario, reseñas en el idioma del huésped y cómo te ven Google y las IAs." },
   /* Agentes de IA (22/11/2026; se publican el 29/11) */
   "agentes-ia-empresas-gipuzkoa": { cat: "Automatizaciones", tag: "Agentes de IA", img: "stock/art-seo-local", alt: "Persona usando el móvil en un comercio", h2: "Agentes de IA para empresas en Gipuzkoa: cuándo compensan", p: "Qué es un agente, en qué se diferencia de un chatbot, cuáles compensan en un negocio pequeño, cuánto cuestan y la ley. Con uno para probar." },
-  "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 36 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
+  "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
@@ -189,7 +189,8 @@ for (const a of NUEVAS) {
 for (const a of NUEVAS) {
   let h = rd(`${a.slug}.html`);
   if (h.includes(INI)) h = h.slice(0, h.indexOf(INI)) + h.slice(h.indexOf(FIN) + FIN.length).replace(/^\n/, "");
-  const ancla = h.indexOf('<footer class="footer">');
+  /* Dentro de <main> si lo hay (auditoría 7/12/2026, B03-12): «Sigue leyendo» es contenido, no pie. */
+  const ancla = h.includes("</main>") ? h.indexOf("</main>") : h.indexOf('<footer class="footer">');
   if (ancla < 0) throw new Error("sin pie en " + a.slug);
   h = h.slice(0, ancla) + bloque(REL[a.slug]) + h.slice(ancla);
   wr(`${a.slug}.html`, h);

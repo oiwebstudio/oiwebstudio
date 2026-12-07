@@ -38,14 +38,17 @@ const km = (a, b) => {
   return 2 * R * Math.asin(Math.sqrt(h));
 };
 /* Distancia por carretera aproximada: la recta por 1,3, redondeada. */
-const distCarretera = (m) => Math.max(1, Math.round(km(TOLOSA, m) * 1.3));
+/* Distancias por carretera desde Tolosa (OSRM, 6/12/2026, centro del municipio, en km). La recta por 1,3 fallaba hasta un 45 % en la costa y en el Deba. */
+const DIST_REAL = { aia: 27, antzuola: 38, aretxabaleta: 52, asteasu: 14, astigarraga: 26, ataun: 26, azkoitia: 32, berastegi: 12, deba: 57, elgeta: 48, elgoibar: 59, eskoriatza: 54, getaria: 41, idiazabal: 25, irura: 7, lazkao: 19, legazpi: 35, legorreta: 11, lezo: 34, mendaro: 46, mutriku: 64, oiartzun: 35, orio: 33, ormaiztegi: 23, pasaia: 36, segura: 24, soraluze: 49, urnieta: 19, urretxu: 31, usurbil: 25, zaldibia: 18, zegama: 29, zestoa: 35, zizurkil: 13, zumaia: 51 };
+const distCarretera = (m) => DIST_REAL[m.slug] ?? Math.max(1, Math.round(km(TOLOSA, m) * 1.3));
 
 /* ----------------------------------------------- plantilla: la de Anoeta */
 const plantilla = fs.readFileSync(path.join(ZONAS, "anoeta.html"), "utf8");
 const trozo = (ini, fin) => { const a = plantilla.indexOf(ini); const b = fin ? plantilla.indexOf(fin, a) : plantilla.length; if (a < 0 || b < 0) throw new Error("plantilla: " + ini); return plantilla.slice(a, b); };
 const CSS = trozo("<style>", "</style>") + "</style>";
-const NAV = trozo('<div class="nav-wrap">', '<header class="zh">');
-const PIE = trozo('<footer class="footer">');
+/* El contenido va dentro de <main> (auditoría 7/12/2026, B03-12): NAV lo abre y PIE lo cierra. */
+const NAV = trozo('<div class="nav-wrap">', '<header class="zh">').replace(/<main>\s*/, "").replace(/\s*$/, "\n\n") + "<main>\n\n";
+const PIE = "</main>\n\n" + trozo('<footer class="footer">');
 const CABECERA_COMUN = trozo('<meta http-equiv="Content-Security-Policy"', "<title>");
 const FUENTES = trozo('<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>', "<style>");
 
@@ -74,12 +77,12 @@ function cercanos(m, n = 8) {
 
 /* --------------------------------------------------------- avisos ayudas */
 const AYUDAS = {
-  tolosa: ["Tolosa paga parte de tu web en euskera", "El ayuntamiento la convoca cada año (en 2026, hasta el 31 de octubre) para pasar la web, los rótulos o la imagen al euskera, con una bolsa total de 4.000 €.", true],
-  urretxu: ["Urretxu ayuda a poner la web en euskera", "El ayuntamiento convoca la ayuda cada año (en 2026, hasta el 31 de octubre) para la rotulación, la web o la imagen corporativa en euskera. Se pide por su sede electrónica.", true],
-  legazpi: ["Legazpi ayuda a usar el euskera en tu web", "El ayuntamiento la convoca cada año (en 2026, hasta el 31 de octubre) para negocios que usen el euskera en su imagen, sus rótulos o su página web.", true],
+  tolosa: ["Tolosa paga parte de tu web en euskera", "El ayuntamiento la convoca cada año para pasar la web, los rótulos o la imagen al euskera, con una bolsa total de 4.000 €. La de 2026 cerró el 31 de octubre.", true],
+  urretxu: ["Urretxu ayuda a poner la web en euskera", "El ayuntamiento convoca la ayuda cada año para la rotulación, la web o la imagen corporativa en euskera. La de 2026 cerró el 31 de octubre. Se pide por su sede electrónica.", true],
+  legazpi: ["Legazpi ayuda a usar el euskera en tu web", "El ayuntamiento la convoca cada año para negocios que usen el euskera en su imagen, sus rótulos o su página web. La de 2026 cerró el 31 de octubre.", true],
   pasaia: ["Pasaia convoca cada año su ayuda para webs en euskera", "Incluye la página web en euskera y el dominio .eus. La de 2026 aún no está publicada; aquí te cuento cuándo suele salir.", true],
 };
-const GENERICA = ["¿Hay ayudas para tu web?", "Muchos ayuntamientos de Gipuzkoa pagan parte de la web, sobre todo si está en euskera. Mira cuáles están abiertas ahora.", false];
+const GENERICA = ["¿Hay ayudas para tu web?", "Muchos ayuntamientos de Gipuzkoa pagan parte de la web, sobre todo si está en euskera. En la guía tienes cada convocatoria con sus fechas.", false];
 /* Ayuda para el euskera → enlace a la guía bilingüe («pagina en euskera», pos. 9 en Search Console, 28/10). */
 const LINEA_EUSKERA = `<p style="max-width:68ch;font-size:15px;line-height:1.6;color:var(--text-muted);margin-top:14px;">¿La quieres en euskera y castellano? Te cuento cómo se hace bien una <a href="../web-bilingue-euskera-castellano.html" class="link-terra">página web en euskera</a>: una página por idioma, qué traducir primero y los errores típicos.</p>`;
 const avisoAyuda = (slug) => {
@@ -101,14 +104,14 @@ function preguntas(m, d, dist) {
     : dist <= 35 ? `Sí. ${nombre} está a unos ${dist} km de Tolosa. Quedamos en tu negocio para conocerlo y hacer las fotos si hace falta, y el resto lo llevamos por WhatsApp y videollamada para no hacerte perder tiempo.`
     : `Sí, cuando compensa. ${nombre} está a unos ${dist} km de Tolosa, así que lo habitual es empezar por videollamada o WhatsApp y quedar en persona para conocer el negocio y hacer las fotos. El precio es el mismo.`;
   const q2 = "¿Cuesta lo mismo que en Tolosa?";
-  const a2 = `Exactamente lo mismo. Web de una página desde 420€ y web con secciones desde 540€, más IVA, precio cerrado por escrito y 30 días de ajustes incluidos; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia). ${dist <= 12 ? "A tan poca distancia no hay ningún desplazamiento que repercutir." : "Ir a " + nombre + " no lleva ningún recargo."}`;
+  const a2 = `Exactamente lo mismo. Web de una página desde 420€ y web con secciones desde 540€, más IVA, precio cerrado por escrito y 30 días de ajustes incluidos; el pago es al final, cuando la web está publicada. Después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia); el detalle está en <a href="../precios.html">precios</a>. ${dist <= 12 ? "A tan poca distancia no hay ningún desplazamiento que repercutir." : "Ir a " + nombre + " no lleva ningún recargo."}`;
   const pob = redondea(m.pob);
   const q3 = `¿Merece la pena el SEO en ${pob >= 10000 ? "un municipio de unos " + miles(pob) : "un pueblo de unos " + miles(pob)} habitantes?`;
-  const a3 = pob < 3000 ? `Precisamente ahí es donde más rinde. Son poca competencia y muchos negocios sin web, así que una web bien hecha te sitúa por delante con poco esfuerzo. La web sale orientada a búsquedas de ${nombre}${alt} y de ${d.comarca}, y el complemento es tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`
-    : pob < 10000 ? `Sí, y bastante: hay competencia moderada y todavía mucha gente que depende solo de las redes. La web se orienta a búsquedas de ${nombre}${alt} y de ${d.comarca}, y se complementa con tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`
-    : `Sí. En un municipio de este tamaño hay competencia real por las búsquedas de cada sector, y las primeras posiciones del mapa se llevan casi todos los clics. La web se orienta a ${nombre}${alt} y a ${d.comarca}, y se trabaja junto con tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`;
+  const a3 = pob < 3000 ? `Sí. En un pueblo pequeño hay menos búsquedas, pero quien busca un servicio cerca suele querer decidir rápido, y una web clara con la ficha de Google al día te pone por delante de quien solo tiene un perfil en redes. La web se orienta a las búsquedas de ${nombre}${alt} y de ${d.comarca}, y el complemento es tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`
+    : pob < 10000 ? `Sí. Quien busca un servicio en el móvil suele quedarse con el negocio que tiene la web y la ficha de Google más claras. La web se orienta a las búsquedas de ${nombre}${alt} y de ${d.comarca}, y se complementa con tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`
+    : `Sí. En un municipio de este tamaño hay competencia real por las búsquedas de cada sector, y las primeras posiciones del mapa se llevan buena parte de los clics. La web se orienta a ${nombre}${alt} y a ${d.comarca}, y se trabaja junto con tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`;
   const q5 = "¿Puedo verlo antes de decidir?";
-  const a5 = `Claro. No enseño capturas: las muestras del <a href="../trabajos.html">portfolio</a> están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`;
+  const a5 = `Claro. Las muestras del <a href="../trabajos.html">portfolio</a> están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`;
   return [[q1, a1], [q2, a2], [q3, a3], [d.faq.q, d.faq.a], [q5, a5]];
 }
 /* Caso real cerca de la zona (opcional: campo «caso» en los datos). Solo hechos comprobables de las dos webs publicadas. */
@@ -128,11 +131,12 @@ function paginaMunicipio(d, idx) {
   if (!m) throw new Error("sin dato: " + d.slug);
   const dist = d.slug === "tolosa" ? 0 : distCarretera(m);
   const nombre = d.name, alt = d.alt ? ` (${d.alt})` : "";
-  let titulo = `Diseño y páginas web en ${nombre}${alt} | OI Studio`;
+  let titulo = `Diseño de páginas web en ${nombre}${alt} | OI Studio`;
   if (titulo.length > 62) titulo = `Diseño web en ${nombre}${alt} | OI Studio`;
   const cercaTxt = d.slug === "tolosa" ? "Estudio en Tolosa." : `Estudio en Tolosa, a ${dist} km.`;
-  let desc = `Diseño y desarrollo de páginas web para negocios de ${nombre}${alt} (${d.comarca}). Precio cerrado desde 420€, propuesta en 48h. ${cercaTxt}`;
-  if (desc.length > 160) desc = `Páginas web para negocios de ${nombre}${alt} (${d.comarca}). Precio cerrado desde 420€, propuesta en 48h. ${cercaTxt}`;
+  const nomDesc = d.alt ? `${nombre} / ${d.alt}` : nombre;
+  let desc = `Diseño de páginas web para negocios de ${nomDesc}, en ${d.comarca}: desde 420 € + IVA, precio cerrado y propuesta en 48 h. ${cercaTxt}`;
+  if (desc.length > 160) desc = `Páginas web para negocios de ${nomDesc}, en ${d.comarca}: desde 420 € + IVA, propuesta en 48 h. ${cercaTxt}`;
   const url = `${BASE}/zonas/${d.slug}.html`;
   const img = `${BASE}/assets/stock/sec-${d.hero}-${(idx % STOCK[d.hero]) + 1}.jpg`;
   const kw = [`diseño web ${nombre}`, `páginas web ${nombre}`, d.alt && `diseño web ${d.alt}`, d.alt && `páginas web ${d.alt}`, `desarrollo web ${d.comarca}`, `web negocio ${nombre}`, "diseñador web Gipuzkoa"].filter(Boolean).join(", ");
@@ -227,7 +231,7 @@ ${heroImg(d.hero, idx, nombre)}
 <div class="zfacts" data-anim="facts">
 ${factDist}
 <div class="zfact"><b>${miles(pob)}</b><span>Habitantes</span></div>
-<div class="zfact"><b>420€</b><span>Desde, precio cerrado</span></div>
+<div class="zfact"><b>420€</b><span>Desde + IVA, precio cerrado</span></div>
 <div class="zfact"><b>48h</b><span>Propuesta</span></div>
 </div>
 </div>
@@ -261,7 +265,7 @@ ${casoZona(d.caso)}${avisoAyuda(d.slug)}
 <div class="zmosaic" data-anim="assemble">
 ${trioMosaico(idx)}
 </div>
-<p style="text-align:center;margin-top:16px;font-size:14px;color:var(--text-muted);">No enseño capturas: las muestras del <a href="../trabajos.html" class="link-terra">portfolio</a> están online y puedes abrirlas.</p>
+<p style="text-align:center;margin-top:16px;font-size:14px;color:var(--text-muted);">Las muestras del <a href="../trabajos.html" class="link-terra">portfolio</a> están online: puedes abrirlas y recorrerlas.</p>
 </div>
 </section>
 
@@ -322,8 +326,8 @@ const COMARCAS = {
     faq: ["¿Trabajas con negocios de todos los pueblos de Tolosaldea?", "Sí. El estudio está en Tolosa y trabajo en toda la comarca. Con los pueblos más grandes tengo página propia; los más pequeños aparecen en esta lista, y para ellos el trabajo es el mismo: web proporcionada al negocio y ficha de Google bien hecha."] },
   Buruntzaldea: { titulo: "Diseño web en Buruntzaldea | Andoain, Urnieta y Lasarte-Oria", lede: "La salida de Tolosaldea hacia Donostia: Andoain, Urnieta y Lasarte-Oria, con mucho comercio y clientela que compara.",
     texto: "En Buruntzaldea el cliente se mueve entre municipios y Donostia está a diez o veinte minutos, así que un negocio compite con lo de aquí y con lo de la capital. La diferencia está en ser fácil de encontrar y de contactar: ficha de Google al día, horarios claros, reseñas y una web rápida desde el móvil.",
-    faq: ["¿Qué municipios de Buruntzaldea cubres?", "Andoain, Urnieta y Lasarte-Oria tienen página propia, y trabajo con negocios de los pueblos de alrededor. El criterio es el mismo en todos: una web proporcionada y una ficha de Google cuidada."] },
-  Donostialdea: { titulo: "Diseño web en Donostialdea | Páginas web para negocios", lede: "Donostia y su entorno: Hernani, Astigarraga y Usurbil. Mucha competencia, así que la diferencia está en los detalles.",
+    faq: ["¿Qué municipios de Buruntzaldea cubres?", "Andoain, Urnieta y Lasarte-Oria tienen página propia. Hernani, Astigarraga y Usurbil, que según cómo se defina la comarca también son de Buruntzaldea, están en la zona de Donostialdea. Con los negocios de todos ellos y de los pueblos de alrededor trabajo igual: una web proporcionada y una ficha de Google cuidada."] },
+  Donostialdea: { titulo: "Diseño web en Donostialdea | Páginas web para negocios", lede: "Para la capital, mira el <a href=\"donostia-san-sebastian.html\">diseño web en Donostia</a>; aquí van Hernani, Astigarraga y Usurbil. Mucha competencia, así que la diferencia está en los detalles.",
     texto: "Donostialdea es la zona con más competencia de Gipuzkoa: estudios grandes, agencias y presupuestos que empiezan donde los míos acaban. Mi hueco es el negocio de barrio o de pueblo que necesita una web buena sin pagar precio de capital, y que se trabaje a nivel de barrio o de pueblo, que es como busca la gente de verdad.",
     faq: ["¿Compites con las agencias de Donostia?", "No por las cuentas grandes. Trabajo con el comercio, la hostelería y los servicios que necesitan una web clara, rápida y bien posicionada en su barrio, con precio cerrado y propuesta en 48 horas."] },
   Oarsoaldea: { titulo: "Diseño web en Oarsoaldea | Errenteria, Pasaia, Lezo y Oiartzun", lede: "Puerto, comercio de calle y barrios con identidad propia. Webs que saben a quién hablan.",
@@ -332,22 +336,22 @@ const COMARCAS = {
   Bidasoa: { titulo: "Diseño web en el Bidasoa | Irun y Hondarribia", lede: "Frontera, comercio y turismo. Webs en varios idiomas para una clientela que busca desde los dos lados.",
     texto: "En Irun y Hondarribia una parte de la clientela busca en francés y llega del otro lado de la muga, y otra parte son visitantes de paso. Si tu web solo existe en castellano renuncias a un mercado que tienes a cinco minutos. Las dos páginas de zona entran en detalle.",
     faq: ["¿Haces webs en francés?", "Sí: la misma web en castellano, euskera y francés si tu clientela lo pide, con el mismo diseño. Lo vemos en la propuesta."] },
-  Goierri: { titulo: "Diseño web en el Goierri | Beasain, Ordizia, Lazkao e Idiazabal", lede: "Industria potente, producto local y mucho turismo de montaña. Webs para quien vive de la comarca y para quien llega de fuera.",
+  Goierri: { titulo: "Diseño web en el Goierri: Beasain, Ordizia y Lazkao", lede: "Industria potente, producto local y mucho turismo de montaña. Webs para quien vive de la comarca y para quien llega de fuera.",
     texto: "El Goierri combina industria, producto local —el queso de Idiazabal, el mercado de Ordizia— y la montaña de Aralar y Aizkorri. Son clientelas distintas y se trabajan distinto: la empresa industrial necesita credibilidad, el productor necesita vender más allá del día de mercado y el negocio de montaña necesita que el excursionista lo encuentre antes de salir de casa.",
     faq: ["¿Cubres todos los municipios del Goierri?", "Con los más grandes tengo página propia y los más pequeños figuran en esta lista. El trabajo es el mismo en todos: una web proporcionada al negocio y la ficha de Google bien hecha."] },
   "Urola Garaia": { titulo: "Diseño web en Urola Garaia | Zumarraga, Urretxu y Legazpi", lede: "Zumarraga, Urretxu y Legazpi funcionan como una sola zona comercial. Una web preparada para las tres.",
     texto: "En el Alto Urola los pueblos están pegados y comparten calle, comercio y clientela. Plantear la web solo alrededor del nombre de tu pueblo deja fuera a media clientela; lo razonable es presentarse como negocio del Alto Urola. Además, varios ayuntamientos de la zona tienen ayudas para poner la web en euskera.",
-    faq: ["¿Hay ayudas para la web en el Alto Urola?", "Hay ayudas municipales en Urretxu y Legazpi abiertas ahora y en Zumarraga cada año. Están todas en la página de ayudas, con plazos y bases."] },
+    faq: ["¿Hay ayudas para la web en el Alto Urola?", "Urretxu, Legazpi y Zumarraga convocan cada año una ayuda para la web en euskera; las de Urretxu, Legazpi y Zumarraga de 2026 cerraron el 31 de octubre. En la página de ayudas están las bases y el calendario."] },
   "Urola Erdia": { titulo: "Diseño web en Urola Erdia | Azpeitia y Azkoitia", lede: "Loiola, casco histórico e industria. Dos pueblos que se comparan, y un cliente que elige al que se ve más serio.",
     texto: "Azpeitia y Azkoitia son vecinas y a menudo compiten por el mismo cliente. Cuando alguien busca un servicio en Urola Erdia mira dos o tres opciones en Google y se queda con la que parece más seria y más fácil de contactar. Eso se juega en la ficha de Google, las reseñas y una web que cargue rápido.",
     faq: ["¿Cómo me diferencio de otros negocios de Azpeitia o Azkoitia?", "Con una web clara y rápida, tus datos correctos en Google Maps y reseñas recientes. La mayoría de la competencia local no cuida ninguna de las tres."] },
-  "Urola Kosta": { caso: {"titulo":"Una casa rural de Getaria, con reservas propias","texto":"A.Berri, un caserío entre viñas de txakoli a cinco kilómetros de Getaria, tiene su web en castellano, euskera e inglés, con calendario de reservas y un panel privado para los dueños, sin comisiones por reserva.","href":"caso-a-berri.html","enlace":"Ver el caso de A.Berri"}, titulo: "Diseño web en Urola Kosta | Zarautz, Getaria, Zumaia y Orio", lede: "Costa, txakoli y turismo. Negocios que dependen de que el visitante los encuentre antes de llegar.",
+  "Urola Kosta": { caso: {"titulo":"Una casa rural de Getaria, con reservas propias","texto":"A.Berri, un caserío entre viñas de txakoli a tres kilómetros de Getaria, tiene su web en castellano, euskera e inglés, con calendario de reservas y un panel privado para los dueños, sin comisiones por reserva.","href":"caso-a-berri.html","enlace":"Ver el caso de A.Berri"}, titulo: "Diseño web en Urola Kosta | Zarautz, Getaria, Zumaia y Orio", lede: "Costa, txakoli y turismo. Negocios que dependen de que el visitante los encuentre antes de llegar.",
     texto: "Urola Kosta vive en buena parte del visitante: Zarautz con su playa y su temporada, Getaria con el txakoli y las parrillas, Zumaia con el flysch, Orio con su puerto y su remo. El visitante decide con el móvil y compara; la web y la ficha de Google, con fotos propias y la información práctica a la vista, deciden si te elige. Y en varios idiomas, mejor.",
     faq: ["¿Hacen falta varios idiomas en la web?", "Si tu clientela viene de fuera, sí: castellano y euskera como base, y inglés o francés si lo piden. Se decide mirando de dónde llegan tus clientes, no por intuición."] },
   Debabarrena: { titulo: "Diseño web en Debabarrena | Eibar, Elgoibar, Deba y Mutriku", lede: "Industria de precisión en el valle y turismo de costa. Dos formas distintas de buscar en Google.",
     texto: "Debabarrena reúne el eje industrial de Eibar, Elgoibar y Soraluze, donde la web tiene que ser creíble ante un responsable de compras, y la costa de Deba y Mutriku, donde el visitante busca dónde parar y comer. Son dos trabajos distintos: ficha técnica y capacidades en el primer caso, información práctica y fotos reales en el segundo.",
     faq: ["¿Qué web necesita una empresa industrial de Debabarrena?", "Qué fabricas o mecanizas, con qué maquinaria y ejemplos de trabajos, y una forma rápida de pedir oferta. Lo bonito importa menos que lo creíble."] },
-  Debagoiena: { titulo: "Diseño web en Debagoiena | Arrasate, Bergara, Oñati y Aretxabaleta", lede: "Cooperativas, industria técnica, universidad y patrimonio. Una clientela exigente con la profesionalidad.",
+  Debagoiena: { titulo: "Diseño web en Debagoiena | Arrasate, Bergara y Oñati", lede: "Cooperativas, industria técnica, universidad y patrimonio. Una clientela exigente con la profesionalidad.",
     texto: "Debagoiena tiene un entorno empresarial muy particular, con cooperativas y una red densa de proveedores especializados, además de Bergara, Oñati y el turismo de Arantzazu. La clientela local está acostumbrada a un nivel alto de profesionalidad, y una web descuidada resta credibilidad más rápido que en otros sitios.",
     faq: ["¿Trabajas para empresas del entorno cooperativo?", "Trabajo con cualquier negocio local. Para empresa y proveedores priorizo claridad técnica y credibilidad; para comercio y hostelería, que te encuentren cerca y sepan cómo llegar."] },
 };
@@ -359,8 +363,10 @@ function paginaComarca(nombreComarca) {
   const miembros = MUN.filter((m) => m.comarca === nombreComarca).sort((a, b) => b.pob - a.pob);
   const conPagina = miembros.filter(tienePagina), sinPagina = miembros.filter((m) => !tienePagina(m));
   const pobTotal = miembros.reduce((s, m) => s + m.pob, 0);
-  const desc = `Diseño y páginas web para negocios de ${nombreComarca} (${miembros.length} municipios). Precio cerrado desde 420€, propuesta en 48h. Estudio en Tolosa.`;
-  const titulo = `Diseño y páginas web en ${nombreComarca} | OI Studio`;
+  const nom3 = conPagina.slice(0, 3).map(nombreVisible);
+  const quienes = `${nom3.join(", ")}${miembros.length > 3 ? " y más" : ""}`;
+  const desc = `Páginas web para negocios de ${nombreComarca}: ${quienes}. Desde 420 € + IVA, propuesta en 48 h. Estudio en Tolosa.`;
+  const titulo = c.titulo;
   const tarjeta = (m) => `<li><a href="${m.slug}.html"><b>${esc(nombreVisible(m))}</b><i>${miles(redondea(m.pob))} hab. &rarr;</i></a></li>`;
   const ldFaq = `    {"@type":"Question","name":"${jsn(c.faq[0])}","acceptedAnswer":{"@type":"Answer","text":"${jsn(c.faq[1])}"}},
     {"@type":"Question","name":"¿Cuánto cuesta una web en ${jsn(nombreComarca)}?","acceptedAnswer":{"@type":"Answer","text":"Web de una página desde 420€ y web con secciones desde 540€, más IVA, precio cerrado por escrito y 30 días de ajustes incluidos, con propuesta en 48 horas; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia). El precio es el mismo en todos los municipios."}}`;
@@ -440,7 +446,7 @@ ${NAV}<header class="zh">
 <div class="zfacts" data-anim="facts">
 <div class="zfact"><b>${miembros.length}</b><span>Municipios</span></div>
 <div class="zfact"><b>${miles(redondea(pobTotal))}</b><span>Habitantes</span></div>
-<div class="zfact"><b>420€</b><span>Desde, precio cerrado</span></div>
+<div class="zfact"><b>420€</b><span>Desde + IVA, precio cerrado</span></div>
 <div class="zfact"><b>48h</b><span>Propuesta</span></div>
 </div>
 </div>
@@ -692,7 +698,7 @@ ${d.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></
 <a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="btn btn--dark-ghost">WhatsApp</a>
 </div>
 </div>
-<p class="znear"><strong style="color:var(--text-muted);font-weight:500;">Mira también:</strong><br/><a href="../precios.html">precios</a> · <a href="../ayudas-subvenciones-pagina-web-gipuzkoa.html">ayudas en Gipuzkoa</a> · <a href="../precio-diseno-web-profesional.html">guía de precios</a> · <a href="../cuanto-tarda-hacer-pagina-web.html">cuánto se tarda</a></p>
+<p class="znear"><strong style="color:var(--text-muted);font-weight:500;">Mira también:</strong><br/><a href="../precios.html">precios</a> · <a href="../diseno-web-euskadi-pais-vasco.html">diseño web en Euskadi</a> · <a href="../web-bilingue-euskera-castellano.html">web en euskera y castellano</a> · <a href="../precio-diseno-web-profesional.html">guía de precios</a> · <a href="../cuanto-tarda-hacer-pagina-web.html">cuánto se tarda</a></p>
 </div>
 </div>
 </div>
@@ -709,6 +715,7 @@ Object.keys(COMARCAS).forEach((c) => escritos.push([`${slugComarca(c)}.html`, pa
 
 let nuevas = 0, cambiadas = 0;
 for (const [f, html] of escritos) {
+  if (f === "tolosa.html") continue; /* retocada a mano: no se pisa */
   const p = path.join(ZONAS, f);
   const antes = fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null;
   if (antes === html) continue;

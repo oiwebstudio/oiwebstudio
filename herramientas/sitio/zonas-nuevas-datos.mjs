@@ -101,7 +101,7 @@ export const NUEVAS = [
     faq: { q: "¿Salgo en Goierri o en Tolosaldea?", a: "En las dos. La web nombra las comarcas y los pueblos de los que vienen tus clientes, y la ficha de Google marca el área de servicio. Así no dependes de una sola etiqueta." } },
 
   { slug: "lazkao", name: "Lazkao", alt: "Lazcano", comarca: "Goierri", hero: "pelu", mosaico: ["pelu", "cafe", "taller"],
-    lede: "Lazkao se reparte entre industria y comercio de pueblo, con Lazkaomendi como referencia fuera de la comarca.",
+    lede: "Lazkao se reparte entre industria y comercio de pueblo, en pleno Goierri.",
     contexto: "Lazkao tiene un núcleo comercial activo y está a un paso de Beasain, Ordizia y Idiazabal. El negocio local compite con lo que hay en esos pueblos, y gana quien está claro en Google: horarios, teléfono, servicios y reseñas. Para el resto de la comarca, el cliente que llega buscando algo concreto agradece una web que no le haga perder tiempo.",
     sectores: ["Comercio de proximidad", "Hostelería", "Industria y servicios técnicos", "Salud y estética", "Oficios"],
     gancho: "Trabajo la ficha de Google y la web juntas: es lo que decide en municipios con competencia cercana.",
@@ -112,7 +112,7 @@ export const NUEVAS = [
     contexto: "Idiazabal es conocido por el queso con denominación de origen, y esa fama atrae visitantes y compradores de fuera de Gipuzkoa. Los productores, las queserías y la hostelería de la zona pueden vender y recibir reservas todos los días del año si tienen una web con productos, precios y forma de contacto claras, en vez de depender de la feria o de la visita en persona.",
     sectores: ["Queserías y producto local", "Hostelería y agroturismo", "Comercio de proximidad", "Turismo rural", "Servicios"],
     gancho: "Para producto local puedo montar encargos o una tienda sencilla, y preparar la web en varios idiomas para el visitante de fuera.",
-    faq: { q: "¿Puedo vender mi producto por internet con una web sencilla?", a: "Sí. Desde un formulario de pedido con recogida o envío hasta una tienda online completa (880€, hasta 50 productos cargados, pago con tarjeta y Bizum). Se elige según el volumen que quieras manejar." } },
+    faq: { q: "¿Puedo vender mi producto por internet con una web sencilla?", a: "Sí. Desde un formulario de pedido con recogida o envío hasta una tienda online completa (880€ + IVA, hasta 50 productos cargados, pago con tarjeta y Bizum, con cuota de 40 €/mes). Se elige según el volumen que quieras manejar." } },
 
   { slug: "ormaiztegi", name: "Ormaiztegi", alt: "Ormáiztegui", comarca: "Goierri", hero: "cafe", mosaico: ["cafe", "pan", "taller"],
     lede: "Un pueblo de camino a Beasain y a Zumarraga, con historia propia en torno a Zumalakarregi.",
@@ -130,7 +130,7 @@ export const NUEVAS = [
 
   { slug: "zaldibia", name: "Zaldibia", alt: "Zaldivia", comarca: "Goierri", hero: "flor", mosaico: ["flor", "taller", "pan"],
     lede: "Casi pegado a Ordizia. Una buena parte de tu clientela se mueve entre los dos pueblos.",
-    contexto: "Zaldibia es vecina de Ordizia y comparte con ella clientela y servicios. Para un negocio de aquí, la web sirve para que te encuentren no solo cuando buscan «Zaldibia», sino cuando buscan lo que haces en el Goierri. Con tu ficha de Google bien rellenada y una web clara es fácil dejar atrás a quien sigue sin tener nada.",
+    contexto: "Zaldibia es vecina de Ordizia y comparte con ella clientela y servicios. Para un negocio de aquí, la web sirve para que te encuentren no solo cuando buscan «Zaldibia», sino cuando buscan lo que haces en el Goierri. Con la ficha de Google al día y una web clara te distingues de quien solo tiene un perfil en redes.",
     sectores: ["Producto de caserío y alimentación", "Comercio de proximidad", "Hostelería", "Oficios y reformas"],
     gancho: "Tu cliente real está en Zaldibia y en Ordizia: la web se escribe para las dos.",
     faq: { q: "¿Salgo también cuando buscan en Ordizia o Beasain?", a: "Sí, si se plantea así. La web y la ficha de Google nombran los pueblos de alrededor, de modo que aparezcas en búsquedas de la zona y no solo en las que contienen tu pueblo." } },
@@ -188,7 +188,7 @@ export const NUEVAS = [
     gancho: "Para alojamientos y bodegas preparo la web con reservas directas y mapa claro, que es lo que más se pregunta.",
     faq: { q: "¿Cómo se reserva desde la web de un agroturismo?", a: "Con un formulario sencillo o un botón de WhatsApp con el mensaje ya preparado (fechas, personas). Si el volumen crece, se puede añadir un sistema de reservas con disponibilidad en tiempo real." } },
 
-  { slug: "getaria", name: "Getaria", alt: "Guetaria", comarca: "Urola Kosta", caso: {"titulo":"Una casa rural de Getaria, con reservas propias","texto":"A.Berri, un caserío entre viñas de txakoli a cinco kilómetros de Getaria, tiene su web en castellano, euskera e inglés, con calendario de reservas y un panel privado para los dueños, sin comisiones por reserva.","href":"caso-a-berri.html","enlace":"Ver el caso de A.Berri"}, hero: "rest", mosaico: ["rest", "cafe", "pan"],
+  { slug: "getaria", name: "Getaria", alt: "Guetaria", comarca: "Urola Kosta", caso: {"titulo":"Una casa rural de Getaria, con reservas propias","texto":"A.Berri, un caserío entre viñas de txakoli a tres kilómetros de Getaria, tiene su web en castellano, euskera e inglés, con calendario de reservas y un panel privado para los dueños, sin comisiones por reserva.","href":"caso-a-berri.html","enlace":"Ver el caso de A.Berri"}, hero: "rest", mosaico: ["rest", "cafe", "pan"],
     lede: "Txakoli, parrillas y el museo de Balenciaga. Getaria vive de gente que llega buscando una buena mesa.",
     contexto: "Getaria es uno de los destinos gastronómicos de Gipuzkoa, con parrillas conocidas, txakoli y el museo dedicado a Balenciaga. La clientela es mayoritariamente de fuera, planifica con antelación y compara. Para quien tiene un restaurante, un alojamiento o una tienda, una web que muestre carta, fotos reales y reservas con claridad, en más de un idioma, es parte del servicio.",
     sectores: ["Restaurantes y parrillas", "Bodegas de txakoli", "Alojamiento y turismo", "Comercio y artesanía", "Servicios"],
@@ -204,10 +204,11 @@ export const NUEVAS = [
 
   { slug: "orio", name: "Orio", comarca: "Urola Kosta", hero: "rest", mosaico: ["rest", "cafe", "pan"],
     lede: "Pueblo marinero, remo y parrilla de pescado. Negocios con identidad fuerte y mucha clientela de fin de semana.",
-    contexto: "Orio es una villa marinera con tradición de remo y una hostelería muy ligada al pescado. Una parte importante de la clientela viene de fuera los fines de semana y busca dónde comer, a menudo sin reserva. Una web con carta, horario y mapa, y una ficha de Google con reseñas y fotos al día, se traduce en mesas llenas los días que más importan.",
+    contexto: "Orio es una villa marinera con tradición de remo y una hostelería muy ligada al pescado. Una parte importante de la clientela viene de fuera los fines de semana y busca dónde comer, a menudo sin reserva. Una web con carta, horario y mapa, y una ficha de Google con reseñas y fotos al día, ayuda a que te elijan los días que más importan.",
     sectores: ["Restaurantes y parrillas", "Hostelería", "Comercio de proximidad", "Náutica y ocio", "Servicios"],
+    parrafoHtml: "Orio recibe a quien llega por la playa de Antilla, por el Camino de Santiago de la costa o a comer a las parrillas, y esa gente decide con el móvil en la mano: horario, carta y cómo llegar tienen que estar en la primera pantalla. Si eres taller o comercio, lo que cuenta es el teléfono, el horario y el mapa. Mira también las zonas de <a href=\"zarautz.html\">Zarautz</a> y <a href=\"getaria.html\">Getaria</a>, y la guía de <a href=\"../web-para-restaurante-hosteleria.html\" class=\"link-terra\">web para un restaurante o bar</a>.",
     gancho: "Cuido que horarios y teléfono estén correctos en Google: en hostelería de fin de semana es lo primero que mira el cliente.",
-    faq: { q: "¿Cómo ayuda la web a llenar mesas en fin de semana?", a: "Poniendo lo práctico al frente: horario, carta, teléfono y botón de reserva o de ruta. El cliente que decide en el momento elige al que le resuelve eso en dos toques." } },
+    faq: { q: "¿Cómo ayuda la web a un restaurante en fin de semana?", a: "Poniendo lo práctico al frente: horario, carta, teléfono y botón de reserva o de ruta. El cliente que decide en el momento elige al que le resuelve eso en dos toques." } },
 
 
   { slug: "deba", name: "Deba", alt: "Deva", comarca: "Debabarrena", hero: "cafe", mosaico: ["cafe", "rest", "gym"],

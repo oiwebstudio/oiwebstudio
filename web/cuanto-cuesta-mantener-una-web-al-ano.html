@@ -23,8 +23,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
-<link rel="stylesheet" href="assets/styles.css?v=33"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -60,7 +61,7 @@
   .tbl tr:last-child td{border-bottom:none;}
   .tbl td:first-child{color:var(--ink);font-weight:600;}
   .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#c25b4a;font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
   .tbl tfoot td{background:var(--surface-2);color:var(--ink);font-weight:700;border-top:1px solid var(--border-strong);}
   .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
   .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
@@ -245,6 +246,8 @@
 </div>
 </div>
 
+<main>
+
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> / Coste anual de una web</p>
@@ -262,7 +265,7 @@
 <p>Empecemos por lo esencial, porque suele sorprender lo corta que es la lista. Para tener una web funcionando en internet solo necesitas dos cosas: <strong>un dominio</strong> (tu dirección, tunegocio.com) y <strong>un sitio donde esté alojada</strong>.</p>
 <p>El dominio se paga siempre, todos los años, y no hay forma de evitarlo: es el alquiler de tu nombre en internet. Ronda los 12€ anuales para un .com o un .es. El alojamiento, en cambio, depende mucho de cómo esté hecha la web — y ahí es donde se disparan las diferencias.</p>
 
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabla: Concepto, Coste anual orientativo, ¿Imprescindible?">
 <table class="tbl">
 <thead>
 <tr><th>Concepto</th><th>Coste anual orientativo</th><th>¿Imprescindible?</th></tr>
@@ -273,7 +276,7 @@
 <tr><td>Alojamiento con gestor y plugins</td><td>60 – 250€</td><td class="no">Solo si la web lo necesita</td></tr>
 <tr><td>Certificado de seguridad (SSL)</td><td>0€</td><td class="si">Sí, pero hoy es gratis</td></tr>
 <tr><td>Correo con tu dominio</td><td>0 – 70€</td><td class="no">Opcional</td></tr>
-<tr><td>Mantenimiento mensual</td><td>0 – 600€</td><td class="no">Opcional</td></tr>
+<tr><td>Mantenimiento (total del año)</td><td>0 – 600€</td><td class="no">Opcional</td></tr>
 <tr><td>Licencias de plantilla o plugins</td><td>50 – 200€</td><td class="no">Evitable con web a medida</td></tr>
 </tbody>
 <tfoot>
@@ -296,7 +299,7 @@
 <li><strong>Una web montada sobre plantillas y plugins</strong> necesita actualizaciones constantes, y cada actualización puede romper algo. Ese mantenimiento no es un capricho del proveedor: es una consecuencia de cómo está hecha.</li>
 </ul>
 
-<p>Dicho esto, el mantenimiento tiene sentido en un caso muy concreto: <strong>cuando quieres despreocuparte</strong>. Copias de seguridad, vigilancia de caídas, y sobre todo que alguien te cambie textos, fotos y horarios cuando lo necesites sin que tengas que aprender nada. En mi caso es la cuota de 28 € al mes que lleva cada web, sin permanencia: incluye alojamiento, dominio, copias de seguridad y hasta tres cambios al mes. Con cualquier proveedor, compara qué pagas cada mes y qué recibes a cambio.</p>
+<p>Dicho esto, el mantenimiento tiene sentido en un caso muy concreto: <strong>cuando quieres despreocuparte</strong>. Copias de seguridad, vigilancia de caídas, y sobre todo que alguien te cambie textos, fotos y horarios cuando lo necesites sin que tengas que aprender nada. En mi caso es la cuota de 28 € al mes (336 € al año, + IVA) que lleva cada web, sin permanencia: incluye alojamiento, dominio, copias de seguridad y hasta tres cambios al mes. Con cualquier proveedor, compara qué pagas cada mes y qué recibes a cambio.</p>
 
 <div class="cta-band">
 <div>
@@ -342,7 +345,7 @@
 </div>
 
 <h2 id="cuenta">Echando la cuenta de diez años</h2>
-<p>Merece la pena mirar el gasto en la escala en la que se vive de verdad. Una web de negocio con un mantenimiento razonable, a lo largo de diez años, puede costar menos que dos meses de un anuncio en prensa local — y trabaja los 3.650 días.</p>
+<p>Merece la pena mirar el gasto en la escala en la que se vive de verdad. Con la cuota de 28 €/mes, diez años de alojamiento, dominio, copias y cambios suman 3.360 € + IVA, y la web trabaja los 3.650 días. Si solo necesitas dominio y alojamiento, el gasto baja a unos cientos de euros.</p>
 <p>Y al revés: una web "barata" a 45€ al mes con permanencia sale, en esos mismos diez años, por más de 5.000€, y en general sigue siendo la misma plantilla del primer día. Ese es el cálculo que casi nadie hace antes de firmar.</p>
 <p>Si quieres ver la otra mitad de la ecuación —lo que cuesta hacerla, no mantenerla— lo tienes en la <a href="precio-diseno-web-profesional.html">guía de precios de diseño web</a>, y los plazos reales en <a href="cuanto-tarda-hacer-pagina-web.html">cuánto tarda en hacerse una web</a>.</p>
 
@@ -400,6 +403,8 @@
 </section>
 <!-- RELACIONADOS:fin -->
 
+</main>
+
 <footer class="footer">
 <div class="container">
 <div class="footer__grid">
@@ -438,6 +443,8 @@
 <li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
 <li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
 <li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
 <li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
 </ul>
 </details>
@@ -451,6 +458,8 @@
 <li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
 <li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
 <li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
 </ul>
 </details>
 <details class="foot-g">
@@ -480,11 +489,11 @@
 <div class="footer__mark" aria-hidden="true">OI STUDIO</div>
 </footer>
 
-<script src="assets/i18n.js?v=59"></script>
-<script src="assets/main.js?v=21"></script>
-<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20leido%20el%20articulo%20sobre%20el%20coste%20anual%20de%20una%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<script src="assets/i18n.js?v=61"></script>
+<script src="assets/main.js?v=22"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20el%20art%C3%ADculo%20sobre%20el%20coste%20anual%20de%20una%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>
-<script src="/assets/analitica.js?v=1" defer></script>
+<script src="/assets/analitica.js?v=2" defer></script>
 </body>
 </html>

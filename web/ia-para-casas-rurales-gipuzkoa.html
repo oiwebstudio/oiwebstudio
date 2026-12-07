@@ -23,8 +23,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
-<link rel="stylesheet" href="assets/styles.css?v=33"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -60,7 +61,7 @@
   .tbl tr:last-child td{border-bottom:none;}
   .tbl td:first-child{color:var(--ink);font-weight:600;}
   .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#c25b4a;font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
   .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
   .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
   .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
@@ -238,11 +239,13 @@
 </div>
 </div>
 
+<main>
+
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> / IA para casas rurales</p>
 <h1>IA para casas rurales en Gipuzkoa</h1>
-<p class="lede">Ofrecemos soluciones de IA adaptadas a cada empresa. En una casa rural se va mucho tiempo en lo mismo: cuadrar calendarios, contestar las mismas preguntas y responder opiniones en tres idiomas. Las reservas te las resuelvo sin IA; las respuestas, con IA y revisadas.</p>
+<p class="lede">Ofrecemos soluciones de IA adaptadas a cada empresa. En una casa rural se va mucho tiempo en lo mismo: cuadrar calendarios, contestar las mismas preguntas y responder opiniones en varios idiomas. Las reservas te las resuelvo sin IA; las respuestas, con IA y revisadas.</p>
 <div class="art-meta">
 <span>Actualizado · Noviembre 2026</span>
 <span>Lectura · 5 min</span>
@@ -253,7 +256,7 @@
 <article class="art">
 <h2 id="reservas">Reservas propias, sin comisión y sin IA</h2>
 <p>Tu huésped ve las noches libres en tu web y te manda la solicitud; tú la aceptas desde el móvil. Puedes enlazar tus calendarios de las plataformas para no ofrecer una noche que ya está ocupada. No lleva IA: sigue tus precios y tus reglas.</p>
-<p>Es lo que tiene <a href="caso-a-berri.html">A.Berri</a>, una casa rural de Getaria con web y reservas hechas por mí (sin IA). Pack casa rural: <strong>740 € + 28 €/mes</strong>.</p>
+<p>Es lo que tiene <a href="caso-a-berri.html">A.Berri</a>, una casa rural de Getaria con web y reservas hechas por mí (sin IA). Pack casa rural: <strong>740 € + 28 €/mes</strong> + IVA.</p>
 <figure>
 <div class="browser">
 <div class="browser__bar"><span class="browser__dots"><i></i><i></i><i></i></span><span class="browser__url">aberricasarural.com</span><span style="width:34px;"></span></div>
@@ -264,7 +267,7 @@
 
 <h2 id="resenas">Reseñas en el idioma del huésped</h2>
 <p>Tus huéspedes escriben en castellano, euskera, francés o inglés. Cada opinión te llega con la respuesta escrita en su idioma; tú dices «vale» y la publico. Va dentro de la cuota de 28 €/mes de tu web.</p>
-<p>Contestar no es cortesía sin más: según <a href="https://support.google.com/business/answer/7091?hl=es" rel="noopener">la ayuda de Google para empresas</a>, las reseñas cuentan para salir en el mapa, y un estudio con miles de hoteles (<a href="https://hbr.org/2018/02/study-replying-to-customer-reviews-results-in-better-ratings" rel="noopener">Harvard Business Review, 2018</a>) vio que los que empezaron a responder subieron su nota. Lo explico entero en <a href="ia-para-negocios-gipuzkoa.html#resenas">por qué importa contestar las reseñas</a>.</p>
+<p>Contestar no es cortesía sin más: según <a href="https://support.google.com/business/answer/7091?hl=es" rel="noopener">la ayuda de Google para empresas</a>, las reseñas cuentan para salir en el mapa, y un estudio de reseñas de hoteles en TripAdvisor (<a href="https://hbr.org/2018/02/study-replying-to-customer-reviews-results-in-better-ratings" rel="noopener">Harvard Business Review, 2018</a>) vio que los que empezaron a responder subieron su nota. Lo explico entero en <a href="ia-para-negocios-gipuzkoa.html#resenas">por qué importa contestar las reseñas</a>.</p>
 
 <h2 id="google">Cómo te ven Google y las IAs</h2>
 <p>Hay huéspedes que ya no buscan: le preguntan a una IA «casa rural cerca de la costa que admita perros». Te enseño qué contesta y si te nombra, y comparo lo que dice con tu ficha y tu web. El arreglo es la presencia en Google: <strong>120 € + IVA</strong>, una vez.</p>
@@ -274,7 +277,7 @@
 <p>Ofrecemos soluciones de IA adaptadas a cada empresa. Si tu problema no está en la lista, lo estudio y te digo el precio en 24 horas. Algunas cosas que se pueden montar con herramientas que ya existen:</p>
 <ul>
 <li><strong>Las preguntas de siempre por correo</strong> («¿admitís perros?», «¿hay cuna?») con la respuesta ya escrita para que la mandes con un toque.</li>
-<li><strong>Un WhatsApp que contesta lo de siempre</strong> (horario, precios, cómo reservar) con el asistente de IA que ya trae WhatsApp Business. Pasa a una persona lo que no sabe y avisa de que es una IA.</li>
+<li><strong>Un WhatsApp que contesta lo de siempre</strong> (horario, precios, cómo reservar) con las respuestas rápidas y el mensaje de ausencia de WhatsApp Business, o con un asistente de IA si de verdad te compensa. Si lleva IA, pasa a una persona lo que no sabe y avisa de que es una IA.</li>
 </ul>
 <p>Estas te las monto para tu caso: no son un programa ya hecho. Antes te digo si de verdad te compensa, se prueban contigo y no pagas nada hasta que funcionan. Si prefieres pensarlo antes por tu cuenta, en <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> repaso tarea por tarea cuáles compensan y cuáles no. Y si lo que te preguntas es si te hace falta algo que haga tareas solo, lo cuento en <a href="agentes-ia-empresas-gipuzkoa.html">agentes de IA para empresas en Gipuzkoa</a>.</p>
 <div class="cta-band">
@@ -333,6 +336,9 @@
 </div>
 </section>
 <!-- RELACIONADOS:fin -->
+
+</main>
+
 <footer class="footer">
 <div class="container">
 <div class="footer__grid">
@@ -371,6 +377,8 @@
 <li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
 <li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
 <li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
 <li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
 </ul>
 </details>
@@ -384,6 +392,8 @@
 <li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
 <li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
 <li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
 </ul>
 </details>
 <details class="foot-g">
@@ -413,11 +423,11 @@
 <div class="footer__mark" aria-hidden="true">OI STUDIO</div>
 </footer>
 
-<script src="assets/i18n.js?v=59"></script>
-<script src="assets/main.js?v=21"></script>
-<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20leido%20un%20articulo%20de%20vuestra%20web%20y%20quiero%20mas%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<script src="assets/i18n.js?v=61"></script>
+<script src="assets/main.js?v=22"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>
-<script src="/assets/analitica.js?v=1" defer></script>
+<script src="/assets/analitica.js?v=2" defer></script>
 </body>
 </html>

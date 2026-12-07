@@ -43,7 +43,7 @@ function cabecera(p) {
     .replace(/(<link rel="canonical" href=")[^"]*/, `$1${u}`)
     .replace(/<link rel="alternate" hreflang="[^"]*"[^>]*>\n/g, "")
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/g, "")
-    .replace(/(<link rel="stylesheet" href="assets\/lineas\.css[^"]*"\/>)/, `$1\n<link rel="stylesheet" href="assets/servicios.css?v=1"/>`);
+    .replace(/(<link rel="stylesheet" href="assets\/lineas\.css[^"]*"\/>)/, `$1\n<link rel="stylesheet" href="assets/servicios.css?v=2"/>`);
   const miga = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "Inicio", item: URL },
     ...(p.slug === "servicios.html" ? [] : [{ "@type": "ListItem", position: 2, name: "Servicios", item: URL + "servicios.html" }]),
@@ -140,7 +140,7 @@ ${MUESTRA}${BOTON_PAL}
     sec("como-trabajo", "Cómo trabajo", pasos([
       ["Me cuentas qué necesitas", "Qué pieza es, para cuándo y dónde se va a ver. Si tienes logo y textos, me los pasas."],
       ["Precio cerrado en 24 h", "Te digo qué incluye, cuánto cuesta y la fecha de entrega, por escrito."],
-      ["Propuesta y cambios", "Te enseño el diseño y lo ajusto en dos rondas de cambios."],
+      ["Propuesta y cambios", "Te enseño el diseño y lo ajusto con una ronda de cambios."],
       ["Archivos y pago al final", "Te entrego el PDF listo para imprenta y la versión para el móvil. Pagas entonces."],
     ]), true),
     `<section class="l3 sv" id="cuando" aria-labelledby="cuando-h">
@@ -222,7 +222,7 @@ ${ZONA("Catálogos")}
 P.push({
   slug: "carteleria-rotulacion-gipuzkoa.html", miga: "Cartelería y rotulación",
   title: "Cartelería y rotulación en Gipuzkoa: diseño y gestión | OI Studio",
-  desc: "Diseño de carteles, lonas, roll-ups, escaparates y rótulos de fachada o vehículo en Gipuzkoa; la fabricación, con un rotulista. Precio en 24 h.",
+  desc: "Diseño de carteles, lonas, roll-ups, vinilos de escaparate y rótulos de fachada o vehículo en Gipuzkoa; la fabricación, con un rotulista. Precio en 24 h.",
   h1: "Cartelería y rotulación en Gipuzkoa",
   lede: "Diseño carteles, lonas, roll-ups, el vinilo de tu escaparate y el rótulo de tu fachada o tu furgoneta. Lo fabrica y lo coloca un rotulista o una imprenta; yo me encargo de que salga bien.",
   cond: ["No tengo taller: no fabrico ni coloco. Te cobro el diseño y la gestión, con precio cerrado en 24 horas."],
@@ -282,7 +282,7 @@ P.push({
   cond: ["La imprenta te factura la impresión a ti, al precio que has visto antes. Yo te cobro la gestión, con precio cerrado y sin comisión escondida."],
   mq: `<div class="mq">
 <div class="mq-ped">
-<h4>Pedido · catálogo de otoño</h4>
+<p class="mq-h">Pedido · catálogo de otoño</p>
 <ol>
 <li><i>${CHECK}</i>Archivo de imprenta, con sangrado</li>
 <li><i>${CHECK}</i>Tres presupuestos pedidos</li>
@@ -308,7 +308,7 @@ ${MUESTRA}
 <h2 class="tt" id="quien-paga-h">Quién paga qué</h2>
 <ul class="sv-lista reveal">
 <li>La impresión te la factura la imprenta, a ti, al precio del presupuesto que eliges.</li>
-<li>Yo te cobro la gestión, con precio cerrado antes de empezar y al final.</li>
+<li>Yo te cobro la gestión, con precio cerrado antes de empezar y pago al final.</li>
 <li>Si el diseño también es mío, te digo los dos precios juntos.</li>
 <li>Si ya tienes una imprenta de confianza, le paso los archivos y en paz.</li>
 </ul>
@@ -334,7 +334,7 @@ P.push({
   desc: "Dominios .eus, .es y .com, alojamiento web con https y correo profesional con el nombre de tu negocio, sin caer en spam. Gipuzkoa y España.",
   h1: "Dominio, alojamiento y correo profesional",
   lede: "Registro tu dominio, alojo tu web y te dejo el correo con el nombre de tu negocio, como info@tunegocio.eus, funcionando en el móvil y en el ordenador.",
-  cond: ["Con una web mía, el dominio y el alojamiento van dentro de la cuota de 28&nbsp;€/mes. Lo demás, con precio cerrado en 24 horas."],
+  cond: ["Con una web mía, el dominio y el alojamiento van dentro de la cuota (28&nbsp;€/mes; 40&nbsp;€/mes con tienda online). Lo demás, con precio cerrado en 24 horas."],
   mq: `<div class="mq">
 <div class="mq-mail">
 <div class="mq-mail__bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>hauspo.eus</div>
@@ -383,7 +383,7 @@ P.push({
   cond: ["Precio cerrado en 24 horas y pago al final. Si algo se resuelve mejor con una herramienta que ya existe, te lo digo antes."],
   mq: `<div class="mq">
 <div class="mq-pan">
-<h4>Solicitudes <span>hoy</span></h4>
+<p class="mq-h">Solicitudes <span>hoy</span></p>
 <div class="mq-pan__f"><span><b>2 noches · 14 y 15 de marzo</b><em>Pareja, habitación doble</em></span><span class="mq-pan__a"><button type="button" class="si" data-r="Aceptada">Aceptar</button><button type="button" data-r="Rechazada">Rechazar</button></span></div>
 <div class="mq-pan__f"><span><b>Mesa · sábado 21:00</b><em>6 personas, una trona</em></span><span class="mq-pan__a"><button type="button" class="si" data-r="Aceptada">Aceptar</button><button type="button" data-r="Rechazada">Rechazar</button></span></div>
 </div>

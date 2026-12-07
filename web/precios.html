@@ -40,7 +40,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
-<link rel="stylesheet" href="assets/styles.css?v=33"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .pre-hero{padding:118px 0 18px;text-align:center;}
@@ -228,6 +228,8 @@
 </div>
 </div>
 
+<main>
+
 <header class="pre-hero">
 <div class="container">
 <span class="eyebrow reveal" data-t="pre_eyebrow">Precios</span>
@@ -288,6 +290,7 @@
 /* 26/10: las dos webs (una página · con secciones) al mismo nivel; la presencia, aparte;
    la tienda, en una fila debajo */
 @media(min-width:760px){.pricing.pricing--dos{grid-template-columns:repeat(2,minmax(0,1fr));}#planes .price__desc{min-height:3.3em;}}
+#cuotas .pricing.pricing--dos{grid-template-columns:minmax(0,440px);justify-content:center;}
 .w-pz{max-width:880px;margin:26px auto 0;text-align:center;font-size:15.5px;line-height:1.55;color:var(--text-muted);}
 .w-pz a{color:var(--terra-link);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
 .lan{max-width:880px;margin:22px auto 0;display:grid;gap:14px 26px;align-items:center;padding:22px 24px;border:1px solid var(--border-strong);border-radius:var(--r-md);background:var(--surface);}
@@ -325,6 +328,7 @@
 .pk li{display:flex;gap:10px;font-size:14.5px;color:var(--text);}
 .pk li::before{content:"";flex:none;width:7px;height:7px;margin-top:8px;background:var(--terra-link);}
 .pk .btn{margin-top:auto;}
+#branding .pk__pr{margin-bottom:20px;}
 .pre-mu{padding:24px 0 8px;}
 .pre-mu__h{text-align:center;max-width:640px;margin:0 auto 28px;}
 .pre-mu__h h2{font-size:clamp(24px,3vw,34px);letter-spacing:-.01em;margin:0 0 8px;}
@@ -357,7 +361,7 @@
 <div class="lin__cab reveal">
 <span class="lin__num">1</span>
 <h2 class="lin__h" data-t="pre_l1_h">La web</h2>
-<p data-t="pre_l1_p">Para que te encuentren, te llamen o te compren. Cada web lleva la cuota de 28 €/mes, con el alojamiento y el dominio dentro.</p>
+<p data-t="pre_l1_p">Para que te encuentren, te llamen o te compren. Cada web lleva la cuota de 28 €/mes (40 €/mes la tienda online), con el alojamiento y el dominio dentro.</p>
 </div>
 <div class="pricing pricing--dos desliza" id="planes">
 <article class="price price--featured reveal" id="plan-una">
@@ -523,7 +527,7 @@
 <div class="pricing pricing--dos desliza">
 <article class="price price--featured reveal" id="plan-mant">
 <span class="price__halo" aria-hidden="true"></span>
-<div class="price__name" data-t="cuota_h">Una sola cuota · 28 €/mes</div>
+<div class="price__name" data-t="cuota_h">Cuota · 28 €/mes (40 €/mes con tienda online)</div>
 <div class="price__amount"><b>28€</b><span data-t="pre_mes">/mes</span></div>
 <a href="contacto.html" class="btn btn--accent btn--full" data-t="btn_presupuesto">Solicitar presupuesto</a>
 <ul class="price__list">
@@ -541,7 +545,7 @@
 </ul>
 </article>
 </div>
-<p class="carta-nota reveal"><strong>¿Ya tienes web y no la hice yo?</strong> Con <a href="mantenimiento-web-al-dia.html">Web al día</a> te la dejo al día sin rehacerla (120 € + IVA, una vez) y la cuido cada mes por 28 €/mes + IVA (primer año a precio fijo con compromiso de 12 meses; después, mes a mes y sin permanencia). Wix, Squarespace, WordPress o la que te hizo otro.</p>
+<p class="carta-nota reveal" data-t="pre_aldia"><strong>¿Ya tienes web y no la hice yo?</strong> Con <a href="mantenimiento-web-al-dia.html">Web al día</a> te la dejo al día sin rehacerla (120 € + IVA, una vez) y la cuido cada mes por 28 €/mes + IVA (primer año a precio fijo con compromiso de 12 meses; después, mes a mes y sin permanencia). Wix, Squarespace, WordPress o la que te hizo otro.</p>
 </div>
 </section>
 
@@ -737,6 +741,8 @@
 </div>
 </section>
 
+</main>
+
 <footer class="footer">
 <div class="container">
 <div class="footer__grid">
@@ -775,6 +781,8 @@
 <li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
 <li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
 <li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
 <li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
 </ul>
 </details>
@@ -788,6 +796,8 @@
 <li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
 <li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
 <li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
 </ul>
 </details>
 <details class="foot-g">
@@ -817,9 +827,9 @@
 <div class="footer__mark" aria-hidden="true">OI STUDIO</div>
 </footer>
 
-<script src="assets/i18n.js?v=59" defer></script>
-<script src="assets/main.js?v=21" defer></script>
-<script src="assets/calculadora.js?v=6" defer></script>
+<script src="assets/i18n.js?v=61" defer></script>
+<script src="assets/main.js?v=22" defer></script>
+<script src="assets/calculadora.js?v=7" defer></script>
 
 <!-- Pricing Glassmorphism + 3D Tilt -->
 <script>
@@ -882,6 +892,6 @@
   ops.forEach(function(b){ b.addEventListener('click', function(){ elegir(b); }); });
 })();
 </script>
-<script src="/assets/analitica.js?v=1" defer></script>
+<script src="/assets/analitica.js?v=2" defer></script>
 </body>
 </html>

@@ -15,6 +15,7 @@
 .wm.is-viva .wm__sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .wm.is-viva .wm__w{display:block;position:absolute;left:0;top:0;margin:0;font-family:"Gloock",var(--font-serif);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:1;white-space:nowrap;color:#191712;will-change:transform;z-index:1;transform-origin:0 0}
 .wm.is-viva .wm__cap{display:block;position:absolute;left:50%;top:0;width:24em;margin:0 0 0 -12em;font:600 12px/1.45 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;text-align:center;color:#6b655a;z-index:1;will-change:transform,opacity}
+@media(max-width:759px){.wm.is-viva .wm__cap{font-size:11px}}
 /* escenario 3D: cuelga del centro de la ventana; la hélice se mueve con un solo transform */
 .wm.is-viva .wm__esc{display:block;position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;pointer-events:none}
 .wm__hel{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d;will-change:transform}

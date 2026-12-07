@@ -40,6 +40,14 @@ export const MARCO_EU = [
   [`SEO local y Google Maps`, `SEO lokala eta Google Maps`],
   [`Guía de Google Business Profile`, `Google Business Profileren gida`],
   [`Ayudas para tu web en Gipuzkoa`, `Gipuzkoako zure webgunerako laguntzak`],
+  // 7/12/2026 (auditoría): guías nuevas del pie y mensajes de WhatsApp precargados (el enlace entero), con Itzultzaile Neuronala.
+  [`Diseño web profesional: qué incluye`, `Web diseinu profesionala: zer biltzen duen`],
+  [`Página web en euskera y castellano`, `Webgunea euskaraz eta gaztelaniaz`],
+  [`Revisión gratis de tu web`, `Zure webgunea doan berrikustea`],
+  [`Web al día: cuidar tu web`, `Weba egunean: zaindu zure webgunea`],
+  [`https://wa.me/34611497409?text=Hola%2C%20vengo%20de%20tu%20web%20y%20quiero%20informaci%C3%B3n%20para%20la%20web%20de%20mi%20negocio.`, `https://wa.me/34611497409?text=Kaixo%2C%20zure%20webgunetik%20nator%20eta%20nire%20negozioaren%20webgunerako%20informazioa%20nahi%20dut.`],
+  [`https://wa.me/34611497409?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20la%20web%20de%20mi%20negocio.`, `https://wa.me/34611497409?text=Kaixo%2C%20nire%20negozioaren%20webgunerako%20informazioa%20nahi%20dut.`],
+  [`https://wa.me/34611497409?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20presencia%20en%20Google%20de%20mi%20negocio.`, `https://wa.me/34611497409?text=Kaixo%2C%20nire%20negozioak%20Googlen%20duen%20presentziari%20buruzko%20informazioa%20nahi%20dut.`],
 ];
 
 /* Textos que se repiten en todas las páginas de zona. */
@@ -66,7 +74,7 @@ export const COMUNES = [
   // Cifras
   [`Desde Tolosa`, `Tolosatik`],
   [`Habitantes`, `Biztanle`],
-  [`Desde, precio cerrado`, `Gutxieneko prezio itxia`],
+  [`Desde + IVA, precio cerrado`, `Gutxieneko prezio itxia, gehi BEZa`],
   [`Propuesta`, `Proposamena`],
 
   // Sectores
@@ -114,8 +122,8 @@ export const COMUNES = [
   [`Bar restaurante, muestra de web para negocio local`, `Taberna-jatetxea, tokiko negozio baterako web lagina`],
   [`Electricista, muestra de web para negocio local`, `Elektrikaria, tokiko negozio baterako web lagina`],
   [`Tienda de bicicletas, muestra de web para negocio local`, `Bizikleta denda, tokiko negozio baterako web lagina`],
-  [`No enseño capturas: las muestras del <a href="../trabajos.html" class="link-terra">portfolio</a> están online y puedes abrirlas.`,
-   `Ez dut pantaila-argazkirik erakusten: <a href="../trabajos.html" class="link-terra">portfolioko</a> laginak sarean daude eta ireki ditzakezu.`],
+  [`Las muestras del <a href="../trabajos.html" class="link-terra">portfolio</a> están online y puedes abrirlas.`,
+   `<a href="../trabajos.html" class="link-terra">Portfolioaren</a> laginak online daude eta ireki ditzakezu.`],
 
   // Proceso
   [`Proceso`, `Prozesua`],
@@ -159,8 +167,8 @@ export const ZONAS_EU = {
       [`OI Studio — Diseño web en Donostia-San Sebastián`, `OI Studio — Web diseinua Donostian`],
       [`Diseño web en Donostia-San Sebastián`, `Web diseinua Donostian`],
       [`Diseño web en <span class="grad">Donostia-San Sebastián</span>`, `Web diseinua <span class="grad">Donostian</span>`],
-      [`Aquí hay agencias de sobra y presupuestos de cinco cifras. Yo trabajo con el negocio de barrio que necesita una web buena sin pagar precio de capital.`,
-       `Hemen agentzia ugari dago, eta bost zifrako aurrekontuak. Nik auzoko negozioarekin lan egiten dut: web on bat behar duenarekin, hiriburuko preziorik ordaindu gabe.`],
+      [`Aquí hay agencias de sobra. Yo trabajo con el negocio de barrio que necesita una web buena sin pagar precio de capital.`,
+       `Hemen agentziak soberan daude. Nik auzoko negozioarekin lan egiten dut: web on bat behar duenarekin, hiriburuko preziorik ordaindu gabe.`],
       [`Cafetería en Donostia-San Sebastián`, `Kafetegia Donostian`],
       [`Qué necesita un negocio de Donostia-San Sebastián`, `Zer behar du Donostiako negozio batek`],
       [`Donostia es el mercado más competido de Gipuzkoa: estudios grandes, agencias con equipo comercial y presupuestos que empiezan donde los míos acaban. Mi hueco no es competir por la cuenta de una multinacional, sino atender al comercio de Gros, Egia o Amara que necesita una web rápida y bien posicionada en su barrio, con precio cerrado.`,
@@ -182,8 +190,8 @@ export const ZONAS_EU = {
        `Donostiako zure negozioa ulertzen dut, eta benetan lagun zaitzakedan ala ez.`],
       [`Cerca de Donostia-San Sebastián`, `Donostiatik gertu`],
       [`¿Trabajas con negocios de Donostia-San Sebastián?`, `Donostiako negozioekin lan egiten duzu?`],
-      [`Sí. Estoy a 26 km, así que lo normal es una primera visita presencial para ver el negocio y seguir por videollamada y WhatsApp. En Donostialdea trabajo así habitualmente.`,
-       `Bai. 26 km-ra nago; beraz, ohikoena lehen bisita aurrez aurre egitea da, negozioa ikusteko, eta gero bideodeiz eta WhatsApp bidez jarraitzea. Donostialdean horrela lan egiten dut normalean.`],
+      [`Sí. Estoy a 26 km, así que lo normal es una primera visita presencial para ver el negocio y seguir por videollamada y WhatsApp.`,
+       `Bai. 26 km-ra nago; beraz, ohikoena lehen bisita aurrez aurre egitea da, negozioa ikusteko, eta gero bideodeiz eta WhatsApp bidez jarraitzea.`],
       [`¿Cuánto cuesta una web para un negocio de Donostia-San Sebastián?`, `Zenbat balio du Donostiako negozio baten webguneak?`],
       [`Lo mismo que para uno de Tolosa: 420€ una web de una página y 540€ una web con secciones, más IVA, pago único, 30 días de ajustes gratis y, después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia). Ni los 26 km ni la comarca cambian la cifra, y la recibes cerrada por escrito.`,
        `Tolosako batek bezala: 420 € orrialde bateko webgune batek eta 540 € atalak dituen webgune batek, gehi BEZa, ordainketa bakarra, 30 eguneko doikuntzak doan eta, ondoren, webgune bakoitzak hilean eramaten duen 28 €-ko kuota (ostatua, domeinua, kopiak eta gehienez 3 aldaketa hilean, iraunkortasunik gabe). Ez 26 kilometroek ez eskualdeak ez dute kopurua aldatzen, eta idatziz jasotzen duzu.`],
@@ -204,12 +212,13 @@ export const ZONAS_EU = {
   },
 
   "zonas/tolosa.html": {
+    // 7/12/2026 (revisión de la auditoría): descripciones con «+ IVA»; la frase del precio, de Itzultzaile Neuronala (auditoria-web/euskera/salida6.txt).
     // 10/11: página de Tolosa en euskera (auditoría SEO). Itzultzaile Neuronala.
     title: "Web diseinua Tolosan: webguneak negozioentzat | OI Studio",
-    desc: "Web diseinua eta webguneak Tolosako negozioentzat (Tolosaldea). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan.",
+    desc: "Web diseinua eta webguneak Tolosako negozioentzat (Tolosaldea). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan.",
     pares: [
-      [`Diseño y desarrollo de páginas web para negocios de Tolosa (Tolosaldea). Precio cerrado desde 420€, propuesta en 48h. Estudio en Tolosa.`,
-       `Web diseinua eta webguneak Tolosako negozioentzat (Tolosaldea). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan.`],
+      [`Diseño y desarrollo de páginas web para negocios de Tolosa (Tolosaldea). Precio cerrado desde 420 € + IVA, propuesta en 48 h. Estudio en Tolosa.`,
+       `Web diseinua eta webguneak Tolosako negozioentzat (Tolosaldea). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan.`],
       [`Diseño web en <span class="grad">Tolosa</span>`, `Web diseinua <span class="grad">Tolosan</span>`],
       [`Aquí tengo el estudio. Trabajo con negocios de Tolosa a pie, sin desplazamientos ni cita eterna.`, `Hemen daukat estudioa. Tolosako negozioekin lan egiten dut oinez, joan-etorririk eta betiko hitzordurik gabe.`],
       [`Panadería en Tolosa`, `Okindegia Tolosan`],
@@ -239,11 +248,9 @@ export const ZONAS_EU = {
       [`¿Merece la pena el SEO en un municipio de unos 20.000 habitantes?`, `Merezi al du SEOk 20.000 biztanle inguruko udalerri batean?`],
       [`Sí. En un municipio de este tamaño hay competencia real por las búsquedas de cada sector, y las primeras posiciones del mapa se llevan casi todos los clics. La web se orienta a Tolosa y a Tolosaldea, y se trabaja junto con tu ficha de Google Business, que repaso en <a href="../google-business-profile-guia.html">esta guía</a>.`, `Bai. Tamaina horretako udalerri batean benetako lehia dago sektore bakoitzeko bilaketak egiteko, eta maparen lehen posizioek ia klik guztiak egiten dituzte. Webgunea Tolosara eta Tolosaldera bideratuta dago, eta Google Businesseko zure fitxarekin batera lantzen da. <a href="../google-business-profile-guia.html">Gida honetan</a> berrikusten dut.`],
       [`Sí. En un municipio de este tamaño hay competencia real por las búsquedas de cada sector, y las primeras posiciones del mapa se llevan casi todos los clics. La web se orienta a Tolosa y a Tolosaldea, y se trabaja junto con tu ficha de Google Business, que repaso en esta guía.`, `Bai. Tamaina horretako udalerri batean benetako lehia dago sektore bakoitzeko bilaketak egiteko, eta maparen lehen posizioek ia klik guztiak egiten dituzte. Webgunea Tolosara eta Tolosaldera bideratuta dago, eta Google Businesseko zure fitxarekin batera lantzen da. Gida honetan berrikusten dut.`],
-      [`¿Trabajas con negocios de Tolosa de verdad o solo a distancia?`, `Benetan lan egiten duzu Tolosako negozioekin edo urrutitik bakarrik?`],
-      [`Con negocios de Tolosa trabajo en persona: el estudio está aquí. Quedamos en tu local, hago las fotos si hace falta y la propuesta te la enseño delante. Lo del día a día lo resolvemos por WhatsApp.`, `Tolosako negozioekin zuzenean lan egiten dut: estudioa hemen dago. Zure lokalean geratuko gara, argazkiak egingo ditut behar izanez gero, eta proposamena aurrean erakutsiko dizut. Egunerokoa WhatsApp bidez ebazten dugu.`],
       [`¿Puedo verlo antes de decidir?`, `Ikus dezaket erabaki aurretik?`],
-      [`Claro. No enseño capturas: las muestras del <a href="../trabajos.html">portfolio</a> están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`, `Jakina. <a href="../trabajos.html">Portfolioko laginak</a> argitaratuta daude eta ireki eta zeharkatu daitezke. Horiekin eta 48 orduko proposamenarekin nahikoa informazio duzu konpromisorik gabe erabakitzeko.`],
-      [`Claro. No enseño capturas: las muestras del portfolio están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`, `Jakina. Portfolioko laginak argitaratuta daude eta ireki eta zeharkatu daitezke. Horiekin eta 48 orduko proposamenarekin nahikoa informazio duzu konpromisorik gabe erabakitzeko.`],
+      [`Claro. Las muestras del <a href="../trabajos.html">portfolio</a> están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`, `Jakina. <a href="../trabajos.html">Portfolioko laginak</a> argitaratuta daude eta ireki eta zeharkatu daitezke. Horiekin eta 48 orduko proposamenarekin nahikoa informazio duzu konpromisorik gabe erabakitzeko.`],
+      [`Claro. Las muestras del portfolio están publicadas y se pueden abrir y recorrer. Con ellas y la propuesta en 48 h tienes información suficiente para decidir sin compromiso.`, `Jakina. Portfolioko laginak argitaratuta daude eta ireki eta zeharkatu daitezke. Horiekin eta 48 orduko proposamenarekin nahikoa informazio duzu konpromisorik gabe erabakitzeko.`],
       [`¿Tienes un negocio en Tolosa?`, `Ba al duzu negoziorik Tolosan?`],
       [`En 48 horas tienes la propuesta con el precio cerrado. Gratis, y si no encaja no pasa nada.`, `Proposamena bidaltzen dizut prezioa 48 ordutan itxita dagoela. Doan da, eta egokitzen ez bada, ez da ezer gertatzen.`],
       [`Diseño web en Tolosa`, `Web diseinua Tolosan`],
@@ -254,15 +261,15 @@ export const ZONAS_EU = {
 
   "zonas/irun.html": {
     title: "Web diseinua Irunen: webguneak negozioentzat | OI Studio",
-    desc: "Web diseinua eta webguneak Irungo negozioentzat (Bidasoa). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan, 45 km-ra.",
+    desc: "Web diseinua eta webguneak Irungo negozioentzat (Bidasoa). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan, 45 km-ra.",
     pares: [
       [`¿Haces SEO para negocios de Irun?`, `Irungo negozioentzat SEOa egiten duzu?`],
       [`Sí, SEO local básico en todas las webs: títulos y descripciones con Irun, estructura, velocidad y ficha de Google Business. El SEO avanzado, con campañas continuas, se contrata aparte.`, `Bai, tokiko oinarrizko SEOa webgune guztietan: Irun duten izenburuak eta azalpenak, egitura, abiadura eta Google Business fitxa. SEO aurreratua, etengabeko kanpainekin, bereiz kontratatzen da.`],
       [`toda Bidasoa`, `Bidasoa osoa`],
       [`Irun paga parte de poner tu web en euskera`, `Irunek zure webgunea euskaratzearen zati bat ordaintzen du`],
-      [`Se convoca cada año (en 2026, hasta el 30 de octubre): hasta el 75 % si la web queda solo en euskera (máximo 1.000 €) y el 50 % si es bilingüe (máximo 600 €).`, `Urtero deitzen da (2026an, urriaren 30era arte): % 75 arte webgunea euskara hutsean geratzen bada (gehienez 1.000 €) eta % 50 elebiduna bada (gehienez 600 €).`],
-      [`Diseño y desarrollo de páginas web para negocios de Irun (Bidasoa). Precio cerrado desde 420€, propuesta en 48h. Estudio en Tolosa, a 45 km.`,
-       `Web diseinua eta webguneak Irungo negozioentzat (Bidasoa). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan, 45 km-ra.`],
+      [`Se convoca cada año: hasta el 75 % si la web queda solo en euskera (máximo 1.000 €) y el 50 % si es bilingüe (máximo 600 €). La de 2026 cerró el 30 de octubre: vuelve a mirarla el año que viene.`, `Urtero deitzen da: % 75eraino webgunea euskaraz bakarrik geratzen bada (gehienez 1.000 €) eta % 50eraino elebiduna bada (gehienez 600 €). 2026koa urriaren 30ean itxi zen; hurrengo urtean begiraiozu berriro.`],
+      [`Diseño y desarrollo de páginas web para negocios de Irun (Bidasoa). Precio cerrado desde 420 € + IVA, propuesta en 48 h. Estudio en Tolosa, a 45 km.`,
+       `Web diseinua eta webguneak Irungo negozioentzat (Bidasoa). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan, 45 km-ra.`],
       [`OI Studio — Diseño web en Irun`, `OI Studio — Web diseinua Irunen`],
       [`Diseño web en Irun`, `Web diseinua Irunen`],
       [`Diseño web en <span class="grad">Irun</span>`, `Web diseinua <span class="grad">Irunen</span>`],
@@ -270,8 +277,8 @@ export const ZONAS_EU = {
        `Muga, logistika eta bi herrialdetako bezeroak dituen merkataritza. Webguneak berdin funtzionatu behar du Hendaiatik bilatzen duenarentzat ere.`],
       [`Restaurante en Irun`, `Jatetxea Irunen`],
       [`Qué necesita un negocio de Irun`, `Zer behar du Irungo negozio batek`],
-      [`Irun tiene una particularidad que no comparte con ningún otro sitio de Gipuzkoa: parte de tu clientela busca en francés y desde el otro lado de la muga. Si tu web solo existe en castellano, renuncias a un mercado que tienes a cinco minutos. Añadir una versión en francés suele ser la mejora más rentable aquí.`,
-       `Irunek Gipuzkoako beste inongo tokik ez duen berezitasun bat du: zure bezeroen zati batek frantsesez bilatzen du, mugaren beste aldetik. Zure webgunea gaztelaniaz bakarrik badago, bost minutura duzun merkatu bati uko egiten diozu. Frantsesezko bertsio bat gehitzea izan ohi da hemen hobekuntzarik errentagarriena.`],
+      [`Irun tiene una particularidad que comparten pocos sitios de Gipuzkoa: parte de tu clientela busca en francés y desde el otro lado de la muga. Si tu web solo existe en castellano, renuncias a un mercado que tienes a cinco minutos. Una versión en francés llega a ese público.`,
+       `Irunek badu berezitasun bat, Gipuzkoako toki gutxik partekatzen dutena: zure bezeroen zati batek frantsesez bilatzen du, mugaren beste aldetik. Zure webgunea gaztelaniaz bakarrik badago, bost minutura duzun merkatu bati uko egiten diozu. Frantsesezko bertsio bat iristen da publiko horretara.`],
       [`Puedo montar la web en castellano, euskera y francés — mismo diseño, tres públicos.`,
        `Webgunea gaztelaniaz, euskaraz eta frantsesez egin dezaket — diseinu bera, hiru publiko.`],
       [`Comercio y retail`, `Merkataritza eta txikizkako salmenta`],
@@ -283,8 +290,8 @@ export const ZONAS_EU = {
        `Irungo zure negozioa ulertzen dut, eta benetan lagun zaitzakedan ala ez.`],
       [`Cerca de Irun`, `Irundik gertu`],
       [`Estoy en Irun, ¿es un problema?`, `Irunen nago; arazoa al da?`],
-      [`Ninguno. Son 45 km, así que trabajo en remoto salvo cuando merece la pena acercarse. Que esté en Tolosa y tú en Bidasoa no cambia ni el resultado ni el trato: hablamos por WhatsApp casi a diario.`,
-       `Bat ere ez. 45 km dira; beraz, urrutitik lan egiten dut, hurbiltzea merezi duenean izan ezik. Ni Tolosan egoteak eta zu Bidasoan egoteak ez du aldatzen ez emaitza ez tratua: WhatsApp bidez ia egunero hitz egiten dugu.`],
+      [`Ninguno. Son 45 km, así que trabajo en remoto salvo cuando merece la pena acercarse. Que esté en Tolosa y tú en Bidasoa no cambia ni el resultado ni el trato.`,
+       `Bat ere ez. 45 km dira; beraz, urrutitik lan egiten dut, hurbiltzea merezi duenean izan ezik. Ni Tolosan egoteak eta zu Bidasoan egoteak ez du aldatzen ez emaitza ez tratua.`],
       [`¿Cobras desplazamiento hasta Irun?`, `Irunera joateagatik kobratzen duzu?`],
       [`No. Ni desplazamiento ni recargo por comarca: la web de una página cuesta desde 420€ y la web con secciones, desde 540€, más IVA, igual que para un negocio de la calle de al lado, con 30 días de ajustes gratis y, después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia).`,
        `Ez. Ez desplazamendurik, ez eskualde bakoitzeko errekargurik: orrialde baten webguneak 420 €-tik gora balio du, eta webguneak, berriz, sekzioekin, 540 €-tik gora, gehi BEZa, ondoko kaleko negozio batentzat bezala, 30 eguneko doikuntzarekin doan, eta, ondoren, webgune bakoitzak hilean 28 €-ko kuota darama (ostatua, domeinua, kopiak eta gehienez 3 aldaketa hilean, iraunkortasunik gabe).`],
@@ -306,13 +313,13 @@ export const ZONAS_EU = {
 
   "zonas/zarautz.html": {
     title: "Web diseinua Zarautzen: webguneak negozioentzat | OI Studio",
-    desc: "Web diseinua eta webguneak Zarautzko negozioentzat (Urola Kosta). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan, 35 km-ra.",
+    desc: "Web diseinua eta webguneak Zarautzko negozioentzat (Urola Kosta). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan, 35 km-ra.",
     pares: [
       [`toda Urola Kosta`, `Urola Kosta osoa`],
       [`Zarautz paga parte de tu web en euskera`, `Zarautzek zure webgunea euskaraz jartzearen zati bat ordaintzen du`],
-      [`Se convoca cada año (en 2026, del 15 de abril al 27 de mayo): el 50 % de la web íntegramente en euskera, hasta 350 €.`, `Urtero deitzen da (2026an, apirilaren 15etik maiatzaren 27ra): euskara hutsean dagoen webgunearen % 50, gehienez 350 €.`],
-      [`Diseño y desarrollo de páginas web para negocios de Zarautz (Urola Kosta). Precio cerrado desde 420€, propuesta en 48h. Estudio en Tolosa, a 35 km.`,
-       `Web diseinua eta webguneak Zarautzko negozioentzat (Urola Kosta). Prezio itxia 420€-tik eta proposamena 48 ordutan. Estudioa Tolosan, 35 km-ra.`],
+      [`Se convoca cada año: el 50 % de la web solo en euskera (hasta 450 €) o el 40 % si se abre siempre en euskera y ofrece otros idiomas (hasta 360 €). La de 2026 fue del 15 de abril al 27 de mayo: vuelve a mirarla el año que viene.`, `Urtero deitzen da: % 50 webgunea euskaraz bakarrik badago (450 € arte) edo % 40 beti euskaraz irekitzen bada eta beste hizkuntza batzuk eskaintzen baditu (360 € arte). 2026koa apirilaren 15etik maiatzaren 27ra izan zen; begiratu berriro datorren urtean.`],
+      [`Diseño y desarrollo de páginas web para negocios de Zarautz (Urola Kosta). Precio cerrado desde 420 € + IVA, propuesta en 48 h. Estudio en Tolosa, a 35 km.`,
+       `Web diseinua eta webguneak Zarautzko negozioentzat (Urola Kosta). Prezioa itxita 420 €-tik aurrera + BEZa eta proposamena 48 ordutan. Estudioa Tolosan, 35 km-ra.`],
       [`OI Studio — Diseño web en Zarautz`, `OI Studio — Web diseinua Zarautzen`],
       [`Diseño web en Zarautz`, `Web diseinua Zarautzen`],
       [`Diseño web en <span class="grad">Zarautz</span>`, `Web diseinua <span class="grad">Zarautzen</span>`],
@@ -381,4 +388,5 @@ export const NEUTRAS = [
   "Donostia-San Sebastián", "Donostia", "Irun", "Zarautz", "Orio", "Zumaia", "Hondarribia", "Errenteria", "Hernani",
   "Lasarte-Oria", "Ibarra", "Villabona", "Anoeta", "Alegia", "Andoain", "Beasain", "Azpeitia",
   "Zumarraga", "Ordizia", "Eibar", "Bergara", "Irura", "Zizurkil", "Berastegi", "Asteasu", "Oñati", "Arrasate-Mondragón",
+  "Pasaia", "Astigarraga", "Lezo", "Urnieta", "Usurbil", "Oiartzun", "Aia", "Zestoa",
 ];

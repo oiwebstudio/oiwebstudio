@@ -61,27 +61,28 @@ const META = {
   },
   "trabajos.html": {
     title: "Webgune adibideak negozio lokalentzat | OI Studio",
-    // 26/10/2026, nueve muestras (HAUSPO), con Itzultzaile Neuronala tal cual.
-    desc: "Tolosan egindako webguneak: bi kasu erreal (Errotatxo eta A.Berri, bere iritziarekin) eta 36 lagin nabigagarri tokiko negozioetarako.",
+    // 7/12/2026 (auditoría): sin número de muestras, como en castellano; con Itzultzaile Neuronala tal cual.
+    desc: "Tolosan egindako webguneak: Errotatxo eta A.Berri, bezeroentzat argitaratuak, eta sektoreko lagin nabigagarriak tokiko negozioentzat.",
   },
   "sobre-mi.html": {
     title: "OI Studio: web diseinua Tolosan ingeniaritza metodoarekin",
-    desc: "Web diseinua Tolosan Gipuzkoako tokiko negozioetarako, ingeniaritza metodoarekin: beti hitz egiten duzu zure webgunea eraikitzen duenarekin.",
+    // 7/12/2026 (auditoría): la misma descripción que en castellano, con Itzultzaile Neuronala tal cual.
+    desc: "OI Studio: webgune politak, IA duten automatizazioak eta brandinga Tolosan eta Gipuzkoan. Prestakuntzako ingeniari mekanikoa: zure webgunea eraikitzen duenarekin hitz egiten duzu beti.",
   },
   // 21/10/2026, con Itzultzaile Neuronala («azterketa» → «berrikuspena», como en la página).
   "seo-posicionamiento-google.html": {
     // 23/10/2026: «Presencia en Google y en las IAs», con Itzultzaile Neuronala.
     title: "Presentzia Googlen eta IAetan: SEO lokala Tolosan | OI Studio",
-    desc: "Google fitxa osoa, erreseinen QR, Bing eta Apple Maps, eta Google eta ChatGPT nola ikusten zaituzten: 120 € + BEZ. Presentzia-kuota, 28 € hilean. SEO lokala Tolosan eta Gipuzkoan.",
+    desc: "Google fitxa osoa, erreseinen QR, Bing eta Apple Maps, eta Google eta ChatGPT nola ikusten zaituzten: 120 € + BEZ. Presentzia-kuota, 28 € hilean.",
   },
   // 28/10/2026: automatizaciones y branding salen de la portada a su página, con Itzultzaile Neuronala (solo espacios ante «€» y «erreseinak», como en el resto del sitio).
   "automatizaciones.html": {
     title: "Gipuzkoako negozioetarako automatizazioak | OI Studio",
-    desc: "Gipuzkoako negozioetarako automatizazioak: erreserbak eta hitzorduak komisiorik gabe, Googleko zure fitxa eta zure erreseinak egunean. Adimen artifizialak zer zati egiten duen esango dizut. 120 €-tik aurrera + BEZa.",
+    desc: "Gipuzkoako negozioetarako automatizazioak: erreserbak eta hitzorduak komisiorik gabe, Googleko zure fitxa eta zure erreseinak egunean.",
   },
   "branding.html": {
     title: "Branding eta logoen diseinua Gipuzkoan, 220 €-tik aurrera | OI Studio",
-    desc: "Logotipoa eta nortasun korporatiboa diseinatzea Gipuzkoako negozioetarako: logoa 220 €, identitatea 440 € eta marka osoa 820 € + BEZ. Bi proposamen, bi txanda eta ordainketa amaieran.",
+    desc: "Logotipoa eta nortasun korporatiboa diseinatzea Gipuzkoako negozioetarako: logoa 220 €, identitatea 440 € eta marka osoa 820 € + BEZ.",
   },
 };
 
@@ -436,6 +437,8 @@ for (const pagina of [...PAGINAS, ...ZONAS]) {
      esta página. El idioma lo decide la URL, no el navegador. */
   html = html.replace(/[ \t]*<script[^>]*src="[^"]*i18n\.js[^"]*"[^>]*><\/script>\s*\n?/gi, "");
   html = absolutizarRutas(html, pagina);
+  // 7/12/2026 (auditoría D5-12): en euskera, «IA» del menú y del pie lleva a la página de IA en euskera.
+  html = html.replace(/href="\/ia-para-negocios-gipuzkoa\.html"(?=[^>]*data-t="(?:nav_ia|ft_ia)")/g, 'href="/adimen-artifiziala-negozioentzat-gipuzkoa.html"');
   html = ajustarCabecera(html, pagina);
   if (!esZona) html = ldEuskera(html, pagina);
   html = enlazarSelectorIdioma(html, pagina);

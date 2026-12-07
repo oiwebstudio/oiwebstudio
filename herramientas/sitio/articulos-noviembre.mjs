@@ -18,7 +18,7 @@ export const ARTICULOS_NOV = [
 {
   slug: "cuanto-cuesta-un-logo",
   fecha: FECHA,
-  title: "Cuánto cuesta un logo para tu negocio en 2026",
+  title: "Precio de un logo en 2026: cuánto cuesta y qué incluye",
   headline: "Cuánto cuesta un logo para tu negocio en 2026: rangos, qué debe incluir y qué preguntar",
   desc: "Cuánto cuesta un logo en 2026 según quién lo haga, qué debe incluir cobre lo que cobre y qué preguntar antes de encargarlo. Con mis precios: desde 220 € + IVA.",
   ogdesc: "Lo que cuesta un logo según quién lo haga, qué debe incluir y qué preguntar antes de encargarlo.",
@@ -36,7 +36,7 @@ ${tabla(["Quién lo hace", "Rango orientativo", "Qué sueles recibir"], [
   ["Estudio o agencia pequeña", "1.000–5.000 €", "Estudio previo, manual básico y aplicaciones"],
   ["Agencia de branding", "5.000–20.000 €", "Estrategia de marca completa, para empresas grandes"],
 ])}
-<p>De los estudios de Gipuzkoa que he mirado, casi ninguno publica su precio: lo normal es pedir presupuesto. Por eso conviene saber qué estás comparando.</p>
+<p>Muchos estudios no publican su precio y piden presupuesto. Por eso conviene saber qué estás comparando.</p>
 
 <h2 id="por-que-cambia">Por qué cambia tanto el precio</h2>
 <p>Dibujar un símbolo es la parte pequeña. Lo que mueve el precio es todo lo demás:</p>
@@ -133,7 +133,7 @@ ${tabla(["Tu situación", "Qué te basta", "Mi precio"], [
 <ul>
 <li><strong>Pocos colores.</strong> Uno o dos que te identifiquen y uno neutro para el texto.</li>
 <li><strong>Dos tipos de letra, como mucho.</strong> Uno con carácter para los títulos y otro que se lea bien.</li>
-<li><strong>Pruébalo en pequeño.</strong> Si tu logo no se entiende en el perfil de Instagram, en un móvil, habrá que simplificarlo.</li>
+<li><strong>Pruébalo en pequeño.</strong> Si tu logo no se entiende en el perfil de Instagram o en la pantalla de un móvil, habrá que simplificarlo.</li>
 </ul>
 <p>Si trabajas en euskera y en castellano, comprueba también que el nombre y el lema funcionan en los dos.</p>
 ${consejo("Haz la marca antes que la web, o a la vez. Así la web sale con tus letras y tus colores desde el principio, y no hay que rehacer nada.")}

@@ -89,7 +89,8 @@ ${cta("Doan erakutsiko dizut zer dioen adimen artifizial batek zure negozioari b
     ["Nire negozioak adimen artifizialeko agente bat behar du?", "Ia inoiz ez hasieran. Adimen artifizialeko agente bat zereginak bakarrik egiten dituen programa bat da, adibidez, mezuak erantzutea edo erreserbak hartzea. Negozio txiki bati konpentsatu egiten dio, lehenago, Googleren fitxa, erantzundako erreseinak eta webgunean erreserbak izatea. Denbora kentzen dizunak justifikatzen badu, aztertu eta 24 orduko epean esango dizut prezioa."],
     ["Zer desberdintasun dago honen eta adimen artifizialeko aholkularitza baten artean?", "Ez naizela aldez aurreko analisi bat kobratzen hasten. Doan erakutsiko dizut Googlek eta adimen artifizial batek zutaz diotena, gauza bat edo bi proposatzen dizkizut prezio itxiarekin, eta azkenean ordaintzen dituzu, funtzionatzen dutenean."],
   ],
-  cierre: `<a href="${ES}.html" hreflang="es" lang="es">Orrialde hau gaztelaniaz dago.</a>`,
+  // 7/12/2026 (auditoría B11-08): enlace a la página de Tolosa en euskera, que solo recibía enlaces de su gemela.
+  cierre: `<a href="adimen-artifiziala-negozioentzat-tolosa.html">Tolosa eta Tolosaldeko negozioetarako adimen artifiziala</a></p>\n<p><a href="${ES}.html" hreflang="es" lang="es">Orrialde hau gaztelaniaz dago.</a>`,
 };
 
 let h = pagina(a).replace(/\r?\n/g, "\n");
@@ -100,8 +101,10 @@ h = h.replace('<html lang="es">', '<html lang="eu">')
   .replace('"inLanguage": "es"', '"inLanguage": "eu"')
   .replace(`<link rel="canonical" href="${URL_EU}"/>`, `<link rel="canonical" href="${URL_EU}"/>\n<link rel="alternate" hreflang="es" href="${URL_ES}"/>\n<link rel="alternate" hreflang="eu" href="${URL_EU}"/>\n<link rel="alternate" hreflang="x-default" href="${URL_ES}"/>`)
   .replace(/"name": "Inicio"/, '"name": "Hasiera"')
-  .replace(/"name": "Artículos"/, '"name": "Artikuluak"');
-h = h.replace('"@graph": [', '"@graph": [\n    ' + JSON.stringify({ ...ldServicio(a), name: "Enpresa bakoitzari egokitutako adimen artifizialeko soluzioak", serviceType: "Adimen artifiziala eta automatizazioak negozio txikientzat", description: a.ogdesc }) + ",");
+  .replace(/"name": "Artículos"/, '"name": "Artikuluak"')
+  /* Última revisión del texto (14/11/2026): no la de la primera versión. */
+  .replace(/"dateModified": "[^"]*"/, '"dateModified": "2026-11-14"');
+h = h.replace('"@graph": [', '"@graph": [\n    ' + JSON.stringify({ ...ldServicio(a), offers: undefined, name: "Enpresa bakoitzari egokitutako adimen artifizialeko soluzioak", serviceType: "Adimen artifiziala eta automatizazioak negozio txikientzat", description: a.ogdesc }) + ",");
 
 /* Títulos en mayúsculas, como la página en castellano. */
 h = h.replace("<body>", '<body class="ia-pg">')
@@ -119,7 +122,13 @@ h = h.replace(/<script src="assets\/i18n\.js[^"]*"><\/script>\n?/, "");
 h = h.replace('<p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> /', '<p class="crumbs"><a href="eu/index.html">Hasiera</a> / <a href="articulos.html">Artikuluak</a> /')
   .replace('<p class="crumbs"><a href="eu/index.html">Inicio</a> / <a href="articulos.html">Artículos</a> /', '<p class="crumbs"><a href="eu/index.html">Hasiera</a> / <a href="articulos.html">Artikuluak</a> /')
   .replace(/<div class="art-meta">[\s\S]*?<\/div>\n/, "")
-  .replace('<h2 id="faq">Preguntas frecuentes</h2>', '<h2 id="faq">Ohiko galderak</h2>');
+  .replace('<h2 id="faq">Preguntas frecuentes</h2>', '<h2 id="faq">Ohiko galderak</h2>')
+  .replaceAll('aria-label="Abrir menú"', 'aria-label="Ireki menua"')
+  .replaceAll('aria-label="Escribir por WhatsApp"', 'aria-label="Idatzi WhatsApp bidez"')
+  .replaceAll('aria-label="Llamar al 611 49 74 09"', 'aria-label="Deitu 611 49 74 09 zenbakira"');
+/* 7/12/2026 (auditoría): WhatsApp precargado en euskera (Itzultzaile Neuronala) y la entrada «IA» del menú y del pie a esta página. */
+h = h.replace(/(<a class="wa-float" href=")[^"]*"/, `$1${WA}?text=${encodeURIComponent("Kaixo, zure webguneko artikulu bat irakurri dut eta informazio gehiago nahi dut.")}"`)
+  .replace(/href="ia-para-negocios-gipuzkoa\.html"(?=[^>]*data-t="(?:nav_ia|ft_ia)")/g, `href="${EUS}.html"`);
 
 fs.writeFileSync(path.join(WEB, `${EUS}.html`), h);
 

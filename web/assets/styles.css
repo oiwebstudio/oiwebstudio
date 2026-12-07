@@ -1088,8 +1088,9 @@ body::after {
 
 /* Checkbox RGPD del formulario */
 .check-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--text-muted); cursor: pointer; margin-top: 4px; }
-.check-row input { width: 17px; height: 17px; margin-top: 2px; accent-color: var(--accent); cursor: pointer; flex-shrink: 0; }
+.check-row input { width: 24px; height: 24px; margin-top: -2px; accent-color: var(--accent); cursor: pointer; flex-shrink: 0; }
 .check-row a { color: var(--accent); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+.check-row + .btn { margin-top: 16px; }
 
 /* Parallax sutil del mockup del hero, ligado al scroll (CSS puro) */
 @supports (animation-timeline: view()) {
@@ -1133,7 +1134,7 @@ h1 { view-transition-name: oi-titular; }
 .marco-portatil__base { height: 12px; margin: 0 -5%; border-radius: 0 0 16px 16px; background: linear-gradient(#e2e0d9, #b9b6ad); box-shadow: 0 10px 18px -12px rgba(25, 23, 18, 0.5); }
 
 /* Teléfono visible en la cabecera */
-.nav__phone{display:none;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--text);white-space:nowrap;padding:6px 4px;}
+.nav__phone{display:none;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--text);white-space:nowrap;padding:6px 6px;min-width:24px;min-height:24px;}
 .nav__phone svg{width:15px;height:15px;color:var(--accent);flex-shrink:0;}
 .nav__phone:hover{color:var(--accent);}
 @media(min-width:760px){ .nav__phone{display:inline-flex;} }
@@ -1951,7 +1952,7 @@ html.flotante-fuera .subir { bottom: calc(22px + env(safe-area-inset-bottom, 0px
 .faq-otra { display: grid; grid-template-columns: 1fr; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; }
 .faq-otra__foto { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bg-subtle); }
 .faq-otra__foto img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
-.faq-otra__foto span { position: absolute; left: 12px; bottom: 12px; padding: 6px 11px; border-radius: 8px; background: rgba(20,17,12,.84); color: #fff; font-size: 12.5px; font-weight: 600; }
+.faq-otra__foto span { position: absolute; right: 12px; bottom: 12px; padding: 6px 11px; border-radius: 8px; background: rgba(20,17,12,.84); color: #fff; font-size: 12.5px; font-weight: 600; }
 @media (hover: hover) and (pointer: fine) { .faq-otra__foto:hover img { transform: scale(1.03); } }
 .faq-otra__txt { padding: 20px 22px 22px; }
 .faq-otra__h { font-family: var(--font-serif); font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; color: var(--ink); text-transform: uppercase; }
@@ -2158,6 +2159,7 @@ html.flotante-fuera .subir { bottom: calc(22px + env(safe-area-inset-bottom, 0px
 .leer-mas > summary::after { content: "+"; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--terra-soft); font-size: 16px; line-height: 1; text-decoration: none; transition: transform .25s var(--ease); }
 .leer-mas[open] > summary::after { transform: rotate(45deg); }
 .leer-mas > summary:hover { text-decoration-color: var(--ink); }
+.art ul.check, .art ol.check { padding-left: 0; }
 @media (prefers-reduced-motion: reduce) { .leer-mas > summary::after { transition: none; } }
 
 /* En el móvil los bloques suben en vez de entrar de lado (de lado se salían de la pantalla) */
@@ -2343,7 +2345,14 @@ html.flotante-cta .wa-float, html.flotante-cta .fmenu, html.flotante-cta .subir 
    bordes de color a la izquierda y el «OI STUDIO» gigante y desvaído del pie. */
 :root { --font-mono: var(--font-sans); }
 .eyebrow, .eyebrow--light { display: none !important; }
+.zhead .k { display: none; }
 .footer__mark { display: none !important; }
+.tbl-wrap .tbl .no { color: #a8432f; }
+.tbl-wrap .tbl .si { color: var(--ok-text); }
+@media (max-width: 600px) {
+  .tbl-wrap .tbl th, .tbl-wrap .tbl td { padding-left: 10px; padding-right: 10px; }
+  .tbl-wrap.desborda::after { content: "Desliza para ver toda la tabla →"; display: block; margin-top: 8px; font-size: 12.5px; color: var(--text-muted); }
+}
 h1, h2 { text-transform: uppercase; letter-spacing: -0.01em; }
 .hx__h1, .hx__h1 * { text-transform: none; }
 h1 .grad, h2 .grad, h1 .grad.is-marked, h2 .grad.is-marked {

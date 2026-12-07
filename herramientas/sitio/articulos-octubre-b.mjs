@@ -167,7 +167,7 @@ ${figura("ekhi-desk", "ekhi · muestra", "Muestra de web de psicología con tono
 <h2 id="privacidad">Privacidad: más importante que en otras webs</h2>
 <ul class="check">
 <li><strong>Los datos de salud son de categoría especial</strong> en el RGPD. El formulario no debe pedir motivo clínico detallado: nombre, forma de contacto y, como mucho, una frase.</li>
-<li><strong>Sin analítica ni píxeles de publicidad</strong> en una consulta: quien visita una web de psicología no quiere que le persigan anuncios. Además te ahorra el banner de cookies.</li>
+<li><strong>Sin analítica ni píxeles de publicidad</strong> en una consulta: quien visita una web de psicología no quiere que le persigan anuncios. Y si no incrustas nada de terceros (mapas, vídeos, chats), tampoco necesitas banner de cookies; ante la duda, consúltalo con tu gestoría.</li>
 <li><strong>Política de privacidad</strong> clara, con quién trata los datos (tú) y cómo ejercer los derechos. Tienes la guía de <a href="aviso-legal-privacidad-cookies-web-negocio.html">textos legales</a>.</li>
 <li><strong>Aviso legal con colegiación:</strong> colegio y número de colegiado.</li>
 </ul>
@@ -190,7 +190,7 @@ ${cta("¿Tienes una consulta de psicología?", "Te preparo una muestra con tu co
   faq: [
     ["¿Qué debe tener la web de un psicólogo?", "Con qué ayudas, cómo trabajas, quién eres y tu colegiación, cómo es la primera sesión, precios, idiomas, un contacto sencillo y los textos legales, con la privacidad especialmente cuidada."],
     ["¿Puedo poner testimonios de pacientes?", "Es mejor evitarlos o limitarte a reseñas públicas sin detalles clínicos. Son datos de salud y la publicidad sanitaria tiene límites; confírmalo con tu colegio profesional."],
-    ["¿Es mejor no usar analítica en la web de una consulta?", "Conviene: quien visita una web de psicología agradece no ser rastreado. Sin analítica ni publicidad tampoco necesitas banner de cookies."],
+    ["¿Es mejor no usar analítica en la web de una consulta?", "Conviene: quien visita una web de psicología agradece no ser rastreado. Sin analítica, publicidad ni contenido de terceros incrustado, normalmente tampoco hace falta banner de cookies; confírmalo con tu gestoría."],
     ["¿Cuánto cuesta una web para una consulta de psicología?", "Una web de negocio con tu enfoque, primera sesión, contacto y textos legales parte de 540 € + IVA en OI Studio; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia). Si la quieres en euskera y castellano, se presupuesta antes de empezar."],
   ],
   cierre: `Sigue leyendo: <a href="web-para-fisioterapia-clinica.html">la web de una clínica de fisioterapia</a> y <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>.`,
@@ -215,7 +215,7 @@ ${cta("¿Tienes una consulta de psicología?", "Te preparo una muestra con tu co
 
 <h2 id="propietario">Para captar propietarios</h2>
 <ul class="check">
-<li><strong>Tasación gratuita a un toque,</strong> bien visible en la portada. Es el gancho que más contactos genera.</li>
+<li><strong>Tasación gratuita a un toque,</strong> bien visible en la portada. Es el gancho clásico para que un propietario dé el primer paso.</li>
 <li><strong>Cómo vendes:</strong> pasos, tiempos y qué hace la inmobiliaria en cada uno. Quien vende por primera vez agradece saberlo.</li>
 <li><strong>Casas vendidas</strong> (con permiso), con precio de venta y tiempo. Demuestra que sabes vender.</li>
 <li><strong>Quién eres:</strong> el equipo con nombre y cara, años en la zona si son verificables.</li>

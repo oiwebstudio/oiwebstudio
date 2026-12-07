@@ -42,7 +42,7 @@ ${tabla(["", "Diseñador freelance o estudio pequeño", "Agencia"], [
   ["Web de negocio completa", "Entre 300 y 1.500 €", "Entre 1.500 y 6.000 €"],
   ["Con quién hablas", "Con quien diseña y programa", "Con un comercial y un equipo que no ves"],
   ["Plazos", "Más cortos y flexibles", "Más largos, por procesos"],
-  ["Qué vigilar", "Que dependa de una sola persona", "Cuotas y permanencias en algunas"],
+  ["Qué vigilar", "Que el dominio y los archivos queden a tu nombre", "Cuotas y permanencias en algunas"],
 ])}
 <p>Son rangos del mercado español para negocios locales, que explico con más detalle en la guía de <a href="precio-diseno-web-profesional.html">precios de un diseño web profesional</a>. Dentro de cada rango, lo que mueve el precio es lo mismo: cuántas páginas, si hay tienda o reservas, si la web es bilingüe y si los textos y las fotos los pones tú o los hace el diseñador.</p>
 
@@ -53,7 +53,7 @@ ${tabla(["", "Diseñador freelance o estudio pequeño", "Agencia"], [
 <li><strong>Dominio a tu nombre y alojamiento</strong>, al menos el primer año, y que te digan cuánto costará renovar.</li>
 <li><strong>Lo básico para salir en Google:</strong> títulos, descripciones, Google Maps y la ficha de Google Business conectada.</li>
 <li><strong>Textos legales</strong> (aviso legal, privacidad, cookies).</li>
-<li><strong>Un periodo de ajustes</strong> después de publicar. En OI Studio, el primer mes.</li>
+<li><strong>Un periodo de ajustes</strong> después de publicar. En OI Studio, los primeros 30 días.</li>
 </ul>
 <p>Si quieres reservas o citas online, pregunta si llevan comisión por reserva: las plataformas de terceros la cobran; en tu propia web, <a href="reservas-online-sin-comisiones.html">no tiene por qué haberla</a>.</p>
 
@@ -79,8 +79,8 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
   faq: [
     ["¿Cuánto cobra un diseñador web freelance por una web de negocio?", "Como orientación del mercado, entre 300 y 1.500 € según el alcance; una agencia, entre 1.500 y 6.000 €. En OI Studio, una web de una página cuesta 420 € y una web con secciones 540 €, más IVA, con precio cerrado por escrito; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia)."],
     ["¿Es mejor pagar por horas o por proyecto?", "Por proyecto. Con un precio cerrado sabes lo que pagas antes de empezar; por horas sin tope, no. Si te ofrecen horas, pide que lo conviertan en un precio fijo con alcance escrito."],
-    ["¿Qué incluye el precio de un diseñador web?", "Diseño a medida, versión móvil, dominio y alojamiento el primer año, lo básico de SEO, textos legales y un periodo de ajustes. Si algo de esto no está, pregúntalo antes de firmar."],
-    ["¿Cuánto cuesta un cambio después de publicar la web?", "Depende de quién la haga. En OI Studio el primer mes va incluido; después, con mantenimiento de 28 €/mes (tres cambios al mes) o con un presupuesto antes de hacerlo."],
+    ["¿Qué incluye el precio de un diseñador web?", "Diseño a medida, versión móvil, dominio y alojamiento (que te digan si van dentro de una cuota), lo básico de SEO, textos legales y un periodo de ajustes. Si algo de esto no está, pregúntalo antes de firmar."],
+    ["¿Cuánto cuesta un cambio después de publicar la web?", "Depende de quién la haga. En OI Studio los ajustes de los primeros 30 días van incluidos; después, dentro de la cuota de 28 €/mes que lleva cada web (hasta tres cambios al mes), y si necesitas más, te doy el precio antes de hacerlos."],
   ],
   cierre: `Sigue leyendo: <a href="precio-diseno-web-profesional.html">precios de un diseño web profesional</a>, <a href="diseno-web-barato-merece-la-pena.html">cuándo merece la pena una web barata</a> y <a href="como-elegir-disenador-web-gipuzkoa.html">cómo elegir diseñador web en Gipuzkoa</a>.`,
 },
@@ -89,14 +89,14 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
 {
   slug: "diseno-web-euskadi-pais-vasco",
   fecha: FECHA,
-  title: "Diseño web en Euskadi: precios y cómo elegir en 2026",
+  title: "Diseño web en Euskadi y País Vasco: precios y euskera (2026)",
   headline: "Diseño web en Euskadi (País Vasco): qué cuesta, qué mirar y cómo trabajo con negocios de Gipuzkoa, Bizkaia y Álava",
-  desc: "Diseño web en Euskadi: qué cuesta en 2026, qué debe incluir, diseño web en euskera y castellano y cómo trabajo desde Tolosa con precio cerrado.",
+  desc: "Diseño web en Euskadi y País Vasco: qué cuesta en 2026, diseño web en euskera y castellano y cómo trabajo desde Tolosa con precio cerrado.",
   ogdesc: "Web para tu negocio en Euskadi: precio cerrado, castellano y euskera, y propuesta en 48 horas.",
   keywords: "diseño web pais vasco, diseño web euskadi, paginas web euskadi, diseñador web pais vasco, web en euskera, diseño web gipuzkoa bizkaia alava",
   crumb: "Diseño web en Euskadi",
   h1: "Diseño web en Euskadi: <em>precios y cómo elegir</em>",
-  lede: "Si tu negocio está en Gipuzkoa, Bizkaia o Álava y buscas quién te haga la web, aquí tienes lo que cuesta, lo que debe incluir y cómo trabajo yo desde Tolosa con negocios de las tres provincias.",
+  lede: "Si tu negocio está en Gipuzkoa, Bizkaia o Álava y buscas quién te haga la web en el País Vasco, aquí tienes lo que cuesta, lo que debe incluir y cómo trabajo yo desde Tolosa con negocios de las tres provincias.",
   img: "errotatxo-desk", min: 6,
   cuerpo: `
 <h2 id="precio">Qué cuesta una web en Euskadi en 2026</h2>
@@ -104,7 +104,7 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
 <p>Mi tarifa es la misma en las tres provincias: web de una página 420 €, web con secciones 540 € y tienda online 880 €, más IVA, con el <a href="precios.html">precio cerrado por escrito</a>, propuesta en 48 horas y pago al final, cuando la web está publicada. Cada web lleva además una cuota de 28 €/mes con el dominio, el alojamiento, las copias de seguridad y hasta 3 cambios al mes; con tienda online, 40 €/mes.</p>
 
 <h2 id="euskera">Diseño web en euskera y castellano</h2>
-<p>En Euskadi una web en castellano y euskera no es un extra: es lo que esperan muchos clientes, y en varios municipios de Gipuzkoa hay ayudas para pagarla. Hacerla bien significa una página propia en cada idioma (no un traductor automático encima), etiquetas para que Google sepa qué idioma enseñar y una traducción revisada. Lo explico en <a href="web-bilingue-euskera-castellano.html">cómo hacer una web en euskera y castellano</a> y tienes la lista de <a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">ayudas abiertas en Gipuzkoa</a>.</p>
+<p>En Euskadi, parte de tus clientes querrá leer la web en euskera y otra parte en castellano, y en varios municipios de Gipuzkoa hay ayudas para pagarla. Hacerla bien significa una página propia en cada idioma (no un traductor automático encima), etiquetas para que Google sepa qué idioma enseñar y una traducción revisada. Lo explico en <a href="web-bilingue-euskera-castellano.html">cómo hacer una web en euskera y castellano</a> y tienes la lista de <a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">ayudas abiertas en Gipuzkoa</a>.</p>
 <p>Si lo que buscas es diseño web en euskera, conviene decidirlo antes de empezar: el menú, los textos, los títulos que enseña Google y el formulario van en los dos idiomas, no solo la portada. Un caso que puedes abrir es el de <a href="caso-a-berri.html">A.Berri, una casa rural de Getaria</a>, con la web en castellano, euskera e inglés y una dirección propia para cada idioma.</p>
 
 <h2 id="incluir">Qué debe incluir, sea quien sea quien la haga</h2>

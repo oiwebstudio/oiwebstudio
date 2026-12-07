@@ -1,0 +1,3 @@
+z_desc_tolosa	Tolosako (Tolosaldea) negozioetarako webguneak diseinatu eta garatzea. Prezio itxia: 420 €+ BEZ, 48 ordutan. Tolosan ikasten dut.
+z_desc_irun	Irungo (Bidasoa) negozioetarako webguneak diseinatu eta garatzea. Prezio itxia: 420 €+ BEZ, 48 ordutan. Estudioa Tolosan, 45 km-ra.
+z_desc_zarautz	Zarauzko (Urola Kosta) negozioetarako webguneak diseinatu eta garatzea. Prezio itxia: 420 €+ BEZ, 48 ordutan. Estudioa Tolosan, 35 km-ra.

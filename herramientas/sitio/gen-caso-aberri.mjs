@@ -25,7 +25,7 @@ const ld = {
       name: "Web de A.Berri, casa rural en Getaria",
       url: URL,
       about: "Diseño y desarrollo de la web aberricasarural.com, con reservas",
-      creator: { "@type": "Organization", name: "OI Studio", url: "https://oiwebstudio.com/" },
+      creator: { "@id": "https://oiwebstudio.com/#estudio" },
       image: OG,
       inLanguage: "es",
       dateCreated: "2026-10-16",
@@ -51,7 +51,7 @@ let h = base;
 const rep = (a, b) => { if (!h.includes(a)) throw new Error("no encuentro: " + a.slice(0, 60)); h = h.replace(a, b); };
 const repRe = (re, b) => { if (!re.test(h)) throw new Error("no encuentro: " + re); h = h.replace(re, b); };
 
-repRe(/<title>[^<]*<\/title>/, "<title>Caso real: web de reservas para A.Berri en Getaria | OI Studio</title>");
+repRe(/<title>[^<]*<\/title>/, "<title>Caso real: web de reservas para A.Berri en Getaria</title>");
 repRe(/<meta name="description" content="[^"]*"\/>/, `<meta name="description" content="Así es la web de A.Berri, casa rural en Getaria: reservas con calendario, panel para los dueños, tres idiomas y fotos propias. Con la opinión de la dueña."/>`);
 repRe(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${URL}"/>`);
 repRe(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="Caso real: la web con reservas de A.Berri, casa rural en Getaria"/>`);
@@ -83,7 +83,7 @@ const main = `<main>
 <div class="reveal">
 <span class="cs-tag"><i></i>Caso real · en vivo en aberricasarural.com</span>
 <h1>A.Berri: un caserío de Getaria que ahora <em>recibe reservas</em> desde su web.</h1>
-<p class="cs-lede">Casa rural y apartamento entre viñas de txakoli, a cinco kilómetros de Getaria. María Jesús y Carlos querían una web que enseñara la casa tal como es y que las reservas les llegaran directamente, sin depender solo de los portales.</p>
+<p class="cs-lede">Casa rural y apartamento entre viñas de txakoli, a tres kilómetros de Getaria. Los dueños querían una web que enseñara la casa tal como es y que las reservas les llegaran directamente, sin depender solo de los portales.</p>
 <div class="cs-acts">
 <a class="btn btn--primary btn--lg" href="https://aberricasarural.com/" target="_blank" rel="noopener">Visitar aberricasarural.com ↗</a>
 <a class="btn btn--ghost btn--lg" href="contacto.html">Quiero una así</a>
@@ -106,9 +106,9 @@ const main = `<main>
 </div>
 
 <section class="cs-resumen reveal" aria-label="Resumen del caso">
-<div><h3>Qué necesitaban</h3><p>Un caserío de piedra para grupos y un apartamento para parejas o familias, en Getaria. Querían enseñar cada alojamiento tal como es, explicar qué noches están libres y recibir las reservas directamente, sin depender solo de los portales, en castellano, euskera e inglés.</p></div>
-<div><h3>Qué hice</h3><p>Un calendario por alojamiento que solo deja marcar las noches libres y calcula el precio antes de enviar; la solicitud llega con todos los datos al correo de los dueños, y un panel privado les permite marcar noches como abiertas u ocupadas y aceptar o rechazar cada solicitud con la respuesta ya redactada. El panel también puede enlazar los calendarios de Booking o Airbnb (iCal) para no ofrecer una noche ocupada allí. Sin comisión por reserva.</p></div>
-<div><h3>Cómo va</h3><p>Publicada en octubre de 2026, con dominio propio. Las reservas son por solicitud: los dueños confirman por correo y no hay pago online. Es pronto para hablar de número de reservas y no voy a inventarlo. Abajo, la opinión de María Jesús, tal cual la escribió.</p></div>
+<div><p class="cs-resumen__t">Qué necesitaban</p><p>Un caserío de piedra para grupos y un apartamento para parejas o familias, en Getaria. Querían enseñar cada alojamiento tal como es, explicar qué noches están libres y recibir las reservas directamente, sin depender solo de los portales, en castellano, euskera e inglés.</p></div>
+<div><p class="cs-resumen__t">Qué hice</p><p>Un calendario por alojamiento que solo deja marcar las noches libres y calcula el precio antes de enviar; la solicitud llega con todos los datos al correo de los dueños, y un panel privado les permite marcar noches como abiertas u ocupadas y aceptar o rechazar cada solicitud con la respuesta ya redactada. El panel también puede enlazar los calendarios de Booking o Airbnb (iCal) para no ofrecer una noche ocupada allí. Sin comisión por reserva.</p></div>
+<div><p class="cs-resumen__t">Cómo va</p><p>Publicada en octubre de 2026, con dominio propio. Las reservas son por solicitud: los dueños confirman por correo y no hay pago online. Es pronto para hablar de número de reservas y no voy a inventarlo. Abajo, la opinión de María Jesús, tal cual la escribió.</p></div>
 </section>
 
 <section class="cs-opinion reveal" aria-label="Opinión de la clienta">

@@ -34,7 +34,7 @@ export const ARTICULOS_AGENTES = [
   cuerpo: `
 <h2 id="que-es">Qué es un agente de IA (y en qué se diferencia de un chatbot)</h2>
 <p>Un <strong>chatbot</strong> contesta preguntas. Un <strong>agente</strong> además hace cosas: lee un correo, mira tu calendario, rellena una hoja, prepara una respuesta o avisa a una persona, siguiendo unas reglas que pones tú. La diferencia importa porque un agente toca tus datos y tus clientes: hay que decidir muy bien qué puede hacer solo y qué tiene que pasar por ti.</p>
-${tabla(["", "Chatbot", "Agente de IA"], [
+${tabla(["Aspecto", "Chatbot", "Agente de IA"], [
   ["Qué hace", "Contesta", "Contesta y hace tareas: leer, ordenar, preparar, avisar"],
   ["Con qué trabaja", "Lo que sabe de tu negocio", "Además, tus herramientas: correo, calendario, hojas, WhatsApp"],
   ["El riesgo", "Que conteste algo que no es verdad", "Que haga algo que no querías. Por eso, lo importante pasa por una persona"],
@@ -52,8 +52,8 @@ ${tabla(["", "Chatbot", "Agente de IA"], [
 <p><button type="button" class="btn btn--accent" onclick="window.OIAsistente&&window.OIAsistente.abrir()">Habla con la IA</button></p>
 
 <h2 id="los-mios">Los agentes que uso yo cada día</h2>
-<div class="ia-cifras"><div><b data-cuenta="36">36</b><span>agentes de IA</span></div><div><b data-cuenta="11">11</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
-<p>OI Studio funciona con <strong>36 agentes de IA repartidos en 11 departamentos</strong>: comercial, diseño, SEO, administración, posventa, seguridad… Uno busca negocios con la web vieja, otro revisa cada diseño antes de que lo vea nadie, otro mira el SEO cada mañana y hay uno por cada cliente en obra. Un bot de Telegram me transcribe los audios y los apunta donde toca.</p>
+<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
+<p>OI Studio funciona con <strong>44 agentes de IA repartidos en 12 departamentos</strong>: comercial, diseño, SEO, administración, posventa, seguridad… Uno busca negocios con la web vieja, otro revisa cada diseño antes de que lo vea nadie, otro mira el SEO cada mañana y hay uno por cada cliente en obra. Un bot de Telegram me transcribe los audios y los apunta donde toca.</p>
 <p>La regla que no se salta: <strong>ningún agente manda nada a un cliente sin que yo lo vea y diga «sí»</strong>. Lo cuento entero, con lo que ha fallado, en <a href="como-funciona-oi-studio-agentes-ia.html">cómo funciona OI Studio con agentes de IA</a>.</p>
 
 <h2 id="cuales">Cuáles compensan en un negocio pequeño</h2>
@@ -61,7 +61,7 @@ ${tabla(["Agente", "Qué te quita", "Hoy"], [
   ["<strong>Asistente con IA en tu web</strong>", "Las mismas preguntas de siempre (horario, precios, cómo llegar), a cualquier hora", "Funciona: es el de esta web. Para la tuya, a medida"],
   ["<strong>Respuestas a reseñas</strong>", "Contestar cada opinión de Google con tu tono", "Funciona: la IA escribe el borrador y tú das el visto bueno"],
   ["<strong>Correos y presupuestos en borrador</strong>", "Escribir desde cero las mismas respuestas", "A medida: la IA prepara, tú revisas y mandas"],
-  ["<strong>WhatsApp que contesta lo básico</strong>", "Contestar veinte veces el horario y los precios", "A medida, con el asistente que ya trae WhatsApp Business"],
+  ["<strong>WhatsApp que contesta lo básico</strong>", "Contestar veinte veces el horario y los precios", "A medida, con las respuestas rápidas de WhatsApp Business o con un asistente de IA"],
   ["<strong>Teléfono que se atiende solo</strong>", "Las llamadas que no puedes coger", "A medida, con una recepcionista con IA de las que ya existen"],
   ["<strong>Papeleo</strong>", "Pasar facturas de gastos a una hoja para la gestoría", "A medida"],
 ])}
@@ -77,7 +77,7 @@ ${tabla(["Agente", "Qué te quita", "Hoy"], [
 ${consejo("Empieza por lo que más se repite y menos riesgo tiene: las preguntas de siempre y las respuestas a reseñas. Cuando eso funcione, sube un escalón.")}
 
 <h2 id="cuanto">Cuánto cuesta un agente de IA</h2>
-<p>Depende de qué haga y de con qué herramienta, así que no te doy una cifra sin mirarlo: lo estudio y <strong>te digo el precio en 24 horas</strong>, y pagas al final, cuando funciona. Para que te hagas una idea de lo que pesa cada parte:</p>
+<p>Lo que ya está montado tiene precio cerrado: la presencia en Google y en las IAs, 120 € + IVA una vez, y la agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de qué haga y de con qué herramienta: lo estudio y <strong>te digo el precio en 24 horas</strong>, y pagas al final, cuando funciona. Para que te hagas una idea de lo que pesa cada parte:</p>
 <ul>
 <li><strong>El modelo de IA.</strong> El asistente de esta web usa la capa gratis de Cloudflare, con un tope de mensajes al día; para la mayoría de negocios pequeños llega de sobra.</li>
 <li><strong>Las herramientas de terceros.</strong> Una recepcionista telefónica con IA cuesta, según los propios proveedores, entre unos 29 y 99 € al mes con los minutos incluidos (lo pagas tú, a ellos). El asistente de WhatsApp Business, Meta lo cobra por uso.</li>
@@ -99,7 +99,7 @@ ${cta("¿Te compensaría un agente de IA?", "Cuéntame qué te quita tiempo y te
   faq: [
     ["¿Qué diferencia hay entre un chatbot y un agente de IA?", "Un chatbot contesta preguntas. Un agente, además, hace tareas con tus herramientas: leer un correo, ordenar datos, preparar una respuesta o avisar a una persona, siguiendo las reglas que le pones."],
     ["¿Mi negocio necesita un agente de IA?", "Casi nunca al principio. Compensa cuando hay una tarea que se repite mucho y tiene poco riesgo, como las preguntas de siempre o las respuestas a reseñas. Si te preguntan poco o la tarea sale bien con reglas fijas, no hace falta."],
-    ["¿Cuánto cuesta un agente de IA?", "Depende de lo que haga y de con qué herramienta. Lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona."],
+    ["¿Cuánto cuesta un agente de IA?", "Lo ya montado tiene precio cerrado: presencia en Google y en las IAs, 120 € + IVA una vez; agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de lo que haga y de con qué herramienta: lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona."],
     ["¿Puedo probar uno antes?", "Sí: el asistente de esta web es uno de verdad. Ábrelo con «Habla con la IA» en el menú; es el mismo motor que puedo poner en tu web."],
     ["¿El agente guarda las conversaciones de mis clientes?", "El asistente que monto yo no guarda conversaciones ni direcciones IP: solo cuenta cuántos mensajes hay al día para no pasarse del límite."],
     ["¿Hay que avisar de que es una IA?", "Sí. El artículo 50 del Reglamento europeo de IA obliga a avisar, salvo que resulte evidente. Todo lo que monto lo dice desde el primer mensaje."],
@@ -111,21 +111,21 @@ ${cta("¿Te compensaría un agente de IA?", "Cuéntame qué te quita tiempo y te
   slug: "como-funciona-oi-studio-agentes-ia",
   fecha: FECHA, publicar: FECHA, asistente: true, globo: true,
   bodyClass: "ia-pg",
-  title: "Cómo funciona OI Studio con 36 agentes de IA",
-  headline: "Cómo funciona OI Studio con 36 agentes de IA: qué hace la IA, qué hago yo y qué ha fallado",
-  desc: "Mi estudio funciona con 36 agentes de IA en 11 departamentos. Qué hace cada uno, qué decido yo, qué ha fallado y qué te sirve de todo esto para tu negocio.",
-  ogdesc: "36 agentes de IA en 11 departamentos: qué hace la IA, qué decido yo, qué ha fallado y qué te sirve para tu negocio.",
+  title: "Cómo funciona OI Studio con 44 agentes de IA",
+  headline: "Cómo funciona OI Studio con 44 agentes de IA: qué hace la IA, qué hago yo y qué ha fallado",
+  desc: "Mi estudio funciona con 44 agentes de IA en 12 departamentos. Qué hace cada uno, qué decido yo, qué ha fallado y qué te sirve de todo esto para tu negocio.",
+  ogdesc: "44 agentes de IA en 12 departamentos: qué hace la IA, qué decido yo, qué ha fallado y qué te sirve para tu negocio.",
   keywords: "agentes de ia caso real, empresa con agentes de ia, como usar agentes de ia, automatizar negocio con ia, oi studio agentes",
   crumb: "OI Studio con agentes de IA",
   h1: "Cómo funciona OI Studio con agentes de IA",
-  lede: "Llevo el estudio con 36 agentes de IA repartidos en 11 departamentos. Te cuento cómo está montado, qué hace la IA, qué decido yo y, sobre todo, qué ha fallado, porque es lo que más te sirve si estás pensando en usar IA en tu negocio.",
+  lede: "Llevo el estudio con 44 agentes de IA repartidos en 12 departamentos. Te cuento cómo está montado, qué hace la IA, qué decido yo y, sobre todo, qué ha fallado, porque es lo que más te sirve si estás pensando en usar IA en tu negocio.",
   img: "stock/art-seo-local", min: 6,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="por-que">Por qué lo monté así</h2>
-<p>Hago webs y automatizaciones desde Tolosa con unas pocas horas al día. No me daba para buscar clientes, diseñar, mirar el SEO, llevar las cuentas y atender a quien ya tiene su web. En lugar de dejar cosas sin hacer, monté el estudio como una empresa con departamentos, y en cada departamento, agentes de IA con un trabajo concreto.</p>
+<p>Hago webs y automatizaciones desde Tolosa. Buscar clientes, diseñar, mirar el SEO, llevar las cuentas y atender a quien ya tiene su web es mucho trabajo. En lugar de dejar cosas sin hacer, monté el estudio como una empresa con departamentos, y en cada departamento, agentes de IA con un trabajo concreto.</p>
 
-<div class="ia-cifras"><div><b data-cuenta="36">36</b><span>agentes de IA</span></div><div><b data-cuenta="11">11</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
+<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
 
 <h2 id="organigrama">El organigrama</h2>
 ${tabla(["Departamento", "Qué hacen sus agentes"], [
@@ -136,7 +136,7 @@ ${tabla(["Departamento", "Qué hacen sus agentes"], [
   ["Administración", "Cuentas, presupuestos con la plantilla de siempre y plazos con la gestoría"],
   ["Sistemas y seguridad", "Dominios, servidores y una revisión de seguridad antes de publicar cualquier panel"],
   ["Estrategia", "Competencia, mercado y qué hacer las próximas semanas"],
-])}
+], "Organigrama por departamentos")}
 <p>Además hay tareas que corren solas (el SEO de cada mañana, el chequeo semanal de las webs entregadas, el resumen del viernes) y un bot de Telegram al que le mando audios y fotos: los transcribe y los apunta donde toca.</p>
 
 <h2 id="quien-decide">Qué hace la IA y qué hago yo</h2>
@@ -150,7 +150,7 @@ ${tabla(["Departamento", "Qué hacen sus agentes"], [
 <p>Esto es lo que no te cuenta quien solo vende IA:</p>
 <ul>
 <li><strong>El correo automático acabó en spam.</strong> Gmail empezó a marcarlo, incluso los correos cortos y personalizados. Lo paré.</li>
-<li><strong>El WhatsApp automático no envió ni uno.</strong> El envío automático se bloqueaba, y además no está bien que un programa escriba solo a gente que no te conoce. Ahora el agente prepara los mensajes y los mando yo.</li>
+<li><strong>El primer WhatsApp automático no envió ni uno.</strong> El envío se bloqueaba y tuve que rehacerlo con otro método.</li>
 <li><strong>Un freno automático saltó sin motivo.</strong> Paró los envíos dos días por unos rebotes que no existían. Desde entonces, cada alarma se comprueba antes de actuar.</li>
 <li><strong>Un chat de reservas que no estaba a la altura.</strong> Lo retiré de la web y las reservas se quedaron sin IA, que es como mejor funcionan.</li>
 </ul>
@@ -167,10 +167,10 @@ ${consejo("La IA no se equivoca menos que una persona: se equivoca más rápido 
 ${cta("¿Quieres algo así para tu negocio, a tu medida?", "Cuéntame qué te quita tiempo y te digo qué parte haría la IA y cuánto costaría.", "Escríbeme")}
 `,
   faq: [
-    ["¿De verdad funciona el estudio con agentes de IA?", "Sí: 36 agentes en 11 departamentos, cada uno con un trabajo concreto. Preparan, revisan y avisan; las decisiones y lo que sale a los clientes pasan por mí."],
+    ["¿De verdad funciona el estudio con agentes de IA?", "Sí: 44 agentes en 12 departamentos, cada uno con un trabajo concreto. Preparan, revisan y avisan; las decisiones y lo que sale a los clientes pasan por mí."],
     ["¿Qué IA usas?", "Para el trabajo del estudio, Claude, de Anthropic. Para el asistente de la web, un modelo abierto (Llama 3.3) dentro de Cloudflare, sin cuentas de terceros."],
     ["¿Puedo tener algo así en mi negocio?", "Sí, a tu medida y empezando pequeño: una tarea que se repita mucho. Lo estudio y te digo el precio en 24 horas."],
-    ["¿Qué es lo que más ha fallado?", "Automatizar los envíos: el correo acabó en spam y el WhatsApp automático no funcionó. Ahora la IA prepara y yo envío."],
+    ["¿Qué es lo que más ha fallado?", "Automatizar los envíos: el correo acabó en spam y el primer WhatsApp automático no envió ni uno; tuve que rehacerlo."],
   ],
   cierre: `Sigue leyendo: <a href="agentes-ia-empresas-gipuzkoa.html">agentes de IA para empresas en Gipuzkoa</a>, <a href="ia-para-negocios-gipuzkoa.html">IA y automatización para negocios en Gipuzkoa</a> y <a href="sobre-mi.html">sobre mí</a>.`,
 },

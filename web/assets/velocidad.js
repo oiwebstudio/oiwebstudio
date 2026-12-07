@@ -7,7 +7,11 @@
    (responde 429). Para que funcione de verdad hay que crear una clave gratuita de
    la API de PageSpeed Insights en Google Cloud, restringida por referer a
    https://oiwebstudio.com/* y solo a esa API, y ponerla en CLAVE. Una clave
-   restringida así puede ir en el código de una web pública. */
+   restringida así puede ir en el código de una web pública.
+
+   7/12/2026 (auditoría): mientras no haya clave, si Google no da la medida, el aviso
+   lleva el enlace a PageSpeed Insights con la dirección ya puesta y aparece el botón
+   de la revisión gratis: nadie se queda sin salida. */
 (function () {
   "use strict";
   var CLAVE = "";
@@ -71,12 +75,12 @@
   };
 
   var MENSAJES = {
-    cuota: "Google limita las mediciones gratuitas y ahora mismo no deja hacer más. Puedes medirla directamente en PageSpeed Insights con el enlace de abajo, o inténtalo aquí dentro de un rato.",
+    cuota: "Google limita las mediciones gratuitas y ahora mismo no deja hacer más desde aquí.",
     abrir: "Google no ha podido abrir esa dirección. Comprueba que está bien escrita y que la web funciona.",
-    tiempo: "Google está tardando demasiado en responder. Inténtalo de nuevo en un par de minutos.",
-    google: "El servicio de Google ha fallado. Inténtalo de nuevo en un par de minutos.",
-    red: "No hay conexión con Google. Comprueba tu conexión e inténtalo de nuevo.",
-    otro: "Google no ha devuelto la medida. Inténtalo de nuevo en un par de minutos."
+    tiempo: "Google está tardando demasiado en responder.",
+    google: "El servicio de Google ha fallado.",
+    red: "No hay conexión con Google. Comprueba tu conexión.",
+    otro: "Google no ha devuelto la medida."
   };
 
   var preparar = function (caja, url) {
@@ -127,6 +131,16 @@
       estado.textContent = MENSAJES[err.tipo] || MENSAJES.otro;
       medidas.hidden = true;
       if (err.tipo === "abrir") { campo.setAttribute("aria-invalid", "true"); }
+      else {
+        /* Sin medida: la misma prueba en PageSpeed Insights, con su dirección ya puesta, y la revisión gratis. */
+        var psi = document.createElement("a");
+        psi.href = "https://pagespeed.web.dev/analysis?url=" + encodeURIComponent(url) + "&form_factor=mobile";
+        psi.target = "_blank";
+        psi.rel = "noopener";
+        psi.textContent = "Mídela directamente en PageSpeed Insights ↗";
+        estado.append(" ", psi);
+        if (siguiente) siguiente.hidden = false;
+      }
     }).then(function () { boton.disabled = false; });
   });
 })();

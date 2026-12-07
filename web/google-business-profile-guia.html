@@ -23,8 +23,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
-<link rel="stylesheet" href="assets/styles.css?v=33"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -60,7 +61,7 @@
   .tbl tr:last-child td{border-bottom:none;}
   .tbl td:first-child{color:var(--ink);font-weight:600;}
   .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#c25b4a;font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
   .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
   .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
   .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
@@ -89,7 +90,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Google Business Profile: guía paso a paso para negocios locales",
+      "headline": "Google Business Profile: guía paso a paso para negocios",
       "description": "Cómo crear y optimizar tu ficha de Google Business paso a paso: categorías, fotos, horarios, reseñas y los errores que te dejan fuera del mapa.",
       "image": "https://oiwebstudio.com/assets/urdin-desk.jpg",
       "author": {"@type": "ProfessionalService", "@id": "https://oiwebstudio.com/#estudio", "name": "OI Studio", "url": "https://oiwebstudio.com/"},
@@ -236,11 +237,13 @@
 </div>
 </div>
 
+<main>
+
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> / Guía de Google Business</p>
 <h1>Tu ficha de Google, <em>bien puesta</em></h1>
-<p class="lede par-cascade">Es gratis, se configura en una tarde y es lo que más mueve tu posición en el mapa local — más que tu web. Aun así, la mayoría de negocios la tienen a medias: sin categoría correcta, con cuatro fotos del año pasado y sin responder a una sola reseña.</p>
+<p class="lede par-cascade">Es gratis, se configura en una tarde y es la base de tu posición en el mapa local. Aun así, la mayoría de negocios la tienen a medias: sin categoría correcta, con cuatro fotos del año pasado y sin responder a una sola reseña.</p>
 <div class="art-meta">
 <span>Actualizado · Octubre 2026</span>
 <span>Lectura · 9 min</span>
@@ -251,13 +254,13 @@
 <article class="art">
 <h2 id="por-que">Por qué la ficha importa más que la web</h2>
 <p>Cuando alguien busca "veterinario cerca de mí" o "peluquería en Andoain", Google muestra primero un mapa con tres fichas destacadas. Eso se llama <strong>Local Pack</strong>, y se lleva la mayoría de los clics — por encima de cualquier web, incluida la tuya.</p>
-<p>Entrar en esas tres posiciones no depende de lo bonita que sea tu página. Depende de tu ficha de Google Business: lo completa que esté, la distancia al que busca, y las reseñas. Por eso es lo primero que hay que arreglar en cualquier negocio local.</p>
+<p>Entrar en esas tres posiciones no depende de lo bonita que sea tu página. Depende de tu ficha de Google Business (el Perfil de Empresa en Google, antes Google My Business): lo completa que esté, la distancia al que busca, y las reseñas. Por eso es lo primero que hay que arreglar en cualquier negocio local.</p>
 
 <h2 id="crear">Paso 1: crear o reclamar la ficha</h2>
 <p>Puede que tu negocio ya exista en Google aunque tú no lo hayas creado — Google genera fichas automáticamente a partir de datos públicos. Búscate primero:</p>
 <ol>
 <li>Busca el nombre de tu negocio en Google Maps.</li>
-<li>Si aparece, pulsa <strong>"¿Eres el propietario de esta empresa?"</strong> para reclamarla.</li>
+<li>Si aparece, pulsa <strong>"Reclamar esta empresa"</strong> (en algunas versiones sale como "¿Eres el propietario de esta empresa?") y sigue los pasos.</li>
 <li>Si no aparece, créala desde Google Business Profile con tu cuenta de Google.</li>
 <li>Verifica: Google manda una postal, una llamada o un vídeo según el caso. <strong>Sin verificar, no compites.</strong></li>
 </ol>
@@ -271,9 +274,9 @@
 </ul>
 
 <h2 id="datos">Paso 3: datos que tienen que coincidir con tu web</h2>
-<p>Google compara los datos de tu ficha con los de tu web y con otros directorios. Si el teléfono o la dirección no coinciden exactamente, desconfía y te baja posiciones. Es lo que en SEO local se llama coherencia NAP (nombre, dirección, teléfono).</p>
+<p>Google compara los datos de tu ficha con los de tu web y con otros directorios. Si el teléfono o la dirección no coinciden, Google desconfía y es más difícil que te muestre. Es lo que en SEO local se llama coherencia NAP (nombre, dirección, teléfono).</p>
 
-<div class="tbl-wrap">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabla: Campo, Qué poner, Error común">
 <table class="tbl">
 <thead>
 <tr><th>Campo</th><th>Qué poner</th><th>Error común</th></tr>
@@ -296,7 +299,7 @@
 <a class="btn btn--light" href="contacto.html">Pedir revisión gratuita</a>
 </div>
 
-<h2 id="fotos">Paso 4: fotos (mínimo 10, actualizadas)</h2>
+<h2 id="fotos">Paso 4: fotos reales y actualizadas</h2>
 <p>Las fichas con fotos reciben bastantes más clics y peticiones de indicaciones que las que solo tienen el logo. Y no vale cualquier foto:</p>
 <ul>
 <li><strong>Fachada:</strong> para que te reconozcan al llegar. Es más importante de lo que parece.</li>
@@ -315,12 +318,12 @@
 </figure>
 
 <h2 id="resenas">Paso 5: reseñas, la parte que casi nadie trabaja</h2>
-<p>El número de reseñas, la nota media y la frecuencia con que llegan nuevas son factores directos de posicionamiento en el mapa. Y además deciden si la gente hace clic en ti o en el de al lado.</p>
+<p>El número de reseñas, la nota media y la frecuencia con que llegan nuevas son factores directos de posicionamiento en el mapa. Y además deciden si la gente hace clic en ti o en el de al lado. Cómo pedirlas sin saltarte las normas está en la <a href="conseguir-resenas-google-negocio-local.html">guía de reseñas</a>.</p>
 <ul class="check">
-<li><strong>Pide la reseña en caliente</strong>, justo después de un buen servicio — no dos semanas después por email.</li>
+<li><strong>Pídela en caliente</strong>, a todos tus clientes y justo al terminar el servicio — no dos semanas después por email.</li>
 <li><strong>Manda el enlace directo</strong> por WhatsApp, que abra la ventana de escribir. "Búscanos en Google" no lo hace nadie.</li>
 <li><strong>Responde a todas</strong>, también a las malas. Una respuesta educada a una crítica genera más confianza que diez cincos sin contestar.</li>
-<li><strong>Nunca compres reseñas.</strong> Google las detecta y penaliza la ficha entera.</li>
+<li><strong>Nunca compres reseñas.</strong> Google las detecta, las borra y puede suspender la ficha.</li>
 </ul>
 
 <h2 id="errores">Errores que te dejan fuera del mapa</h2>
@@ -338,7 +341,7 @@
 <img src="assets/logo-mark-bw.png" alt="OI Studio" style="object-fit:contain;background:#fff;border:1px solid var(--border);" width="128" height="89"/>
 <div><b>Consejo del desarrollador</b><small>OI Studio · Tolosa</small></div>
 </div>
-<p>"Si tienes que elegir entre gastar dinero en una web nueva o media hora en dejar la ficha de Google perfecta, empieza por la ficha. Es gratis y el efecto se nota en días. La web viene después, para convertir en cliente al que llega desde ahí."</p>
+<p>"Si tienes que elegir entre gastar dinero en una web nueva o una tarde en dejar la ficha de Google bien puesta, empieza por la ficha. Es gratis y no depende de que la web esté lista. La web viene después, para convertir en cliente al que llega desde ahí."</p>
 </div>
 
 <h2 id="faq">Preguntas frecuentes</h2>
@@ -361,7 +364,7 @@
 </details>
 </div>
 
-<p style="margin-top:40px;">Si quieres que revise tu ficha y tu web juntos, <a href="contacto.html">escríbeme</a> y te digo gratis qué falta. También te puede interesar <a href="seo-local-tolosa-google-maps.html">la guía completa de SEO local</a> o ver <a href="zonas.html">las zonas donde trabajo</a>, empezando por el <a href="zonas/tolosa.html">diseño web en Tolosa</a>.</p>
+<p style="margin-top:40px;">Si quieres que revise tu ficha y tu web juntos, <a href="contacto.html">escríbeme</a> y te digo gratis qué falta. Si prefieres que te la deje hecha, es parte de la <a href="precios.html#presencia">presencia en Google</a>. También te puede interesar <a href="seo-local-tolosa-google-maps.html">la guía completa de SEO local</a> o ver <a href="zonas.html">las zonas donde trabajo</a>, empezando por el <a href="zonas/tolosa.html">diseño web en Tolosa</a>.</p>
 
 </article>
 </div>
@@ -391,6 +394,8 @@
 </div>
 </section>
 <!-- RELACIONADOS:fin -->
+
+</main>
 
 <footer class="footer">
 <div class="container">
@@ -430,6 +435,8 @@
 <li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
 <li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
 <li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
 <li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
 </ul>
 </details>
@@ -443,6 +450,8 @@
 <li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
 <li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
 <li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
 </ul>
 </details>
 <details class="foot-g">
@@ -472,11 +481,11 @@
 <div class="footer__mark" aria-hidden="true">OI STUDIO</div>
 </footer>
 
-<script src="assets/i18n.js?v=59"></script>
-<script src="assets/main.js?v=21"></script>
-<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20leido%20un%20articulo%20de%20vuestra%20web%20y%20quiero%20mas%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<script src="assets/i18n.js?v=61"></script>
+<script src="assets/main.js?v=22"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>
-<script src="/assets/analitica.js?v=1" defer></script>
+<script src="/assets/analitica.js?v=2" defer></script>
 </body>
 </html>

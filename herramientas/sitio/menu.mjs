@@ -148,7 +148,8 @@ export function aplicarMenu(html, rel, guias) {
 if (process.argv[1] && process.argv[1].endsWith("menu.mjs")) {
   const indice = fs.readFileSync(path.join(WEB, "articulos.html"), "utf8");
   const guias = new Set([...indice.matchAll(/href="([a-z0-9-]+\.html)"/g)].map((m) => m[1])
-    .filter((h) => !/^(index|precios|trabajos|sobre-mi|contacto|zonas|articulos|legal|chatbot-reservas|reservas-online-sin-comisiones|ayudas-subvenciones-pagina-web-gipuzkoa|seo-posicionamiento-google)\.html$/.test(h)));
+    .filter((h) => !/^(index|precios|trabajos|sobre-mi|contacto|zonas|articulos|legal|chatbot-reservas|reservas-online-sin-comisiones|ayudas-subvenciones-pagina-web-gipuzkoa|seo-posicionamiento-google|revision-web-gratis|mantenimiento-web-al-dia)\.html$/.test(h)));
+  // revision-web-gratis y mantenimiento-web-al-dia son servicios: el pie de articulos.html los enlaza (7/12/2026), pero no son guías.
   let cambiadas = 0, total = 0;
   for (const rel of paginas()) {
     const abs = path.join(WEB, rel);
