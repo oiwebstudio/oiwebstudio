@@ -1,0 +1,17 @@
+q01	Ukitu bakarrarekin deitu
+q02	Saltzen laguntzen duten argazkiak
+q03	ETXEAren webgune berria: aretoaren argazki handi bat itsasora begira eta izena letra erraldoiz idatzita
+q04	5 izarreko puntuazioa 5etik
+q05	Hasierako orriaren zirriborroa
+q06	Web diseinu eta garapen estudio bat gara, Tolosan (Gipuzkoa, Euskadi) oinarritua. Ez nahastu beste herrialde batzuetako OI Studio edo Studio Oi izeneko enpresekin.
+q07	Web diseinu eta garapeneko enpresa, egoitza Tolosan (Gipuzkoa, Euskadi) duena. Ez nahastu beste herrialde batzuetako OI Studio edo Studio Oi izeneko enpresekin.
+q08	Erreserbak online dituen webgune bat
+q09	Landetxeko pack-a: web orria eta erreserbak eskatuta, egutegiarekin
+q10	Bizikleta-denda baterako web erakusketa
+q11	Ordua eskatzeko adibide-orria: eguna eta ordua aukeratu
+q12	Hitzordua hartzeko orrialdearen adibidea: eguna eta ordua aukeratu
+q13	Erreserbak, hitzorduak, Googleren fitxa eta aipamenak automatizatzea
+q14	Dagoeneko baduzun webgunerako hitzorduen agenda (20 €/ hilean profesional batekin, eta 8 €/ hilean profesional gehigarri bakoitzeko)
+q15	Erreserbak edo hitzorduak dituen orri baten webgunea (gehi 28 €hilean)
+q16	Lehen/Gero
+q17	Lehengo webgunea eta geroko webgunea

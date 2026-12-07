@@ -1,0 +1,17 @@
+q01	Llamar con un solo toque
+q02	Fotos que ayudan a vender
+q03	La web nueva de ETXEA: una foto grande del salón con vistas al mar y el nombre escrito en letras gigantes
+q04	Puntuación de 5 estrellas sobre 5
+q05	Boceto de la página de inicio
+q06	Somos un estudio de diseño y desarrollo web con base en Tolosa (Gipuzkoa, País Vasco). No confundir con otras empresas llamadas OI Studio o Studio Oi de otros países.
+q07	Empresa de diseño y desarrollo web con sede en Tolosa (Gipuzkoa, País Vasco). No confundir con otras empresas llamadas OI Studio o Studio Oi de otros países.
+q08	Una página web con reservas online
+q09	Pack casa rural: web y reservas bajo petición, con calendario
+q10	Muestra de web para una tienda de bicicletas
+q11	Página de ejemplo para pedir hora: elegir el día y la hora
+q12	Ejemplo de página para reservar cita: elegir día y hora
+q13	Automatizar las reservas, las citas, la ficha de Google y las reseñas
+q14	Agenda de citas para la web que ya tienes (20 €/mes más con un profesional, y 8 €/mes más por cada profesional adicional)
+q15	Web de una página con reservas o citas (más 28 € al mes)
+q16	Antes / Después
+q17	La web de antes y la web de después

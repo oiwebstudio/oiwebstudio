@@ -1,0 +1,3 @@
+s01	Erreserben automatizazioa, hitzorduak, Googleren fitxa eta erreseinen erantzuna
+s02	Googleren fitxaren automatizazioa, aipamenak, erreserbak eta hitzorduak
+s03	Erreserbak, hitzorduak, Googleren fitxa eta Googleren aipamenak automatizatzea

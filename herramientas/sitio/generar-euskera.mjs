@@ -16,6 +16,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { COMUNES, ZONAS_EU, NEUTRAS, MARCO_EU } from "./euskera-zonas.mjs";
+import { PARES_PAGINAS_EU, PARES_LD, SE_QUEDAN } from "./euskera-paginas.mjs";
 
 const RAIZ = path.resolve("web");
 const SALIDA = path.join(RAIZ, "eu");
@@ -210,7 +211,7 @@ const escaparRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 /** Páginas principales: menú, pie y sus pares propios, solo en el cuerpo y
  *  solo si el fragmento ocupa el texto o el atributo entero (como en las zonas). */
 function traducirMarco(html, pagina) {
-  const pares = [...(PARES_PAGINAS[pagina] || []), ...MARCO_EU].sort((a, b) => b[0].length - a[0].length);
+  const pares = [...(PARES_PAGINAS[pagina] || []), ...(PARES_PAGINAS_EU[pagina] || []), ...MARCO_EU].sort((a, b) => b[0].length - a[0].length);
   const cab = html.indexOf("</head>");
   let body = html.slice(cab);
   for (const [es, eu] of pares) body = body.replace(new RegExp(`(?<=[>"])${escaparRe(es)}(?=[<"])`, "g"), eu);
@@ -266,12 +267,20 @@ function traducirZona(html, pagina, errores) {
  * visible, alt, aria-label y cadena del JSON-LD tiene que estar dentro de
  * alguna traducción conocida o ser solo nombres propios y cifras.
  */
-function restosDeCastellano(html, dic, pagina) {
+function restosDeCastellano(html, dic, pagina, { grafo = false } = {}) {
+  /* 7/12/2026 (auditoría D5-03): también las páginas principales (solo aviso, ver abajo), con sus pares.
+     En ellas se mira además dentro de "@graph" del JSON-LD (grafo), que antes se saltaba. */
   const conocidos = [
     ...COMUNES.map((p) => p[1]),
-    ...ZONAS_EU[pagina].pares.map((p) => p[1]),
+    ...(ZONAS_EU[pagina]?.pares || []).map((p) => p[1]),
+    ...MARCO_EU.map((p) => p[1]),
+    ...(PARES_PAGINAS[pagina] || []).map((p) => p[1]),
+    ...(PARES_PAGINAS_EU[pagina] || []).map((p) => p[1]),
+    ...PARES_LD.map((p) => p[1]),
+    ...SE_QUEDAN,
+    ...[META[pagina]?.title, META[pagina]?.desc].filter(Boolean),
     ...Object.values(dic).filter((v) => typeof v === "string"),
-  ].map((t) => t.replace(/<[^>]+>/g, " ").replace(/\s+/g, " "));
+  ].map((t) => t.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " "));
   const neutras = [...NEUTRAS].sort((a, b) => b.length - a.length);
   const esNeutro = (t) => {
     let r = t.replace(/\S+@\S+\.\w+/g, " ");
@@ -279,7 +288,7 @@ function restosDeCastellano(html, dic, pagina) {
     return !/\p{L}{2,}/u.test(r);
   };
   const ok = (t) => {
-    t = t.replace(/&rarr;/g, "→").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+    t = t.replace(/&rarr;/g, "→").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
     if (!t || esNeutro(t)) return true;
     return conocidos.some((c) => c.includes(t));
   };
@@ -292,7 +301,12 @@ function restosDeCastellano(html, dic, pagina) {
   for (const m of html.slice(0, cab).matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     const recorrer = (o) => {
       if (typeof o === "string") { if (!/^(https?:|\+|\S+@\S+$)/.test(o) && !ok(o)) restos.add(o); }
-      else if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) if (!k.startsWith("@")) recorrer(v);
+      else if (o && typeof o === "object") {
+        for (const [k, v] of Object.entries(o)) {
+          if (grafo ? LD_SIN_TEXTO.has(k) : k.startsWith("@")) continue;
+          recorrer(v);
+        }
+      }
     };
     recorrer(JSON.parse(m[1]));
   }
@@ -348,6 +362,27 @@ function ajustarCabecera(html, pagina) {
  * y una FAQ en castellano. La página propia pasa a ser la de /eu/ con su título
  * y descripción, y la FAQ en castellano se quita (no coincide con lo que se ve).
  */
+/* Claves del JSON-LD que no llevan texto para leer (direcciones, códigos, fechas…): ni se traducen ni se revisan. */
+const LD_SIN_TEXTO = new Set([
+  "@type", "@context", "@id", "url", "item", "image", "logo", "sameAs", "telephone", "email", "inLanguage",
+  "priceCurrency", "price", "addressCountry", "postalCode", "openingHours", "contactType", "target", "unitCode",
+  "unitText", "billingDuration", "alternateName", "knowsLanguage", "availableLanguage", "dateModified",
+  "datePublished", "foundingDate", "priceValidUntil", "validFrom",
+]);
+const LD_EU = new Map(PARES_LD);
+/** 7/12/2026 (auditoría D5-04): nombres de servicios, migas de pan y descripciones del JSON-LD, con PARES_LD
+ *  (euskera-paginas.mjs). Solo cambia una cadena si es entera la de un par. */
+function traducirLd(o) {
+  if (Array.isArray(o)) return o.map((x) => (typeof x === "string" ? LD_EU.get(x) ?? x : traducirLd(x)));
+  if (o && typeof o === "object") {
+    for (const [k, v] of Object.entries(o)) {
+      if (LD_SIN_TEXTO.has(k)) continue;
+      o[k] = typeof v === "string" ? LD_EU.get(v) ?? v : traducirLd(v);
+    }
+  }
+  return o;
+}
+
 function ldEuskera(html, pagina) {
   const meta = META[pagina];
   const urlEu = `${BASE}/eu/${pagina}`;
@@ -372,6 +407,7 @@ function ldEuskera(html, pagina) {
       if (n["@type"] === "BreadcrumbList") {
         for (const it of n.itemListElement || []) if (it.item === urlEs) it.item = urlEu;
       }
+      traducirLd(n);
     }
     if (!nodos.length) return "";
     const salida = conGrafo ? { ...j, "@graph": nodos } : nodos[0];
@@ -415,6 +451,7 @@ function enlazarSelectorIdioma(html, pagina) {
 const dic = leerDiccionario();
 const faltan = new Set();
 const errores = [];
+const avisos = [];
 let escritas = 0;
 
 if (!SOLO_COMPROBAR) fs.mkdirSync(path.join(SALIDA, "zonas"), { recursive: true });
@@ -446,6 +483,10 @@ for (const pagina of [...PAGINAS, ...ZONAS]) {
   // Sobre la página ya terminada: lo que se vaya a publicar es lo que se mira.
   if (esZona) {
     for (const r of restosDeCastellano(html, dic, pagina)) errores.push(`${pagina}: queda sin traducir «${r.slice(0, 80)}»`);
+  } else {
+    // 7/12/2026 (auditoría D5-03): en las principales solo avisa (no para el despliegue); las marcas sueltas no cuentan.
+    const marca = /^[A-ZÁÉÍÓÚÑ0-9][\w.&'’-]*(?: [A-ZÁÉÍÓÚÑ0-9][\w.&'’-]*){0,2}(?: ·)?$|^[\w.-]+\.(?:com|eus|es)(?: ·)?$|^@\w+$/u;
+    for (const r of restosDeCastellano(html, dic, pagina, { grafo: true })) if (!marca.test(r.trim())) avisos.push(`${pagina}: queda en castellano «${r.slice(0, 80)}»`);
   }
 
   // Aviso para quien abra el fichero generado.
@@ -456,6 +497,12 @@ for (const pagina of [...PAGINAS, ...ZONAS]) {
 
   if (!SOLO_COMPROBAR) fs.writeFileSync(path.join(SALIDA, pagina), html);
   escritas++;
+}
+
+if (avisos.length) {
+  console.warn(`\n  Aviso: en las páginas principales en euskera queda texto en castellano (no para el despliegue):`);
+  for (const a of avisos) console.warn("    " + a);
+  console.warn("  Tradúcelo con auditoria-web/itzuli.cjs y añádelo a herramientas/sitio/euskera-paginas.mjs.\n");
 }
 
 if (errores.length) {

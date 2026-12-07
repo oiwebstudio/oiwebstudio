@@ -1,0 +1,4 @@
+r01	Dagoeneko baduzun webgunerako hitzorduen agenda (20 €hilean profesional batekin, eta 8 €hilean profesional gehigarri bakoitzeko)
+r02	Erreserbak, hitzorduak, Googleren fitxa eta bezeroen aipamenak automatizatzea
+r03	Automatizazioa: erreserbak, hitzorduak, Googleren fitxa eta aipamenak
+r04	Web orrirako hitzorduen agenda: 20 €hilean profesional batekin eta 8 €hilean profesional gehigarri bakoitzeko

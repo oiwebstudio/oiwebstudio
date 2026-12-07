@@ -1,0 +1,4 @@
+r01	Agenda de citas para la web que ya tienes (más 20 € al mes con un profesional, y 8 € al mes por cada profesional adicional)
+r02	Automatización de reservas, citas, ficha de Google y reseñas de clientes
+r03	Automatización: reservas, citas, ficha de Google y reseñas
+r04	Agenda de citas para la web que ya tienes: más 20 € al mes con un profesional y 8 € más al mes por cada profesional adicional

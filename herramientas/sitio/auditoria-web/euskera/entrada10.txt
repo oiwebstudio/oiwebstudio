@@ -1,0 +1,3 @@
+s01	Automatización de reservas, citas, ficha de Google y respuesta a reseñas
+s02	Automatización de la ficha de Google, las reseñas, las reservas y las citas
+s03	Automatizar reservas, citas, la ficha de Google y las reseñas de Google
