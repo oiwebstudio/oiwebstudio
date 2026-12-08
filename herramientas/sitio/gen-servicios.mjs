@@ -27,7 +27,8 @@ const PARTIR = '<script>/* El titular se trocea aquí, antes de pintarse: si no,
 const AREA = [{ "@type": "AdministrativeArea", name: "Gipuzkoa" }, { "@type": "City", name: "Tolosa" }, { "@type": "City", name: "Donostia-San Sebastián" }, { "@type": "Country", name: "España" }];
 const ZONA = (que) => `<div class="sv-zona reveal" data-d="1">
 <h2 class="tt">${que} en Tolosa, Donostia y toda Gipuzkoa</h2>
-<p>En Tolosaldea podemos vernos en persona. Con negocios de Donostia, Irun, Zarautz, Eibar, Arrasate o Azpeitia, y del resto de España, trabajo a distancia, por videollamada y WhatsApp.</p>
+<p>En Tolosaldea podemos vernos en persona. Con negocios de Donostia, Irun, Zarautz, Eibar, Arrasate o Azpeitia, y del resto de España, trabajo a distancia, por videollamada y WhatsApp.</p>${que === "Rotulación" ? `
+<p>¿Buscas cartelería o un rótulo en <a href="zonas/onati.html" class="link-terra">Oñati</a>? Mándame fotos de la fachada o del escaparate con sus medidas y te enseño el diseño puesto antes de fabricar nada. Si tu local está en el casco histórico, pregunta primero en el ayuntamiento qué se puede colocar.</p>` : ""}
 </div>`;
 
 /* ------------------------------------------------------------ piezas */
