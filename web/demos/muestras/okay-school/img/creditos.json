@@ -1,0 +1,12 @@
+{
+ "retrato-bn": {
+  "uso": "portada, FOTO DE EJEMPLO (no es de la academia)",
+  "autor": "Jonnelle Yankovich",
+  "fuente": "Unsplash",
+  "enlace": "https://unsplash.com/photos/girl-wearing-red-dress-SI2JnMDjCqU",
+  "licencia": "Unsplash License",
+  "cambios": "recortada a cuadrado y pasada a blanco y negro"
+ },
+ "okay-logo.svg": { "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/okay-logo-blanco.svg", "nota": "logo de la academia, de su web" },
+ "logo-redondo.png": { "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/logo-redondo-transparente.png", "nota": "flor del logo, como icono" }
+}
