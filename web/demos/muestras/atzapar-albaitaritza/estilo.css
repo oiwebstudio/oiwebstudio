@@ -1,5 +1,5 @@
 /* ATZAPAR · muestra de clínica veterinaria (OI Studio, 9/11/2026)
-   Calco de KINDRED PET CARE (kindredpetcare.com), referencia n.º 01 elegida por Oier el 8/11: foto de acera a sangre, cruz rosa + nombre enorme
+   Calco de la referencia n.º 01 elegida por Oier el 8/11: foto de acera a sangre, cruz rosa + nombre enorme
    en grotesca negra, frase larga en serif, cajas melocotón escalonadas, panel crema con óvalos, caja azul marino, foto grande y pie rosa.
    Letras: 17 Archivo (nombre, botones y texto; en lugar de HW Cigars + Inter) + 11 Erode 400 (titulares y frases; en lugar de su serif).
    Medidas de la referencia a 1440 px pasadas a vw. */
@@ -13,7 +13,7 @@
   --blanco:#FFFFFF;
   --crema:#F7F2EE;
   --melocoton:#FDD9B5;
-  --rosa:#E8409E;          /* la cruz, como en Kindred */
+  --rosa:#E8409E;          /* la cruz, como en la referencia */
   --rosa-texto:#C21E7E;    /* rosa para texto pequeño sobre blanco (5,3:1) */
   --rosa-pie:#C9267F;      /* fondo del pie: el blanco encima pasa 4,5:1 */
   --marino:#2B3349;
@@ -67,7 +67,7 @@ legend{padding:0}
   .btn-claro:hover{background:#fff}
 }
 
-/* ---------- cabecera: solo cita y menú arriba a la derecha (como Kindred) ---------- */
+/* ---------- cabecera: solo cita y menú arriba a la derecha (como la referencia) ---------- */
 .cab{position:absolute;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(12px,1.4vw,20px)}
 .cab-logo{position:absolute;left:clamp(12px,1.4vw,20px);top:14px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--marino);font:900 1.35rem/1 'Archivo',sans-serif;letter-spacing:-.01em;
   min-height:44px;opacity:0;visibility:hidden;transition:opacity .3s var(--ease),visibility 0s .3s}
@@ -114,7 +114,7 @@ html:not(.js) .hamb{display:none}
 .fondo picture,.fondo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fondo .nitida img{object-position:50% 50%}
 .fondo .lausoa{opacity:0}
-/* sin velo (Kindred es clara y de día): solo un degradado suave detrás de la frase de media altura */
+/* sin velo (la referencia es clara y de día): solo un degradado suave detrás de la frase de media altura */
 .fondo-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,16,0) 0%,rgba(15,14,16,0) 42%,rgba(15,14,16,.30) 66%,rgba(15,14,16,.22) 100%);pointer-events:none}
 .portada-1{position:relative;z-index:1;min-height:calc(100vh - 120px);min-height:calc(100svh - 120px);display:flex;flex-direction:column;justify-content:space-between;
   padding:clamp(96px,7.6vw,110px) var(--m) clamp(48px,8vh,90px)}

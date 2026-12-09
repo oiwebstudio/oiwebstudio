@@ -1,5 +1,5 @@
 /* GANTXO · muestra de carnicería (OI Studio, 8/11/2026)
-   Calco de THE MEAT HOOK (the-meathook.com, n.º 06 del tablero de carnicería, elegida por Oier el 8/11):
+   Calco de la referencia (n.º 06 del tablero de carnicería, elegida por Oier el 8/11):
    cabecera blanca (menú en mayúsculas a la izquierda en dos filas, logo rojo en el centro, botón rojo rectangular a la derecha);
    foto a sangre de una pieza levantada a mano con el logo en blanco encima (nombre, gancho dibujado, lo que venden y el pueblo)
    y la dirección y el horario en líneas de condensada blanca; bloque rojo con el texto centrado en mayúsculas y dos botones
@@ -24,7 +24,7 @@
   --papel:#f4e9dd;
   --borde-campo:#857370;
   --ancho-tit:82%;       /* font-stretch de los titulares (Ropa Mix Pro es semicondensada) */
-  --ancho-nom:64%;       /* GANTXO de la portada: condensada pesada, como MEAT HOOK de la referencia (Archivo llega al 62 %) */
+  --ancho-nom:64%;       /* GANTXO de la portada: condensada pesada, como el nombre de la referencia (Archivo llega al 62 %) */
   --ancho-port:66%;      /* el resto de la portada (HARATEGIA, las cuatro palabras, la dirección y el horario) */
   --ease:cubic-bezier(.2,.75,.25,1);
   --ease-salto:cubic-bezier(.34,1.36,.64,1);

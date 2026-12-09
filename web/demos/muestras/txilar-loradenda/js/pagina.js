@@ -1,5 +1,5 @@
 /* TXILAR LORAK · lo que se mueve y lo que reacciona (OI Studio, 9/11/2026).
-   1. Pase de fotos de la portada (como MUCK FLORAL): mitad izquierda = anterior, mitad derecha = siguiente, cursor «[SIGUIENTE]»
+   1. Pase de fotos de la portada (como la referencia): mitad izquierda = anterior, mitad derecha = siguiente, cursor «[SIGUIENTE]»
       con ratón, deslizar en el móvil, flechas del teclado; la flor gira un pétalo en cada cambio. Pasa sola cada 6,5 s mientras
       nadie la toca (no con «reducir movimiento»).
    2. El encargo: para qué, tamaño, color, día (hoy solo antes de las 12:00 y si abre; mañana, o el lunes si mañana es domingo;

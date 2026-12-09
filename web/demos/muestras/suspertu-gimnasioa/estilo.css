@@ -1,5 +1,5 @@
 /* SUSPERTU · muestra de entrenamiento personal, fuerza, pilates y yoga (OI Studio, 9/11/2026).
-   Calco de COACHEDBY CLUB (coachedbyclub.be), medida en vivo a 1440×900 y a 390 (9/11):
+   Calco de la referencia, medida en vivo a 1440×900 y a 390 (9/11):
    márgenes de 72 px (20 px en el móvil); cabecera de texto de 18 px con «Menu» a la izquierda, el logo en el centro y tres
    enlaces a la derecha (uno con un circulito oscuro con un número); portada con el grupo vestido de negro sobre gris claro
    (#C0B9B8) a sangre, el nombre blanco de lado a lado desde y 72 (1296 px de ancho), el titular de 100 px/90 en dos líneas
@@ -56,7 +56,7 @@ legend { padding: 0; }
 }
 /* las líneas de los titulares que entran con máscara (anim-texto.js, linesClass «linea»): sitio para tildes y comas */
 .linea-mask { padding: .32em 0 .12em; margin: -.32em 0 -.12em; }
-/* la etiqueta pequeña de los lados (16 px negrita, como «Over CoachedBy Club»): no va encima de los títulos */
+/* la etiqueta pequeña de los lados (16 px negrita, como en la referencia): no va encima de los títulos */
 .lado { font-size: 16px; font-weight: 700; letter-spacing: -.04em; line-height: 1; text-transform: none; }
 
 /* ---------- botones (rectángulos de 54 px, sin redondeo, como la referencia) ---------- */
