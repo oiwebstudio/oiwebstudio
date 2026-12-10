@@ -135,7 +135,7 @@ ${a.faq.map(([q, r]) => `<details>\n<summary>${q}</summary>\n<p>${r}</p>\n</deta
 
 </main>
 
-${pie}<script src="assets/i18n.js?v=61"></script>
+${pie}<script src="assets/i18n.js?v=62"></script>
 <script src="assets/main.js?v=22"></script>
 ${wa}</body>
 </html>

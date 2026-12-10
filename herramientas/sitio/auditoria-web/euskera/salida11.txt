@@ -1,0 +1,2 @@
+ap_a7	Erantzun eskura betikoa WhatsApp bidez eta telefonoz.
+ap_b7	Betikoa erantzuten duen WhatsApp bat eta zure negozioaren neurriko telefono bat prestatzen dizkizut.

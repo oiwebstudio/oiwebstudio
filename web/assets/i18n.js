@@ -296,6 +296,8 @@ const EU = {
   ap_b5: "Zer huts egiten duen erakutsiko dizut, eta gero konpondu. Kuotarekin, hiru hilean behin errepasatzen dut.",
   ap_a6: "Datuak app batetik bestera pasatzea.",
   ap_b6: "Zure kobrantzak, fakturak, kalkulu-orriak edo mezuak neurrira lotzen ditut. Prezioa 24 ordutan esaten dizut.",
+  ap_a7: "WhatsAppeko mezuen eta deien berri izatea, eta beti gauza bera erantzutea.",
+  ap_b7: "Betikoa erantzuten duen WhatsApp bat prestatuko dizut. Eta deiak automatikoki hartzen dituen telefono bat ere bai, zure negozioaren neurrira.",
   ap_no_h: "Oraindik egiten ez dudana",
   ap_no1: "WhatsApp edo SMS bidezko gogorarazpenak: abisu automatikoak postaz doaz.",
   ap_no2: "Bezeroei automatikoki erantzuten dieten chatbotak.",

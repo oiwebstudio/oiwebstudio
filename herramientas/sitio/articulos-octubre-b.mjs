@@ -126,7 +126,7 @@ ${cta("¿Tienes una clínica de fisioterapia?", "Te preparo una muestra con tu c
   faq: [
     ["¿Qué debe tener la web de una clínica de fisioterapia?", "Qué tratas y para quién, cita a un toque, ubicación y horario, equipo con colegiación, qué ocurre en la primera sesión, precios claros y los textos legales."],
     ["¿Puedo poner testimonios de pacientes?", "Con mucha cautela: son datos de salud y la publicidad sanitaria tiene límites. Lo más seguro son las reseñas públicas de Google, sin detalles clínicos. Confírmalo con tu colegio profesional."],
-    ["¿Hace falta reserva online?", "No es obligatoria. Un botón de WhatsApp con el mensaje ya escrito, o un enlace al programa de citas que ya usas, funciona muy bien. Una agenda online propia para consultas de salud no la ofrezco de momento: pide más medidas de protección de datos de las que hoy puedo garantizar."],
+    ["¿Hace falta reserva online?", "No es obligatoria. Un botón de WhatsApp con el mensaje ya escrito, o un enlace al programa de citas que ya usas, funciona muy bien. Una agenda online propia para consultas de salud también la hago: como son datos de salud, antes de empezar vemos qué se pide y cómo se protege."],
     ["¿Cuánto cuesta la web de una clínica de fisioterapia?", "Una web de negocio con las páginas de servicios, equipo y contacto parte de 540 € + IVA en OI Studio, con precio cerrado por escrito; después, la cuota de 28 €/mes que lleva cada web (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia)."],
   ],
   cierre: `Sigue leyendo: <a href="web-para-psicologo-consulta.html">la web de una consulta de psicología</a> y <a href="web-para-clinica-veterinaria.html">la web de una clínica veterinaria</a>.`,
@@ -154,7 +154,7 @@ ${cta("¿Tienes una clínica de fisioterapia?", "Te preparo una muestra con tu c
 <li><strong>Con qué ayudas, en palabras de la gente:</strong> ansiedad, duelo, relaciones, estrés, autoestima… no solo «psicología clínica».</li>
 <li><strong>Cómo trabajas:</strong> enfoque, duración de las sesiones, si son individuales, de pareja o familiares, presenciales u online.</li>
 <li><strong>Quién eres:</strong> formación, colegiación y una presentación humana, en primera persona.</li>
-<li><strong>Cómo es la primera sesión:</strong> qué ocurre, cuánto dura, qué compromiso supone. La pregunta que más frena. Si quieres que la pidan sin llamar, un botón de WhatsApp con el mensaje ya escrito o un enlace al programa de citas que ya uses lo resuelven; una agenda online propia para consultas de salud no la ofrezco de momento.</li>
+<li><strong>Cómo es la primera sesión:</strong> qué ocurre, cuánto dura, qué compromiso supone. La pregunta que más frena. Si quieres que la pidan sin llamar, un botón de WhatsApp con el mensaje ya escrito o un enlace al programa de citas que ya uses lo resuelven; una agenda online propia para consultas de salud también la hago: como son datos de salud, antes de empezar vemos qué se pide y cómo se protege.</li>
 <li><strong>Precio de la sesión,</strong> bonos o condiciones. Esconderlo genera desconfianza.</li>
 <li><strong>Idiomas:</strong> en Euskadi, poder atender en euskera es un valor. Si lo haces, que se vea (y la web, <a href="web-bilingue-euskera-castellano.html">en los dos idiomas</a>).</li>
 <li><strong>Un contacto fácil y discreto:</strong> formulario corto, correo y WhatsApp. Sin obligar a llamar.</li>
