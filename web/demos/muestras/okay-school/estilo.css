@@ -1,5 +1,4 @@
 /* OKAY School of Language · muestra (OI Studio). */
-   El color solo va en el marco, el logo y los botones de contacto. */
 :root {
   --negro: #000;
   --carbon: #121212;
@@ -75,65 +74,132 @@ p { margin: 0; }
 .esquina i::before, .esquina i::after { content: ""; position: absolute; background: var(--c); }
 .esquina i::before { height: var(--b); width: 100%; }
 .esquina i::after { width: var(--b); height: 100%; }
-.esquina--1 { --c: var(--turquesa); left: 0; top: 0; }
+.esquina--1 { --c: var(--c1, var(--turquesa)); left: 0; top: 0; }
 .esquina--1 i::before, .esquina--1 i::after { left: 0; top: 0; }
-.esquina--2 { --c: var(--amarillo); right: 0; top: 0; width: 22%; }
+.esquina--2 { --c: var(--c2, var(--amarillo)); right: 0; top: 0; width: 22%; }
 .esquina--2 i::before, .esquina--2 i::after { right: 0; top: 0; }
-.esquina--3 { --c: var(--fucsia); right: 0; bottom: 0; height: 38%; }
+.esquina--3 { --c: var(--c3, var(--fucsia)); right: 0; bottom: 0; height: 38%; }
 .esquina--3 i::before, .esquina--3 i::after { right: 0; bottom: 0; }
-.esquina--4 { --c: var(--blanco); left: 0; bottom: 0; width: 18%; height: 18%; }
+.esquina--4 { --c: var(--c4, var(--blanco)); left: 0; bottom: 0; width: 18%; height: 18%; }
 .esquina--4 i::before, .esquina--4 i::after { left: 0; bottom: 0; }
 .marco figcaption { position: absolute; right: var(--g); bottom: calc(var(--g) * -1 - .4rem); transform: translateY(100%); font-size: .75rem; color: var(--gris); }
 
-/* ¿Qué curso para mi hijo? */
-.cursos { padding: clamp(4rem, 10vw, 8rem) var(--lado); border-top: 1px solid var(--raya); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
+/* ¿Qué curso para mi hijo? Cada edad con su color de esquina y una ficha con la flor del logo y sus personajes */
+.cursos { padding: clamp(4rem, 10vw, 8rem) var(--lado); border-top: 1px solid var(--raya); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
 .cursos__cab { grid-row: 1 / span 2; }
 .cursos__cab h2 { font-size: var(--t-3); line-height: 1.05; }
 .cursos__cab p { margin-top: 1.2rem; color: var(--gris); max-width: 28ch; }
 .edades { grid-column: 2; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--raya); }
 .edad { appearance: none; background: none; border: 0; color: var(--gris); font: inherit; font-size: var(--t-1); text-transform: uppercase; letter-spacing: .02em; text-align: left; padding: 1rem .6rem 1.1rem 0; cursor: pointer; position: relative; transition: color .2s var(--ease); }
-.edad::after { content: ""; position: absolute; left: 0; right: .8rem; bottom: -1px; height: 3px; background: var(--blanco); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
+.edad:nth-child(1) { --c: var(--turquesa); } .edad:nth-child(2) { --c: var(--amarillo); } .edad:nth-child(3) { --c: var(--fucsia); } .edad:nth-child(4) { --c: var(--blanco); }
+.edad::after { content: ""; position: absolute; left: 0; right: .8rem; bottom: -1px; height: 4px; background: var(--c); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--ease); }
 .edad[aria-selected="true"] { color: var(--blanco); }
 .edad[aria-selected="true"]::after { transform: scaleX(1); }
 .edad:active { transform: scale(.97); }
-@media (hover: hover) and (pointer: fine) { .edad:hover { color: var(--blanco); } }
+@media (hover: hover) and (pointer: fine) { .edad:hover { color: var(--blanco); } .edad:not([aria-selected="true"]):hover::after { transform: scaleX(.25); } }
 .paneles { grid-column: 2; }
-.curso { padding-top: 2rem; display: grid; gap: 1.1rem; justify-items: start; }
+.curso { padding-top: 2.4rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); gap: 2rem clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
 .curso + .curso { margin-top: 2.5rem; }
 .js .curso + .curso { margin-top: 0; }
+.curso__txt { display: grid; gap: 1.1rem; justify-items: start; }
 .curso h3 { font-size: var(--t-3); line-height: 1; }
-.curso p { max-width: 46ch; color: var(--gris); }
+.curso p { max-width: 40ch; color: var(--gris); }
 .curso .boton { margin-top: .6rem; }
 .curso[hidden] { display: none; }
 html:not(.js) .edades { display: none; }
 
-/* Actividades: un titular y el párrafo */
-.actividades { padding: clamp(4rem, 9vw, 7rem) var(--lado); border-top: 1px solid var(--raya); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: end; }
-.actividades h2 { font-size: var(--t-3); line-height: 1.05; }
-.actividades__p { font-size: var(--t-2); line-height: 1.4; max-width: 30ch; }
+/* La ficha: un marco pequeño de esquinas del color de la edad */
+.ficha { --g: 12px; --b: 6px; --l: 28%; --c1: var(--c); --c2: var(--c); --c3: var(--c); --c4: var(--c); position: relative; padding: var(--g); }
+.ficha::before { content: ""; position: absolute; inset: var(--g); background: var(--carbon); }
+.ficha .flor { position: relative; display: block; width: 40%; height: auto; margin: 1.4rem 0 0 1.4rem; color: var(--c); }
+.ficha__nombres { position: relative; list-style: none; margin: 0; padding: 2.4rem 1.4rem 1.5rem; display: grid; gap: .1rem; font-size: var(--t-2); line-height: 1.15; text-transform: uppercase; letter-spacing: .02em; }
+.ficha__nombres--muchos { font-size: var(--t-1); line-height: 1.35; }
 
-/* Exámenes oficiales: fondo blanco, lista en tabla */
-.examenes { background: var(--blanco); color: var(--negro); padding: clamp(4rem, 10vw, 8rem) var(--lado); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
+/* Banda que corre de lado con el scroll: las cuatro partes de su método */
+.metodo { overflow: hidden; border-top: 1px solid var(--raya); padding: clamp(2.2rem, 5vw, 4rem) 0; }
+.metodo__pista { display: flex; align-items: center; gap: clamp(1.4rem, 3vw, 3rem); width: max-content; padding-left: var(--lado); font-size: clamp(2.6rem, 7.5vw, 7.5rem); line-height: 1; text-transform: uppercase; letter-spacing: -.01em; white-space: nowrap; }
+.metodo__pista .flor { width: .62em; height: .62em; flex: none; }
+
+/* Cómo son las clases: titular y foto fijos a la izquierda, lista con raya de color a la derecha */
+.clases { padding: clamp(4rem, 10vw, 8rem) var(--lado); border-top: 1px solid var(--raya); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem clamp(2rem, 6vw, 6rem); align-items: start; }
+.clases__cab { position: sticky; top: 2rem; }
+.clases__cab h2 { font-size: var(--t-3); line-height: 1.05; }
+.clases__intro { margin-top: 1.4rem; font-size: var(--t-2); line-height: 1.4; max-width: 30ch; }
+.marco--clases { width: min(100%, 400px); margin-top: clamp(2rem, 4vw, 3rem); justify-self: start; --g: clamp(10px, 1.2vw, 16px); --b: clamp(6px, .6vw, 8px); }
+.rasgos { list-style: none; margin: 0; padding: 0; }
+.rasgos li { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: .6rem 2rem; padding: 1.7rem 0 1.9rem; border-top: 1px solid var(--raya); }
+.rasgos li:last-child { border-bottom: 1px solid var(--raya); }
+.rasgo__linea { position: absolute; left: 0; top: -1px; width: 100%; height: 3px; background: var(--c); transform-origin: left; }
+.rasgos h3 { font-size: var(--t-2); line-height: 1.15; transition: transform .45s var(--ease); }
+.rasgos p { color: var(--gris); max-width: 38ch; }
+@media (hover: hover) and (pointer: fine) { .rasgos li:hover h3 { transform: translateX(.5rem); } }
+
+/* Exámenes oficiales: fondo blanco, la escalera de Cambridge y debajo Trinity y EOI */
+.examenes { background: var(--blanco); color: var(--negro); padding: clamp(4rem, 10vw, 8rem) var(--lado); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
 .examenes__cab h2 { font-size: var(--t-3); line-height: 1.05; }
 .examenes__cab p { margin-top: 1.2rem; color: var(--gris-claro); max-width: 32ch; }
 .examenes__cab .boton { margin-top: 2rem; }
-.tabla { margin: 0; border-top: 1px solid var(--negro); }
-.tabla div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid #d6d6d6; }
-.tabla dt { text-transform: uppercase; font-size: var(--t-1); letter-spacing: .02em; }
-.tabla dd { margin: 0; color: var(--gris-claro); }
+.escalera__tit { color: var(--gris-claro); margin-bottom: 1rem; }
+.escalera { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(.3rem, .6vw, .6rem); align-items: end; height: clamp(17rem, 30vw, 25rem); }
+.escalera li { position: relative; height: calc(28% + (var(--h) - 1) * 18%); padding: 1.1rem .9rem; color: var(--blanco); display: flex; flex-direction: column; gap: .2rem; }
+.escalera__barra { position: absolute; inset: 0; background: var(--negro); border-top: 8px solid var(--c); transform-origin: 50% 100%; }
+.escalera b { position: relative; font-weight: 400; font-size: clamp(.95rem, .5rem + 1vw, 1.35rem); line-height: 1; text-transform: uppercase; letter-spacing: .02em; }
+.escalera small { position: relative; white-space: nowrap; font-size: .85rem; color: #cfcfcf; }
+.otros { list-style: none; margin: 2.6rem 0 0; padding: 0; border-top: 1px solid var(--negro); }
+.otros li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: .3rem 2rem; align-items: baseline; padding: 1.2rem 0; border-bottom: 1px solid #d6d6d6; }
+.otros b { font-weight: 400; font-size: var(--t-3); line-height: 1; text-transform: uppercase; }
+.otros span { color: var(--gris-claro); }
 
-/* Txoko: titular ancho centrado y el texto debajo */
-.txoko { padding: clamp(4.5rem, 11vw, 9rem) var(--lado); text-align: center; display: grid; justify-items: center; gap: clamp(1.8rem, 3vw, 2.6rem); }
-.txoko h2 { font-size: var(--t-4); line-height: 1.02; max-width: 18ch; }
-.txoko__der { display: grid; gap: 1.8rem; justify-items: center; }
-.txoko__der p { font-size: var(--t-2); line-height: 1.4; max-width: 34ch; color: var(--gris); }
+/* Txoko: foto apaisada en el marco a la izquierda, texto a la derecha (la portada al revés) */
+.txoko { padding: clamp(4.5rem, 11vw, 9rem) var(--lado); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem clamp(2.5rem, 6vw, 6rem); align-items: center; }
+.marco--txoko { width: 100%; justify-self: stretch; }
+.marco--txoko .marco__foto { aspect-ratio: 3 / 2; }
+.marco--txoko .marco__foto img { object-position: 50% 50%; }
+.marco--txoko figcaption { right: auto; left: var(--g); }
+.txoko__txt { display: grid; gap: 1.6rem; justify-items: start; }
+.txoko h2 { font-size: clamp(2rem, 1.1rem + 2.9vw, 4rem); line-height: 1.02; }
+.txoko__txt p { font-size: var(--t-2); line-height: 1.4; max-width: 30ch; color: var(--gris); }
+.txoko__txt .boton { margin-top: .4rem; }
 
-/* Dónde */
-.donde { background: var(--blanco); color: var(--negro); padding: clamp(4rem, 10vw, 8rem) var(--lado); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
+/* Dónde: la dirección en grande y el croquis de las calles (OpenStreetMap) */
+.donde { background: var(--blanco); color: var(--negro); padding: clamp(4rem, 10vw, 8rem) var(--lado); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem clamp(2rem, 6vw, 6rem); align-items: start; }
 .donde h2 { font-size: var(--t-3); line-height: 1.05; }
-.donde__datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 2rem; font-size: var(--t-2); line-height: 1.4; }
+.donde__dir { margin-top: 1.4rem; font-size: var(--t-2); line-height: 1.35; }
+.donde__datos { margin-top: 2.4rem; display: grid; gap: 1.1rem; font-size: var(--t-1); line-height: 1.5; }
 .donde__datos a { display: inline-block; padding: .15rem 0; text-underline-offset: 4px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 @media (hover: hover) and (pointer: fine) { .donde__datos a:hover { text-decoration-thickness: 2px; } }
+.mapa { margin: 0; }
+.mapa__lienzo { overflow: hidden; border: 1px solid #e3e3e3; }
+.croquis { display: block; width: 100%; height: auto; }
+.croquis .cuad { stroke: #f0f0f0; stroke-width: 1; }
+.croquis .parque path { fill: #e6f6f7; stroke: none; }
+.croquis .calle path { stroke: #b3b3b3; stroke-width: 3; }
+.croquis .principal path { stroke: #1d1d1d; stroke-width: 6; }
+.croquis .resaltada path { stroke: var(--fucsia); stroke-width: 7; }
+.croquis .et { font-family: var(--letra); font-size: 21px; letter-spacing: .06em; text-transform: uppercase; fill: #1d1d1d; paint-order: stroke; stroke: #fff; stroke-width: 7px; stroke-linejoin: round; }
+.croquis .et--okay { font-size: 28px; font-weight: 600; fill: var(--fucsia); }
+.croquis .pin circle { fill: #fff; stroke: var(--negro); stroke-width: 2; }
+.croquis .pin svg { color: var(--fucsia); }
+.mapa figcaption { margin-top: .7rem; font-size: .78rem; color: var(--gris-claro); }
+.mapa figcaption a { color: inherit; display: inline-block; padding: .55rem 0; margin-block: -.55rem; }
+
+@media (max-width: 899px) {
+  .cursos, .clases, .examenes, .txoko, .donde { grid-template-columns: 1fr; }
+  .curso { grid-template-columns: 1fr; }
+  .ficha { width: min(100%, 17rem); }
+  .clases__cab { position: static; }
+  .marco--clases { width: min(82vw, 360px); justify-self: center; margin-inline: auto; }
+  .rasgos li { grid-template-columns: 1fr; padding: 1.4rem 0 1.5rem; }
+  .escalera { grid-template-columns: 1fr; height: auto; gap: .35rem; }
+  .escalera li { height: 3.6rem; width: calc(38% + (var(--h) - 1) * 15.5%); flex-direction: row; align-items: center; gap: .7rem; padding: 0 1rem; }
+  .escalera__barra { border-top: 0; border-right: 8px solid var(--c); transform-origin: 0 50%; }
+  .otros li { grid-template-columns: 1fr; }
+  .txoko { gap: 3.4rem; }
+  .txoko h2 { font-size: var(--t-3); }
+  .marco--txoko figcaption { left: 50%; transform: translate(-50%, 100%); right: auto; white-space: nowrap; }
+  .mapa__lienzo { aspect-ratio: 1; }
+  .mapa__lienzo .croquis { width: 190%; max-width: none; margin-left: -48.6%; margin-top: -15.3%; }
+}
 
 /* Pie */
 .pie { padding: clamp(3rem, 6vw, 4.5rem) var(--lado) clamp(3rem, 6vw, 4rem); display: flex; flex-wrap: wrap; gap: 2rem 4rem; align-items: flex-start; font-size: .85rem; color: var(--gris); }

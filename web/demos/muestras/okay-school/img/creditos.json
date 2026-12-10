@@ -7,6 +7,37 @@
   "licencia": "Unsplash License",
   "cambios": "recortada a cuadrado y pasada a blanco y negro"
  },
- "okay-logo.svg": { "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/okay-logo-blanco.svg", "nota": "logo de la academia, de su web" },
- "logo-redondo.png": { "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/logo-redondo-transparente.png", "nota": "flor del logo, como icono" }
+ "okay-logo.svg": {
+  "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/okay-logo-blanco.svg",
+  "nota": "logo de la academia, de su web"
+ },
+ "logo-redondo.png": {
+  "fuente": "https://www.okay-school.es/wp-content/uploads/2017/05/logo-redondo-transparente.png",
+  "nota": "flor del logo, como icono"
+ },
+ "clases-cocina": {
+  "uso": "«Cómo son las clases», FOTO DE EJEMPLO (no es de la academia)",
+  "autor": "Raymond Petrik",
+  "fuente": "Unsplash",
+  "enlace": "https://unsplash.com/photos/hands-cutting-dough-with-cookie-cutters-and-rolling-pin-e8tHzGulnTM",
+  "licencia": "Unsplash License",
+  "cambios": "recortada a cuadrado y pasada a blanco y negro"
+ },
+ "txoko-velas": {
+  "uso": "txoko, FOTO DE EJEMPLO (no es de la academia)",
+  "autor": "Lan Gao",
+  "fuente": "Unsplash",
+  "enlace": "https://unsplash.com/photos/lighted-candles-on-brown-cake-mo28-RNn8j4",
+  "licencia": "Unsplash License",
+  "cambios": "recortada a 3:2 y pasada a blanco y negro"
+ },
+ "flor.svg": {
+  "fuente": "trazado de la flor sacado de okay-logo.svg (su logo)",
+  "nota": "se pinta con currentColor"
+ },
+ "croquis (en index.html)": {
+  "fuente": "OpenStreetMap (Overpass, 10/12/2026)",
+  "licencia": "ODbL, © colaboradores de OpenStreetMap",
+  "nota": "herramientas/diseno/croquis.mjs; sin aceras ni escaleras"
+ }
 }
