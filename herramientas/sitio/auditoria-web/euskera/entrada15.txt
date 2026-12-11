@@ -1,0 +1,5 @@
+don_bar_h	Carta y horario
+don_bar_p	La carta del restaurante, el horario y cómo llegar, claros en el móvil y en más de un idioma si te visitan turistas.
+don_q2	¿Cómo consigo que me encuentren cuando buscan «cerca de mí»?
+don_a2a	Es importante que tu web y tu ficha de Google nombren el barrio y que la dirección, el horario y el teléfono sean los mismos en las dos. No prometo posiciones, pero lo dejo bien preparado, y con el 
+don_q4	¿Puedes revisar mi web actual?

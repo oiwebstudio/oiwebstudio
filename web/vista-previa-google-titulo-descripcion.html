@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#f6f3ea"/>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self'"/>
+<title>Vista previa en Google: título y descripción | OI Studio</title>
+<meta name="description" content="Simula cómo sale tu web en Google en móvil y ordenador. Mide el título y la descripción en píxeles y te avisa de dónde se cortan. Gratis y sin registro."/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="OI Studio"/>
+<meta property="og:url" content="https://oiwebstudio.com/vista-previa-google-titulo-descripcion.html"/>
+<meta property="og:title" content="Vista previa en Google: título y descripción | OI Studio"/>
+<meta property="og:description" content="Escribe el título y la descripción de tu negocio y mira cómo saldrían en Google en móvil y ordenador. Gratis y sin registro."/>
+<meta property="og:image" content="https://oiwebstudio.com/assets/og-contacto.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="es_ES"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://oiwebstudio.com/vista-previa-google-titulo-descripcion.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
+<link rel="stylesheet" href="assets/vista-previa-google-titulo-descripcion.css?v=1"/>
+<script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
+<style>
+  .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
+  .art-hero .crumbs{font-size:13.5px;color:var(--text-faint);}
+  .art-hero .crumbs a{color:inherit;text-decoration:none;}
+  .art-hero .crumbs a:hover{color:var(--terra-link);}
+  .art-hero h1{font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin-top:18px;letter-spacing:-.02em;}
+  .art-hero h1 em{font-family:"Fraunces",serif;font-style:normal;font-weight:500;color:var(--ink);background-image:linear-gradient(120deg,var(--terra-soft),var(--terra-soft));background-repeat:no-repeat;background-position:0 90%;background-size:100% 38%;}
+  .art-hero .lede{font-size:18.5px;color:var(--text-muted);margin-top:18px;max-width:58ch;line-height:1.65;}
+  .art-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:13.5px;color:var(--text-faint);}
+  .art-meta span{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-pill);padding:8px 14px;}
+  .art{max-width:760px;margin:0 auto;padding:26px 0 40px;}
+  .art h2{font-size:clamp(25px,3.4vw,33px);letter-spacing:-.015em;margin:54px 0 16px;line-height:1.15;}
+  .art h3{font-size:19px;margin:32px 0 10px;color:var(--ink);}
+  .art p{color:var(--text-muted);line-height:1.75;margin:0 0 16px;font-size:16.5px;}
+  .art p strong{color:var(--ink);}
+  .art ul,.art ol{margin:0 0 18px;padding-left:22px;color:var(--text-muted);line-height:1.75;font-size:16.5px;}
+  .art li{margin-bottom:8px;}
+  .art li strong{color:var(--ink);}
+  .art a:not(.btn){color:var(--terra-link);text-decoration:underline;text-underline-offset:3px;}
+  .art figure{margin:28px 0;}
+  .art figure img{width:100%;display:block;}
+  .art figcaption{font-size:13px;color:var(--text-faint);margin-top:12px;text-align:center;}
+  .browser{border:1px solid var(--border-strong);border-radius:var(--r-md);overflow:hidden;background:var(--surface);box-shadow:0 18px 44px -22px rgba(25,23,18,.28);}
+  .browser__bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .browser__dots{display:flex;gap:6px;}
+  .browser__dots i{width:10px;height:10px;border-radius:50%;background:var(--border-strong);}
+  .browser__url{flex:1;text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--text-faint);background:var(--bg,#f6f3ea);border:1px solid var(--border);border-radius:var(--r-pill);padding:5px 14px;max-width:280px;margin:0 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .tbl-wrap{overflow-x:auto;margin:26px 0;}
+  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;font-size:15px;min-width:520px;}
+  .tbl th{font-size:13px;text-align:left;color:var(--text-faint);padding:14px 16px;border-bottom:1px solid var(--border-strong);background:var(--surface-2);}
+  .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top;}
+  .tbl tr:last-child td{border-bottom:none;}
+  .tbl td:first-child{color:var(--ink);font-weight:600;}
+  .tbl .si{color:var(--ok);font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
+  .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
+  .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
+  .dev-tip .who b{font-size:14px;color:var(--ink);display:block;}
+  .dev-tip .who small{font-size:12.5px;color:var(--text-faint);}
+  .dev-tip p{margin:0;font-size:15.5px;font-style:italic;}
+  .cta-band{background:var(--ink);color:#fff;border-radius:var(--r-md);padding:34px 32px;margin:40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;}
+  .cta-band h3{margin:0 0 6px;font-size:21px;color:#fff;}
+  .cta-band p{margin:0;color:#c9c2b2;font-size:15px;max-width:44ch;}
+  .cta-band .btn{white-space:nowrap;}
+  .check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+  .check li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
+  .check li::before{content:"✓";position:absolute;left:18px;top:13px;color:var(--ok);font-weight:700;}
+  .faq-pre{display:grid;gap:12px;margin-top:22px;}
+  .faq-pre details{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:4px 22px;}
+  .faq-pre details[open]{border-color:var(--border-strong);}
+  .faq-pre summary{cursor:pointer;padding:16px 0;font-weight:600;color:var(--ink);list-style:none;position:relative;padding-right:28px;}
+  .faq-pre summary::-webkit-details-marker{display:none;}
+  .faq-pre summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;font-weight:400;color:var(--terra-link);transition:transform .25s;}
+  .faq-pre details[open] summary::after{transform:rotate(45deg);}
+  .faq-pre p{padding:0 0 18px;font-size:15px;margin:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Vista previa de tu web en Google: título y descripción",
+      "url": "https://oiwebstudio.com/vista-previa-google-titulo-descripcion.html",
+      "description": "Simula cómo sale tu web en Google en móvil y ordenador. Mide el título y la descripción en píxeles y te avisa de dónde se cortan. Gratis y sin registro.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Cualquier navegador moderno",
+      "browserRequirements": "Requiere JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Simulador de resultado de Google en móvil y ordenador",
+        "Medida aproximada del título y la descripción en píxeles",
+        "Aviso de dónde se corta cada texto",
+        "Consejos para negocio local: servicio y pueblo",
+        "Código de las etiquetas title y meta description para copiar"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "provider": {
+        "@id": "https://oiwebstudio.com/#estudio",
+        "@type": "ProfessionalService",
+        "name": "OI Studio",
+        "url": "https://oiwebstudio.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://oiwebstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vista previa de tu web en Google",
+          "item": "https://oiwebstudio.com/vista-previa-google-titulo-descripcion.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Google va a mostrar exactamente mi título y mi descripción?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No siempre. Google puede reescribir el título y la descripción según lo que busque cada persona y lo que diga tu página. Escribirlos bien te da más opciones de que use los tuyos, pero no lo garantiza. Esta vista previa te enseña cómo quedarían si los respeta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántos píxeles y cuántos caracteres puedo poner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El límite real es de píxeles, no de caracteres: una «m» ocupa más que una «i». Como referencia aproximada, en ordenador el título cabe en una línea de unos 600 px y la descripción en dos líneas de unos 600 px. En móvil, el título tiene dos líneas y la descripción tres, de unos 340 px cada una. Google no publica cifras oficiales y puede cambiarlas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Guardas lo que escribo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El título, la dirección, la descripción, el pueblo y el servicio solo existen en la memoria de tu navegador mientras tienes la página abierta. No se envían a ningún servidor, no se guardan y no aparecen en la dirección de esta página."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi título sale distinto en Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede ser que Google lo haya reescrito, o que todavía guarde la versión anterior. Después de cambiar el título o la descripción de tu web, Google tiene que volver a visitar la página y puede tardar en actualizarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde cambio el título y la descripción en mi web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de cómo esté hecha. En muchos gestores hay un apartado de SEO por página con dos casillas. Si tu web es HTML, son las etiquetas title y meta description dentro de head: el botón «Copiar código» te las deja listas para pegar."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+
+<div class="nav-wrap">
+<nav class="nav">
+<a href="index.html" class="nav__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="nav__logo-img" width="320" height="86"/></a>
+<ul class="nav__links">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+<li class="nav__mas"><button type="button" class="nav__mas-btn" aria-expanded="false" aria-controls="nav-mas"><span data-t="nav_mas">Más</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="nav__drop" id="nav-mas">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+</ul></li>
+</ul>
+<div class="nav__right">
+<a href="tel:+34611497409" class="nav__phone" aria-label="Llamar al 611 49 74 09">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+<span>611 49 74 09</span>
+</a>
+<div class="lang-switch" role="group" aria-label="Idioma / Hizkuntza">
+<button type="button" data-lang="es">ES</button>
+<button type="button" data-lang="eu">EU</button>
+</div>
+<a href="contacto.html" class="btn btn--accent nav__cta" data-t="btn_presupuesto">Solicitar presupuesto</a>
+<button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="nav__toggle-a" d="M4 7h16M4 12h16M4 17h16"/><path class="nav__toggle-b" d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+</nav>
+</div>
+<div class="mobile-menu" id="menu-movil">
+<ul class="mobile-menu__main">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+<ul class="mobile-menu__sec">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+</ul>
+<div class="mobile-menu__atajos">
+<a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="fm_llamar">Llamar</span></a>
+<a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<a href="contacto.html" class="is-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="mm_presu">Pedir presupuesto</span></a>
+</div>
+</div>
+
+
+
+<main>
+
+<div class="container">
+<header class="art-hero">
+<p class="crumbs"><a href="index.html">Inicio</a> / Vista previa en Google</p>
+<h1>Vista previa de tu web en <em>Google</em></h1>
+<p class="lede">Escribe el título, la dirección y la descripción de tu negocio y mira cómo saldrían en Google, en móvil y en ordenador. Te digo cuánto ocupan y dónde se cortan. Gratis, sin registrarte y sin dejar el correo.</p>
+<div class="art-meta"><span>Gratis</span><span>Sin registro</span><span>Se queda en tu navegador</span></div>
+</header>
+
+<section class="vp-herr" id="herramienta" aria-labelledby="vp-t">
+<h2 id="vp-t">Prueba tu <em>resultado</em></h2>
+<p class="vp-intro">Escribe o pega tus textos. La vista previa se actualiza mientras tecleas. Lo que escribas no sale de tu navegador.</p>
+<form id="vp-form" class="vp-form" novalidate>
+<fieldset class="vp-ej"><legend>Probar con un ejemplo</legend>
+<button type="button" data-ejemplo="taller" aria-pressed="false">Taller</button>
+<button type="button" data-ejemplo="peluqueria" aria-pressed="false">Peluquería</button>
+<button type="button" data-ejemplo="largo" aria-pressed="false">Texto demasiado largo</button>
+</fieldset>
+<label for="vp-titulo">Título de la página</label>
+<input id="vp-titulo" name="titulo" type="text" maxlength="200" autocomplete="off" placeholder="Taller mecánico en Tolosa | Reparación de coches" aria-describedby="vp-cuenta-t"/>
+<p class="vp-cuenta" id="vp-cuenta-t">0 caracteres</p>
+<label for="vp-url">Dirección de la página</label>
+<input id="vp-url" name="url" type="text" inputmode="url" autocomplete="off" placeholder="https://www.minegocio.com/servicio" aria-describedby="vp-url-err"/>
+<p class="vp-err" id="vp-url-err" role="alert"></p>
+<label for="vp-desc">Descripción (meta description)</label>
+<textarea id="vp-desc" name="descripcion" maxlength="400" placeholder="Qué haces, dónde y cómo te pueden contactar." aria-describedby="vp-cuenta-d"></textarea>
+<p class="vp-cuenta" id="vp-cuenta-d">0 caracteres</p>
+<div class="vp-dos">
+<div><label for="vp-servicio">Tu servicio (opcional)</label><input id="vp-servicio" name="servicio" type="text" maxlength="60" autocomplete="off" placeholder="fontanero"/></div>
+<div><label for="vp-pueblo">Tu pueblo o zona (opcional)</label><input id="vp-pueblo" name="pueblo" type="text" maxlength="60" autocomplete="off" placeholder="Tolosa"/></div>
+</div>
+<div class="vp-acc"><button type="button" id="vp-borrar">Vaciar campos</button></div>
+</form>
+<p class="vp-estado" id="vp-estado" role="status" aria-live="polite"></p>
+<noscript><p class="vp-err" style="display:block">La vista previa necesita JavaScript activado en tu navegador.</p></noscript>
+
+<div class="vp-res" id="vp-resultado">
+<h3>Cómo se vería en ordenador</h3>
+<div id="vp-ordenador"></div>
+<h3>Cómo se vería en móvil</h3>
+<div id="vp-movil"></div>
+<p class="vp-metodo" id="vp-metodo"></p>
+
+<h3>Qué mejorar</h3>
+<ul class="vp-cons" id="vp-consejos"></ul>
+
+<h3>Código para tu web</h3>
+<label for="vp-codigo" style="display:block;font-size:14px;font-weight:600;margin:0 0 6px;">Etiquetas title y meta description</label>
+<textarea id="vp-codigo" class="vp-codigo" readonly rows="3" style="width:100%;box-sizing:border-box;font:inherit;font-size:12.5px;padding:12px 14px;border:1px solid var(--border-strong);border-radius:12px;background:var(--bg);color:var(--ink);"></textarea>
+<div class="vp-acc"><button type="button" id="vp-copiar">Copiar código</button></div>
+</div>
+</section>
+
+<article class="art">
+<h2 id="como-funciona">Cómo funciona</h2>
+<p>Un resultado de Google tiene tres piezas que controlas tú: el <strong>título</strong> en azul, la <strong>dirección</strong> encima y la <strong>descripción</strong> debajo. Google no limita por número de letras, sino por el espacio que ocupan en pantalla. Por eso el límite se mide en píxeles.</p>
+<p>La página dibuja tu texto con la fuente Arial, a 20 px el título y a 14 px la descripción, y mide cada línea en tu navegador. Después reparte las palabras en líneas del ancho de referencia y, si sobran, corta con «…». El porcentaje de cada barra sale de una cuenta sencilla: <strong>ancho de todo el texto en una sola línea, dividido entre (líneas permitidas × ancho de línea)</strong>. Si pasa del cien por cien, se corta; si anda por encima del noventa, cabe pero va justo.</p>
+
+<h2 id="limites">Los anchos que uso como referencia</h2>
+<p>Google no publica estos números y los ajusta de vez en cuando. Son aproximados y sirven para saber si vas bien o te pasas por mucho, no para llegar al píxel.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Texto</th><th>Ordenador</th><th>Móvil</th></tr></thead>
+<tbody>
+<tr><td>Título (20 px)</td><td>1 línea de unos 600 px</td><td>2 líneas de unos 340 px</td></tr>
+<tr><td>Descripción (14 px)</td><td>2 líneas de unos 600 px</td><td>3 líneas de unos 340 px</td></tr>
+</tbody></table></div>
+
+<h2 id="negocio-local">Consejos para un negocio local</h2>
+<ul class="check">
+<li><strong>Servicio y pueblo en el título:</strong> quien busca «fontanero en Tolosa» tiene que reconocerlo de un vistazo. Pon primero lo que haces y después dónde.</li>
+<li><strong>Lo importante, al principio:</strong> si algo se corta, que sea el final. Tu nombre comercial puede ir detrás de una barra vertical.</li>
+<li><strong>Una descripción para convencer:</strong> di qué haces, para quién y cómo contactar. Una frase de acción, como «pide cita por WhatsApp», anima a pulsar.</li>
+<li><strong>Cada página, la suya:</strong> la portada, un servicio y una página de contacto no deben compartir el mismo título.</li>
+<li><strong>Sin trucos:</strong> nada de mayúsculas a gritos ni repetir la misma palabra cinco veces. Se lee peor y no ayuda.</li>
+</ul>
+<p>Si llenas las casillas de servicio y pueblo, la herramienta comprueba si aparecen en tu título y en tu descripción.</p>
+
+<h2 id="reescribe">Google puede reescribirlos</h2>
+<p>El título y la descripción que escribes son una propuesta. Google decide qué mostrar en cada búsqueda y a veces cambia el título o saca un trozo de tu página como descripción. Esta vista previa te enseña el caso en que respeta lo que tú has escrito. Sirve para llegar con buenos textos, no para controlar lo que verá cada persona.</p>
+
+<section class="cta-band" aria-labelledby="vp-cta">
+<div>
+<h3 id="vp-cta">¿Quieres saber cómo sale toda tu web?</h3>
+<p>Te reviso gratis el título, la descripción y lo que más frena a tu web en Google, y te cuento qué cambiaría primero.</p>
+</div>
+<a class="btn btn--accent btn--lg" href="revision-web-gratis.html">Pide la revisión gratis</a>
+</section>
+
+<h2 id="privacidad">Qué hace esta página con tus datos</h2>
+<p>Con tus textos, nada. No hay formulario que se envíe, no hay cuenta y no guardo lo que escribes. Todo el cálculo ocurre en tu navegador y ningún dato va a la dirección de esta página.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq-pre">
+<details>
+<summary>¿Google va a mostrar exactamente mi título y mi descripción?</summary>
+<p>No siempre. Google puede reescribir el título y la descripción según lo que busque cada persona y lo que diga tu página. Escribirlos bien te da más opciones de que use los tuyos, pero no lo garantiza. Esta vista previa te enseña cómo quedarían si los respeta.</p>
+</details>
+<details>
+<summary>¿Cuántos píxeles y cuántos caracteres puedo poner?</summary>
+<p>El límite real es de píxeles, no de caracteres: una «m» ocupa más que una «i». Como referencia aproximada, en ordenador el título cabe en una línea de unos 600 px y la descripción en dos líneas de unos 600 px. En móvil, el título tiene dos líneas y la descripción tres, de unos 340 px cada una. Google no publica cifras oficiales y puede cambiarlas.</p>
+</details>
+<details>
+<summary>¿Guardas lo que escribo?</summary>
+<p>No. El título, la dirección, la descripción, el pueblo y el servicio solo existen en la memoria de tu navegador mientras tienes la página abierta. No se envían a ningún servidor, no se guardan y no aparecen en la dirección de esta página.</p>
+</details>
+<details>
+<summary>¿Por qué mi título sale distinto en Google?</summary>
+<p>Puede ser que Google lo haya reescrito, o que todavía guarde la versión anterior. Después de cambiar el título o la descripción de tu web, Google tiene que volver a visitar la página y puede tardar en actualizarlo.</p>
+</details>
+<details>
+<summary>¿Dónde cambio el título y la descripción en mi web?</summary>
+<p>Depende de cómo esté hecha. En muchos gestores hay un apartado de SEO por página con dos casillas. Si tu web es HTML, son las etiquetas title y meta description dentro de head: el botón «Copiar código» te las deja listas para pegar.</p>
+</details>
+</div>
+
+<p class="vp-mas" style="margin:26px 0 0;font-size:15px;">Más herramientas gratis: <a href="herramientas-gratis.html">todas las herramientas</a> · <a href="generador-qr-resenas-google.html">QR para pedir reseñas en Google</a> · <a href="generador-enlace-qr-whatsapp.html">enlace y QR de WhatsApp</a> · <a href="generador-schema-negocio-local.html">datos estructurados para tu negocio</a> · <a href="revision-web-gratis.html">revisión gratis de tu web</a>.</p>
+</article>
+</div>
+
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__col footer__col--brand">
+<a href="index.html" class="footer__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="footer__logo-img" width="320" height="86"/></a>
+<p class="footer__desc" data-t="foot_desc">Webs a medida para negocios locales.</p>
+<ul class="foot-contacto">
+<li><a href="https://wa.me/34611497409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a></li>
+<li><a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>611 49 74 09</span></a></li>
+<li><a class="js-mail" data-u="contactoiwebstudio" data-d="gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="ft_correo">Correo</span></a></li>
+<li><a href="https://instagram.com/oi.webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a></li>
+</ul>
+</div>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_secciones">Secciones</span></summary>
+<ul>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="trabajos.html" data-t="foot_portfolio">Portfolio</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_servicios">Servicios</span></summary>
+<ul>
+<li><a href="precios.html#plan-una" data-t="ft_s1">Web de una página ·&nbsp;420&nbsp;€</a></li>
+<li><a href="precios.html#plan-web" data-t="ft_s2">Web con secciones ·&nbsp;540&nbsp;€</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="ft_s6">SEO y presencia en Google ·&nbsp;120&nbsp;€</a></li>
+<li><a href="precios.html" data-t="ft_s3">Tienda online ·&nbsp;880&nbsp;€</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="ft_s5">Reservas online sin comisiones</a></li>
+<li><a href="automatizaciones.html" data-t="ft_auto">Automatizaciones para negocios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="ft_ia">IA para negocios en Gipuzkoa</a></li>
+<li><a href="branding.html" data-t="ft_brand">Branding y diseño de logos</a></li>
+<li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
+<li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
+<li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
+<li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_guias">Guías</span></summary>
+<ul>
+<li><a href="precio-diseno-web-profesional.html">Cuánto cuesta una web profesional</a></li>
+<li><a href="pagina-web-para-autonomos.html">Página web para autónomos</a></li>
+<li><a href="landing-page-o-web-completa.html">Landing o web completa</a></li>
+<li><a href="como-crear-pagina-web-negocio-paso-a-paso.html">Crear la web de tu negocio</a></li>
+<li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
+<li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_zonas">Dónde trabajo</span></summary>
+<ul class="footer__zonas">
+<li><a href="zonas/tolosaldea.html">Tolosaldea</a></li>
+<li><a href="zonas/buruntzaldea.html">Buruntzaldea</a></li>
+<li><a href="zonas/donostialdea.html">Donostialdea</a></li>
+<li><a href="zonas/oarsoaldea.html">Oarsoaldea</a></li>
+<li><a href="zonas/bidasoa.html">Bidasoa</a></li>
+<li><a href="zonas/goierri.html">Goierri</a></li>
+<li><a href="zonas/urola-garaia.html">Urola Garaia</a></li>
+<li><a href="zonas/urola-erdia.html">Urola Erdia</a></li>
+<li><a href="zonas/urola-kosta.html">Urola Kosta</a></li>
+<li><a href="zonas/debabarrena.html">Debabarrena</a></li>
+<li><a href="zonas/debagoiena.html">Debagoiena</a></li>
+<li><a href="diseno-web-negocios-espana.html" data-t="ft_esp">Toda España</a></li>
+<li><a href="zonas.html" data-t="ft_todas">Los 88 municipios</a></li>
+</ul>
+</details>
+</div>
+<div class="footer__bottom">
+<p>© 2026 OI Studio · <a href="legal.html" data-t="foot_legal">Aviso legal y privacidad</a></p>
+<p data-t="foot_made">Diseñado y desarrollado en Tolosa</p>
+</div>
+</div>
+<div class="footer__mark" aria-hidden="true">OI STUDIO</div>
+</footer>
+<script src="assets/i18n.js?v=62"></script>
+<script src="assets/main.js?v=22"></script>
+<script src="assets/vista-previa-google-titulo-descripcion.js?v=1"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+</a>
+<script src="/assets/analitica.js?v=2" defer></script>
+</body>
+</html>

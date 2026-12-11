@@ -1,0 +1,5 @@
+don_bar_h	Gutuna eta ordutegia
+don_bar_p	Jatetxeko karta, ordutegia eta nola iritsi, argiak mugikorrean eta hizkuntza batean baino gehiagotan turistak bisitatzen bazaituzte.
+don_q2	Nola lortzen dut ni aurkitzea "nigandik gertu" bilatzen nautenean?
+don_a2a	Garrantzitsua da zure webguneak eta Googleko fitxak auzoa izendatzea, eta helbidea, ordutegia eta telefonoa berberak izatea bietan. Ez dut jarrerarik agintzen, baina ondo prestatuta uzten dut, eta
+don_q4	Berrikusi dezakezu nire egungo webgunea?

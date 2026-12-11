@@ -1,0 +1,36 @@
+don_desc	Donostiako negozioetarako web diseinua: Gros, Egia, Amara eta Alde Zaharra. 420 eurotik gora + BEZa, doan lagina ordaindu aurretik eta 48 orduko proposamena.
+don_intro	Web diseinua Donostian bilatzen baduzu, hau da, egiten dudana: Gros, Egia, Amara, Antigua edo Alde Zaharreko taberna, denda, klinika eta zerbitzuetarako webguneak, 420 €+ BEZa, eta gaztelaniaz, euskaraz edo bietan.
+don_tipo_k	Negozio motaren arabera
+don_tipo_h	Zer darama webguneak zure negozioaren arabera Donostian?
+don_bar_i	Taberna edo jatetxea
+don_bar_h	Gutuna eta ordutegia
+don_bar_p	Gutuna, ordutegia eta nola iritsi, argiak mugikorrean eta hizkuntza batean baino gehiagotan, turistak bisitatzen bazaituzte.
+don_com_i	Merkataritza
+don_com_h	Erakusleihoa eta WhatsApp
+don_com_p	Zer saltzen duzun, non zauden eta idazteko botoi bat, online denda bat muntatu gabe, behar ez baduzu.
+don_sal_h	Zerbitzuak eta nola eskatu ordua
+don_sal_p	Zer tratatzen duzun, nola eskatzen den ordua eta zure Google fitxa auzoa ondo jarrita.
+don_pro_h	Konfiantza lehen begiratuan
+don_pro_p	Nor zaren, zer egiten duzun eta nola jarri harremanetan mugikorrean ondo irakurtzen den webgune azkar batean.
+don_grat_k	Dohainik
+don_grat_h	Donostiako zure negoziorako tresnak
+don_grat_p	Gaur egun erabil ditzakezun lau gauza, erregistratu gabe eta ezer gorde gabe.
+don_h_qr	Googleren erreseinetarako QR sorgailua
+don_h_wa	WhatsAppeko esteka eta QRa mezuarekin
+don_h_schema	Zure tokiko negoziorako egituratutako datuak
+don_q1	Webgunea euskaraz, gaztelaniaz eta ingelesez izan dezaket?
+don_a1	Bai. Hizkuntza bakoitzak bere orria du, diseinu berarekin, Googlek guztiak ikus ditzan.
+don_a1b	Azalpena honako gida honetan duzu:
+don_a1c	web orria euskaraz eta gaztelaniaz
+don_q2	Nola aurkituko naute "nigandik gertu" bilatzen dutenean?
+don_a2a	Lagundu webguneak eta Googleko zure fitxak auzoa izenda dezaten eta bat etor daitezen helbidean, ordutegian eta telefonoan. Ez dut jarrerarik agintzen, baina ondo prestatuta uzten dut, eta
+don_a2b	erreseinetarako QR sorgailua
+don_a2c	zure bezeroei iritziak eskatzen dizkiezu keinu bakar batekin.
+don_q3	Ba al dago laguntzarik Donostiako negozio baten webgunerako?
+don_a3a	Donostiako Sustapenak urtero deitzen ditu hiriko merkataritza, ostalaritza eta turismorako digitalizazio-laguntzak. Baldintzak eta epeak aldatu egiten dira, beraz, begiratu
+don_a3b	Gipuzkoako webgunerako laguntza-gida
+don_a3c	hasi aurretik.
+don_q4	Badaukadan webgunea berrikus dezakezu?
+don_a4a	Bai, kosturik gabe: esaten dizut zer hobetuko zenukeen
+don_a4b	zure webgunearen doako berrikuspena
+don_a4c	eta zuk erabakitzen duzu ea aldatzea merezi duen.

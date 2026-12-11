@@ -1,0 +1,36 @@
+don_desc	Diseño web para negocios de Donostia: Gros, Egia, Amara y Parte Vieja. Desde 420 € + IVA, muestra gratis antes de pagar y propuesta en 48 h.
+don_intro	Si buscas diseño web en Donostia, esto es lo que hago: páginas web para bares, tiendas, clínicas y servicios de Gros, Egia, Amara, el Antiguo o la Parte Vieja, con precio cerrado desde 420 € + IVA y en castellano, en euskera o en los dos.
+don_tipo_k	Por tipo de negocio
+don_tipo_h	Qué lleva la web según tu negocio en Donostia
+don_bar_i	Bar o restaurante
+don_bar_h	Carta y horario
+don_bar_p	La carta, el horario y cómo llegar, claros en el móvil y en más de un idioma si te visitan turistas.
+don_com_i	Comercio
+don_com_h	Escaparate y WhatsApp
+don_com_p	Lo que vendes, dónde estás y un botón para escribirte, sin montar una tienda online si no la necesitas.
+don_sal_h	Servicios y cómo pedir hora
+don_sal_p	Qué tratas, cómo se pide hora y tu ficha de Google con el barrio bien puesto.
+don_pro_h	Confianza a primera vista
+don_pro_p	Quién eres, qué haces y cómo contactar, en una web rápida que se lee bien en el móvil.
+don_grat_k	Gratis
+don_grat_h	Herramientas para tu negocio de Donostia
+don_grat_p	Cuatro cosas que puedes usar hoy, sin registrarte y sin que se guarde nada.
+don_h_qr	Generador de QR para reseñas de Google
+don_h_wa	Enlace y QR de WhatsApp con mensaje
+don_h_schema	Datos estructurados para tu negocio local
+don_q1	¿Puedo tener la web en euskera, castellano e inglés?
+don_a1	Sí. Cada idioma tiene su propia página, con el mismo diseño, para que Google las vea todas.
+don_a1b	 Tienes la explicación en la guía de 
+don_a1c	página web en euskera y castellano
+don_q2	¿Cómo hago para que me encuentren cuando buscan «cerca de mí»?
+don_a2a	Ayuda que la web y tu ficha de Google nombren el barrio y coincidan en dirección, horario y teléfono. No prometo posiciones, pero lo dejo bien preparado, y con el 
+don_a2b	generador de QR para reseñas
+don_a2c	 pides opiniones a tus clientes con un solo gesto.
+don_q3	¿Hay ayudas para la web de un negocio en Donostia?
+don_a3a	Fomento de San Sebastián convoca cada año ayudas de digitalización para el comercio, la hostelería y el turismo de la ciudad. Las condiciones y los plazos cambian, así que míralos en la 
+don_a3b	guía de ayudas para la web en Gipuzkoa
+don_a3c	 antes de empezar.
+don_q4	¿Puedes revisar la web que ya tengo?
+don_a4a	Sí, sin coste: te digo qué mejorarías primero con la 
+don_a4b	revisión gratis de tu web
+don_a4c	 y decides tú si merece la pena cambiarla.

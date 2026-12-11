@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#f6f3ea"/>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'none'"/>
+<title>Calculadora de ahorro al automatizar tu negocio | OI Studio</title>
+<meta name="description" content="Calcula gratis cuántas horas y euros al año gastas en tareas repetitivas (reservas, recordatorios, reseñas, facturas) y cuánto podrías ahorrar automatizando."/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="OI Studio"/>
+<meta property="og:url" content="https://oiwebstudio.com/calculadora-ahorro-automatizacion.html"/>
+<meta property="og:title" content="Calculadora de ahorro al automatizar tu negocio | OI Studio"/>
+<meta property="og:description" content="Cuenta cuántas horas y euros se te van en tareas repetitivas y cuánto podrías ahorrar. Gratis, sin registro y en tu navegador."/>
+<meta property="og:image" content="https://oiwebstudio.com/assets/og-contacto.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="es_ES"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://oiwebstudio.com/calculadora-ahorro-automatizacion.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
+<link rel="stylesheet" href="assets/calculadora-ahorro-automatizacion.css?v=1"/>
+<script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
+<style>
+  .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
+  .art-hero .crumbs{font-size:13.5px;color:var(--text-faint);}
+  .art-hero .crumbs a{color:inherit;text-decoration:none;}
+  .art-hero .crumbs a:hover{color:var(--terra-link);}
+  .art-hero h1{font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin-top:18px;letter-spacing:-.02em;}
+  .art-hero h1 em{font-family:"Fraunces",serif;font-style:normal;font-weight:500;color:var(--ink);background-image:linear-gradient(120deg,var(--terra-soft),var(--terra-soft));background-repeat:no-repeat;background-position:0 90%;background-size:100% 38%;}
+  .art-hero .lede{font-size:18.5px;color:var(--text-muted);margin-top:18px;max-width:58ch;line-height:1.65;}
+  .art-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:13.5px;color:var(--text-faint);}
+  .art-meta span{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-pill);padding:8px 14px;}
+  .art{max-width:760px;margin:0 auto;padding:26px 0 40px;}
+  .art h2{font-size:clamp(25px,3.4vw,33px);letter-spacing:-.015em;margin:54px 0 16px;line-height:1.15;}
+  .art h3{font-size:19px;margin:32px 0 10px;color:var(--ink);}
+  .art p{color:var(--text-muted);line-height:1.75;margin:0 0 16px;font-size:16.5px;}
+  .art p strong{color:var(--ink);}
+  .art ul,.art ol{margin:0 0 18px;padding-left:22px;color:var(--text-muted);line-height:1.75;font-size:16.5px;}
+  .art li{margin-bottom:8px;}
+  .art li strong{color:var(--ink);}
+  .art a:not(.btn){color:var(--terra-link);text-decoration:underline;text-underline-offset:3px;}
+  .art figure{margin:28px 0;}
+  .art figure img{width:100%;display:block;}
+  .art figcaption{font-size:13px;color:var(--text-faint);margin-top:12px;text-align:center;}
+  .browser{border:1px solid var(--border-strong);border-radius:var(--r-md);overflow:hidden;background:var(--surface);box-shadow:0 18px 44px -22px rgba(25,23,18,.28);}
+  .browser__bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .browser__dots{display:flex;gap:6px;}
+  .browser__dots i{width:10px;height:10px;border-radius:50%;background:var(--border-strong);}
+  .browser__url{flex:1;text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--text-faint);background:var(--bg,#f6f3ea);border:1px solid var(--border);border-radius:var(--r-pill);padding:5px 14px;max-width:280px;margin:0 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .tbl-wrap{overflow-x:auto;margin:26px 0;}
+  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;font-size:15px;min-width:520px;}
+  .tbl th{font-size:13px;text-align:left;color:var(--text-faint);padding:14px 16px;border-bottom:1px solid var(--border-strong);background:var(--surface-2);}
+  .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top;}
+  .tbl tr:last-child td{border-bottom:none;}
+  .tbl td:first-child{color:var(--ink);font-weight:600;}
+  .tbl .si{color:var(--ok);font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
+  .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
+  .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
+  .dev-tip .who b{font-size:14px;color:var(--ink);display:block;}
+  .dev-tip .who small{font-size:12.5px;color:var(--text-faint);}
+  .dev-tip p{margin:0;font-size:15.5px;font-style:italic;}
+  .cta-band{background:var(--ink);color:#fff;border-radius:var(--r-md);padding:34px 32px;margin:40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;}
+  .cta-band h3{margin:0 0 6px;font-size:21px;color:#fff;}
+  .cta-band p{margin:0;color:#c9c2b2;font-size:15px;max-width:44ch;}
+  .cta-band .btn{white-space:nowrap;}
+  .check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+  .check li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
+  .check li::before{content:"✓";position:absolute;left:18px;top:13px;color:var(--ok);font-weight:700;}
+  .faq-pre{display:grid;gap:12px;margin-top:22px;}
+  .faq-pre details{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:4px 22px;}
+  .faq-pre details[open]{border-color:var(--border-strong);}
+  .faq-pre summary{cursor:pointer;padding:16px 0;font-weight:600;color:var(--ink);list-style:none;position:relative;padding-right:28px;}
+  .faq-pre summary::-webkit-details-marker{display:none;}
+  .faq-pre summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;font-weight:400;color:var(--terra-link);transition:transform .25s;}
+  .faq-pre details[open] summary::after{transform:rotate(45deg);}
+  .faq-pre p{padding:0 0 18px;font-size:15px;margin:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Calculadora de ahorro al automatizar tu negocio",
+      "url": "https://oiwebstudio.com/calculadora-ahorro-automatizacion.html",
+      "description": "Calcula gratis cuántas horas y euros al año gastas en tareas repetitivas (reservas, recordatorios, reseñas, facturas) y cuánto podrías ahorrar automatizando.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Cualquier navegador moderno",
+      "browserRequirements": "Requiere JavaScript",
+      "inLanguage": "es",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Horas al mes y al año en tareas repetitivas",
+        "Coste en euros según tu coste por hora",
+        "Fórmula a la vista con tus cifras",
+        "Porcentaje automatizable que eliges tú",
+        "Funciona en el navegador sin registro"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "provider": {
+        "@id": "https://oiwebstudio.com/#estudio",
+        "@type": "ProfessionalService",
+        "name": "OI Studio",
+        "url": "https://oiwebstudio.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://oiwebstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de ahorro al automatizar",
+          "item": "https://oiwebstudio.com/calculadora-ahorro-automatizacion.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es gratis y se guarda lo que escribo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis, sin registro y sin pedirte el correo. Las cifras que escribes solo existen en la memoria de tu navegador mientras tienes la página abierta: no se envían a ningún servidor, no se guardan y no aparecen en la dirección de esta página."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calcula el tiempo y el dinero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para cada tarea multiplico las veces a la semana por los minutos de cada vez y lo divido entre 60. Eso da horas a la semana. Para el mes multiplico por 52 semanas y divido entre 12; para el año, por 52. El coste es esas horas por tu coste por hora. La fórmula sale escrita debajo del resultado con tus cifras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué porcentaje puedo automatizar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la tarea y de cómo trabajes, y no te voy a dar un número mágico. Por eso lo eliges tú con el deslizador. Una confirmación de cita o un recordatorio se repiten siempre igual y se automatizan bien; un presupuesto a medida o una conversación con un cliente enfadado piden a una persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué coste por hora pongo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El que te resulte más honesto: lo que cobras por hora de tu trabajo, o lo que te cuesta una hora de una persona de tu equipo. Si no lo tienes claro, déjalo en blanco y verás solo las horas, que ya dicen bastante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si mis tareas no están en la lista?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rellena la última fila, «Otra tarea», con el nombre que quieras. Si tienes más, haz la cuenta por separado y suma los resultados a mano: la fórmula es siempre la misma."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+
+<div class="nav-wrap">
+<nav class="nav">
+<a href="index.html" class="nav__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="nav__logo-img" width="320" height="86"/></a>
+<ul class="nav__links">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+<li class="nav__mas"><button type="button" class="nav__mas-btn" aria-expanded="false" aria-controls="nav-mas"><span data-t="nav_mas">Más</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="nav__drop" id="nav-mas">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+</ul></li>
+</ul>
+<div class="nav__right">
+<a href="tel:+34611497409" class="nav__phone" aria-label="Llamar al 611 49 74 09">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+<span>611 49 74 09</span>
+</a>
+<div class="lang-switch" role="group" aria-label="Idioma / Hizkuntza">
+<button type="button" data-lang="es">ES</button>
+<button type="button" data-lang="eu">EU</button>
+</div>
+<a href="contacto.html" class="btn btn--accent nav__cta" data-t="btn_presupuesto">Solicitar presupuesto</a>
+<button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="nav__toggle-a" d="M4 7h16M4 12h16M4 17h16"/><path class="nav__toggle-b" d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+</nav>
+</div>
+<div class="mobile-menu" id="menu-movil">
+<ul class="mobile-menu__main">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+<ul class="mobile-menu__sec">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+</ul>
+<div class="mobile-menu__atajos">
+<a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="fm_llamar">Llamar</span></a>
+<a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<a href="contacto.html" class="is-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="mm_presu">Pedir presupuesto</span></a>
+</div>
+</div>
+
+
+<main>
+
+<div class="container">
+<header class="art-hero">
+<p class="crumbs"><a href="index.html">Inicio</a> / Calculadora de ahorro al automatizar</p>
+<h1>Cuánto <em>tiempo</em> y dinero ahorras automatizando</h1>
+<p class="lede">Apunta las tareas repetitivas de tu negocio, cuántas veces las haces a la semana y cuánto te llevan. Te enseño las horas y los euros que se te van al mes y al año, con la cuenta a la vista. Gratis y sin registrarte.</p>
+<div class="art-meta"><span>Gratis</span><span>Sin registro</span><span>Se queda en tu navegador</span></div>
+</header>
+
+<section class="ca-herr" id="herramienta" aria-labelledby="ca-t">
+<h2 id="ca-t">Haz tu cuenta</h2>
+<p class="ca-intro">Rellena solo las tareas que haces tú o tu equipo. Las que dejes en blanco no cuentan. Escribe tu media de una semana normal.</p>
+<form id="ca-form" novalidate>
+<fieldset class="ca-tareas"><legend class="sr-only" style="position:absolute;left:-9999px;">Tareas repetitivas de tu negocio</legend>
+<div class="ca-tarea" data-tarea data-nombre="Contestar reservas y citas">
+<p class="ca-tarea__t"><strong>Contestar reservas y citas</strong><small>por teléfono, WhatsApp o mensajes</small></p>
+<div><label for="ca-v0">Veces/semana</label><input id="ca-v0" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v0-err"/><p class="ca-err" id="ca-v0-err" role="alert"></p></div>
+<div><label for="ca-m0">Minutos/vez</label><input id="ca-m0" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m0-err"/><p class="ca-err" id="ca-m0-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea data-nombre="Mandar recordatorios de cita">
+<p class="ca-tarea__t"><strong>Mandar recordatorios de cita</strong><small>para que no se queden en el aire</small></p>
+<div><label for="ca-v1">Veces/semana</label><input id="ca-v1" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v1-err"/><p class="ca-err" id="ca-v1-err" role="alert"></p></div>
+<div><label for="ca-m1">Minutos/vez</label><input id="ca-m1" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m1-err"/><p class="ca-err" id="ca-m1-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea data-nombre="Pedir reseñas a clientes">
+<p class="ca-tarea__t"><strong>Pedir reseñas a clientes</strong><small>después de cada servicio</small></p>
+<div><label for="ca-v2">Veces/semana</label><input id="ca-v2" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v2-err"/><p class="ca-err" id="ca-v2-err" role="alert"></p></div>
+<div><label for="ca-m2">Minutos/vez</label><input id="ca-m2" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m2-err"/><p class="ca-err" id="ca-m2-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea data-nombre="Preparar y enviar presupuestos">
+<p class="ca-tarea__t"><strong>Preparar y enviar presupuestos</strong><small>los que repites con pocas variaciones</small></p>
+<div><label for="ca-v3">Veces/semana</label><input id="ca-v3" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v3-err"/><p class="ca-err" id="ca-v3-err" role="alert"></p></div>
+<div><label for="ca-m3">Minutos/vez</label><input id="ca-m3" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m3-err"/><p class="ca-err" id="ca-m3-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea data-nombre="Hacer facturas y reclamar cobros">
+<p class="ca-tarea__t"><strong>Hacer facturas y reclamar cobros</strong><small>datos, envío y seguimiento</small></p>
+<div><label for="ca-v4">Veces/semana</label><input id="ca-v4" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v4-err"/><p class="ca-err" id="ca-v4-err" role="alert"></p></div>
+<div><label for="ca-m4">Minutos/vez</label><input id="ca-m4" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m4-err"/><p class="ca-err" id="ca-m4-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea data-nombre="Publicar en redes sociales">
+<p class="ca-tarea__t"><strong>Publicar en redes sociales</strong><small>preparar, subir y contestar</small></p>
+<div><label for="ca-v5">Veces/semana</label><input id="ca-v5" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v5-err"/><p class="ca-err" id="ca-v5-err" role="alert"></p></div>
+<div><label for="ca-m5">Minutos/vez</label><input id="ca-m5" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m5-err"/><p class="ca-err" id="ca-m5-err" role="alert"></p></div>
+</div>
+<div class="ca-tarea" data-tarea>
+<p class="ca-tarea__t"><label for="ca-n6">Otra tarea (ponle nombre)</label><input id="ca-n6" class="ca-nombre" data-campo="nombre" type="text" maxlength="40" autocomplete="off" placeholder="Por ejemplo: pasar pedidos a mano"/></p>
+<div><label for="ca-v6">Veces/semana</label><input id="ca-v6" data-campo="veces" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-v6-err"/><p class="ca-err" id="ca-v6-err" role="alert"></p></div>
+<div><label for="ca-m6">Minutos/vez</label><input id="ca-m6" data-campo="minutos" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="ca-m6-err"/><p class="ca-err" id="ca-m6-err" role="alert"></p></div>
+</div>
+</fieldset>
+<div class="ca-opciones">
+<div><label for="ca-coste">Tu coste por hora (€)</label><input id="ca-coste" type="text" inputmode="decimal" autocomplete="off" placeholder="Opcional" aria-describedby="ca-coste-err ca-coste-ayuda"/><p class="ca-err" id="ca-coste-err" role="alert"></p><p class="ca-ayuda" id="ca-coste-ayuda">Lo que vale una hora de trabajo en tu negocio.</p></div>
+<div><label for="ca-pct">Qué parte crees que se podría automatizar: <span class="ca-pctval" id="ca-pct-val">50 %</span></label><input id="ca-pct" type="range" min="0" max="100" step="5" value="50" aria-describedby="ca-pct-ayuda"/><p class="ca-ayuda" id="ca-pct-ayuda">Lo eliges tú. El 50 % es solo el punto de partida del deslizador, no una promesa.</p></div>
+</div>
+<div class="ca-acciones"><button type="button" class="btn btn--ghost" id="ca-borrar">Empezar de cero</button><button type="button" class="btn btn--ghost" id="ca-copiar">Copiar resumen</button></div>
+</form>
+<p class="ca-estado" id="ca-estado" role="status" aria-live="polite"></p>
+<p class="ca-vacio" id="ca-vacio">Escribe en alguna tarea las veces a la semana y los minutos para ver el resultado.</p>
+<div class="ca-resultado" id="ca-resultado" hidden>
+<div class="ca-numeros">
+<div class="ca-num"><small>Horas al mes</small><b id="ca-h-mes">0 h</b></div>
+<div class="ca-num"><small>Horas al año</small><b id="ca-h-anio">0 h</b></div>
+<div class="ca-num ca-num--claro"><small>Coste al mes</small><b id="ca-e-mes">0 €</b></div>
+<div class="ca-num ca-num--claro"><small>Coste al año</small><b id="ca-e-anio">0 €</b></div>
+</div>
+<p class="ca-auto">Si automatizaras el <b id="ca-auto-pct">50 %</b> (tu estimación), serían <b id="ca-auto-h">0 h</b> al año que volverías a tener: <b id="ca-auto-e">0 €</b> de tiempo.</p>
+<h3>Dónde se va el tiempo</h3>
+<ul class="ca-desglose" id="ca-desglose"></ul>
+<p class="ca-formula" id="ca-formula"></p>
+<p class="ca-prudente">Es una estimación hecha con tus propias cifras. Ahorrar tiempo no es lo mismo que ganar dinero: son horas que recuperas para atender, vender o descansar.</p>
+</div>
+</section>
+
+<article class="art">
+<h2 id="como-funciona">Cómo se hace la cuenta</h2>
+<p>Para cada tarea multiplico <strong>las veces a la semana por los minutos de cada vez</strong> y divido entre 60: son las horas semanales. Para pasarlo al mes multiplico por 52 semanas y divido entre 12; para el año, solo por 52. El coste es esa cifra de horas por tu coste por hora.</p>
+<p>No añado nada por mi cuenta: ni ahorros típicos ni medias del sector. Si pones 10 veces a la semana, 6 minutos cada vez y 20 € la hora, el resultado sale de esos tres números. Debajo del resultado ves la fórmula con tus cifras para que la compruebes.</p>
+
+<h2 id="que-automatizar">Qué tareas suelen repetirse</h2>
+<ul class="check">
+<li><strong>Reservas y citas:</strong> contestar lo mismo (¿qué día tenéis libre?) por teléfono y WhatsApp, a veces fuera de horario.</li>
+<li><strong>Recordatorios:</strong> avisar el día antes para que nadie falte sin avisar.</li>
+<li><strong>Reseñas:</strong> acordarte de pedirlas, con el enlace correcto, cuando el cliente sale contento.</li>
+<li><strong>Presupuestos y facturas:</strong> rellenar los mismos datos y mandarlos, y luego perseguir el cobro.</li>
+<li><strong>Redes sociales:</strong> preparar, publicar y contestar lo básico.</li>
+</ul>
+<p>Son tareas pequeñas, y por eso engañan: diez minutos aquí y cinco allá parecen nada hasta que los sumas por 52 semanas.</p>
+
+<h2 id="que-parte-se-automatiza">Qué parte se puede automatizar</h2>
+<p>Aquí no te voy a prometer un porcentaje. Lo que se repite siempre igual (confirmar una cita, mandar un recordatorio, pedir una reseña con un enlace) se puede dejar en manos de un sistema. Lo que pide criterio, trato o una decisión sigue necesitando a una persona. Por eso el deslizador lo mueves tú, según cómo trabajes.</p>
+<p>Un buen ejercicio es poner dos cifras: una prudente y otra optimista. Si incluso con la prudente el resultado te sorprende, merece la pena mirarlo con calma. Si no, también has ganado: sabes que tu tiempo no se va por ahí.</p>
+
+<section class="cta-band" id="siguiente-paso" aria-labelledby="cta-t">
+<div>
+<h3 id="cta-t">¿Quieres recuperar esas horas?</h3>
+<p>Cuéntame qué tareas te quitan más tiempo y vemos cuáles tienen sentido. Mira las <a href="automatizaciones.html" style="color:#fff;text-decoration:underline;">automatizaciones para negocios</a> o <a href="revision-web-gratis.html" style="color:#fff;text-decoration:underline;">pide la revisión gratis de tu web</a>, sin compromiso.</p>
+</div>
+<a class="btn btn--accent btn--lg" href="https://wa.me/34611497409?text=Hola%2C%20he%20usado%20la%20calculadora%20de%20ahorro%20de%20tu%20web%20y%20me%20gustar%C3%ADa%20hablar%20de%20automatizar%20mis%20tareas." target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+</section>
+
+<h2 id="privacidad">Qué hace esta página con tus datos</h2>
+<p>Con tus cifras, nada. No hay formulario que se envíe, no hay cuenta y no guardo lo que escribes. El cálculo ocurre en tu navegador y nada de lo que pones aparece en la dirección de la página.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq-pre">
+<details>
+<summary>¿Es gratis y se guarda lo que escribo?</summary>
+<p>Es gratis, sin registro y sin pedirte el correo. Las cifras que escribes solo existen en la memoria de tu navegador mientras tienes la página abierta: no se envían a ningún servidor, no se guardan y no aparecen en la dirección de esta página.</p>
+</details>
+<details>
+<summary>¿Cómo se calcula el tiempo y el dinero?</summary>
+<p>Para cada tarea multiplico las veces a la semana por los minutos de cada vez y lo divido entre 60. Eso da horas a la semana. Para el mes multiplico por 52 semanas y divido entre 12; para el año, por 52. El coste es esas horas por tu coste por hora. La fórmula sale escrita debajo del resultado con tus cifras.</p>
+</details>
+<details>
+<summary>¿Qué porcentaje puedo automatizar?</summary>
+<p>Depende de la tarea y de cómo trabajes, y no te voy a dar un número mágico. Por eso lo eliges tú con el deslizador. Una confirmación de cita o un recordatorio se repiten siempre igual y se automatizan bien; un presupuesto a medida o una conversación con un cliente enfadado piden a una persona.</p>
+</details>
+<details>
+<summary>¿Qué coste por hora pongo?</summary>
+<p>El que te resulte más honesto: lo que cobras por hora de tu trabajo, o lo que te cuesta una hora de una persona de tu equipo. Si no lo tienes claro, déjalo en blanco y verás solo las horas, que ya dicen bastante.</p>
+</details>
+<details>
+<summary>¿Y si mis tareas no están en la lista?</summary>
+<p>Rellena la última fila, «Otra tarea», con el nombre que quieras. Si tienes más, haz la cuenta por separado y suma los resultados a mano: la fórmula es siempre la misma.</p>
+</details>
+</div>
+
+<p class="wa-mas" style="margin:26px 0 0;font-size:15px;">Más herramientas gratis: <a href="herramientas-gratis.html">todas las herramientas</a> · <a href="generador-qr-resenas-google.html">QR para pedir reseñas en Google</a> · <a href="generador-enlace-qr-whatsapp.html">enlace y QR de WhatsApp</a> · <a href="generador-schema-negocio-local.html">datos estructurados para tu negocio</a>. También: <a href="revision-web-gratis.html">revisión gratis de tu web</a> · <a href="contacto.html">contacto</a>.</p>
+</article>
+</div>
+
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__col footer__col--brand">
+<a href="index.html" class="footer__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="footer__logo-img" width="320" height="86"/></a>
+<p class="footer__desc" data-t="foot_desc">Webs a medida para negocios locales.</p>
+<ul class="foot-contacto">
+<li><a href="https://wa.me/34611497409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a></li>
+<li><a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>611 49 74 09</span></a></li>
+<li><a class="js-mail" data-u="contactoiwebstudio" data-d="gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="ft_correo">Correo</span></a></li>
+<li><a href="https://instagram.com/oi.webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a></li>
+</ul>
+</div>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_secciones">Secciones</span></summary>
+<ul>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="trabajos.html" data-t="foot_portfolio">Portfolio</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_servicios">Servicios</span></summary>
+<ul>
+<li><a href="precios.html#plan-una" data-t="ft_s1">Web de una página ·&nbsp;420&nbsp;€</a></li>
+<li><a href="precios.html#plan-web" data-t="ft_s2">Web con secciones ·&nbsp;540&nbsp;€</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="ft_s6">SEO y presencia en Google ·&nbsp;120&nbsp;€</a></li>
+<li><a href="precios.html" data-t="ft_s3">Tienda online ·&nbsp;880&nbsp;€</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="ft_s5">Reservas online sin comisiones</a></li>
+<li><a href="automatizaciones.html" data-t="ft_auto">Automatizaciones para negocios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="ft_ia">IA para negocios en Gipuzkoa</a></li>
+<li><a href="branding.html" data-t="ft_brand">Branding y diseño de logos</a></li>
+<li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
+<li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
+<li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
+<li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_guias">Guías</span></summary>
+<ul>
+<li><a href="precio-diseno-web-profesional.html">Cuánto cuesta una web profesional</a></li>
+<li><a href="pagina-web-para-autonomos.html">Página web para autónomos</a></li>
+<li><a href="landing-page-o-web-completa.html">Landing o web completa</a></li>
+<li><a href="como-crear-pagina-web-negocio-paso-a-paso.html">Crear la web de tu negocio</a></li>
+<li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
+<li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_zonas">Dónde trabajo</span></summary>
+<ul class="footer__zonas">
+<li><a href="zonas/tolosaldea.html">Tolosaldea</a></li>
+<li><a href="zonas/buruntzaldea.html">Buruntzaldea</a></li>
+<li><a href="zonas/donostialdea.html">Donostialdea</a></li>
+<li><a href="zonas/oarsoaldea.html">Oarsoaldea</a></li>
+<li><a href="zonas/bidasoa.html">Bidasoa</a></li>
+<li><a href="zonas/goierri.html">Goierri</a></li>
+<li><a href="zonas/urola-garaia.html">Urola Garaia</a></li>
+<li><a href="zonas/urola-erdia.html">Urola Erdia</a></li>
+<li><a href="zonas/urola-kosta.html">Urola Kosta</a></li>
+<li><a href="zonas/debabarrena.html">Debabarrena</a></li>
+<li><a href="zonas/debagoiena.html">Debagoiena</a></li>
+<li><a href="diseno-web-negocios-espana.html" data-t="ft_esp">Toda España</a></li>
+<li><a href="zonas.html" data-t="ft_todas">Los 88 municipios</a></li>
+</ul>
+</details>
+</div>
+<div class="footer__bottom">
+<p>© 2026 OI Studio · <a href="legal.html" data-t="foot_legal">Aviso legal y privacidad</a></p>
+<p data-t="foot_made">Diseñado y desarrollado en Tolosa</p>
+</div>
+</div>
+<div class="footer__mark" aria-hidden="true">OI STUDIO</div>
+</footer>
+<script src="assets/i18n.js?v=62"></script>
+<script src="assets/main.js?v=22"></script>
+<script src="assets/calculadora-ahorro-automatizacion.js?v=1"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+</a>
+<script src="/assets/analitica.js?v=2" defer></script>
+</body>
+</html>

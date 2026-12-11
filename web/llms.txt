@@ -66,6 +66,12 @@ Fuera de Gipuzkoa trabaja a distancia, con el mismo precio: [toda España](https
 - [Generador de QR para pedir reseñas en Google](https://oiwebstudio.com/generador-qr-resenas-google.html): herramienta gratis; enlace y QR imprimible de la ficha de Google, sin registro.
 - [Generador de enlace y QR de WhatsApp](https://oiwebstudio.com/generador-enlace-qr-whatsapp.html): herramienta gratis; enlace wa.me con mensaje y QR, sin registro.
 - [Generador de datos estructurados para negocio local](https://oiwebstudio.com/generador-schema-negocio-local.html): herramienta gratis; JSON-LD LocalBusiness con horarios para Google y las IAs.
+- [Herramientas gratis para tu negocio local](https://oiwebstudio.com/herramientas-gratis.html): Herramientas gratis para negocios locales: QR de reseñas, enlace de WhatsApp, vista previa en Google, datos estructurados, calculadora de ahorro y más. Sin registro.
+- [Calculadora de ahorro al automatizar tu negocio](https://oiwebstudio.com/calculadora-ahorro-automatizacion.html): Calcula gratis cuántas horas y euros al año gastas en tareas repetitivas (reservas, recordatorios, reseñas, facturas) y cuánto podrías ahorrar automatizando.
+- [Test: ¿está tu negocio preparado para la IA?](https://oiwebstudio.com/test-negocio-preparado-ia.html): Test gratis de 12 preguntas: comprueba si tu negocio está preparado para la IA, qué te falta y qué hacer primero. Sin registro, en tu navegador.
+- [Responder reseñas de Google: plantillas gratis](https://oiwebstudio.com/respuestas-resenas-google.html): Plantillas gratis para responder reseñas de Google de 1 a 5 estrellas, por sector. Ejemplos de respuestas a reseñas negativas. Sin registro, en tu navegador.
+- [Vista previa en Google: título y descripción](https://oiwebstudio.com/vista-previa-google-titulo-descripcion.html): Simula cómo sale tu web en Google en móvil y ordenador. Mide el título y la descripción en píxeles y te avisa de dónde se cortan. Gratis y sin registro.
+- [Tarjeta de visita digital con QR (vCard), gratis](https://oiwebstudio.com/tarjeta-visita-digital-qr.html): Crea gratis tu tarjeta de visita digital: un QR que guarda tu contacto en el móvil, un fichero .vcf y una tarjeta para imprimir. Sin registro.
 - [Versión en euskera](https://oiwebstudio.com/eu/index.html)
 
 ## Guías

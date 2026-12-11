@@ -1,0 +1,36 @@
+/* Generador de respuestas a reseñas de Google (OI Studio, 11/12/2026) */
+.art-hero h1,.rr-herr h2,.art h2,.cta-band h2{text-transform:uppercase;}
+.art-hero h1 .rr-p{display:inline-block;opacity:0;transform:translateY(.45em);animation:rr-sube .8s cubic-bezier(.2,.75,.25,1) forwards;animation-delay:calc(var(--i) * 70ms);}
+@keyframes rr-sube{to{opacity:1;transform:none;}}
+.rr-herr{max-width:900px;margin:6px auto 0;padding:28px;border:1px solid var(--border-strong);border-radius:22px;background:var(--surface);box-shadow:0 24px 50px -34px rgba(25,23,18,.4);scroll-margin-top:96px;}
+.rr-herr h2{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.015em;line-height:1.15;margin:0 0 8px;}
+.rr-intro{color:var(--text-muted);font-size:16px;line-height:1.65;margin:0 0 18px;}
+.rr-grid{display:grid;gap:28px;}
+@media(min-width:820px){.rr-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start;}}
+.rr-form label,.rr-form legend,.rr-salida label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin:14px 0 6px;padding:0;}
+.rr-form input[type=text],.rr-form select{width:100%;box-sizing:border-box;height:50px;padding:0 14px;font:inherit;font-size:16px;border:1px solid var(--border-strong);border-radius:12px;background:var(--bg);color:var(--ink);}
+.rr-salida textarea{width:100%;box-sizing:border-box;min-height:230px;padding:14px;font:inherit;font-size:16px;line-height:1.6;border:1px solid var(--border-strong);border-radius:14px;background:#fff;color:#191712;resize:vertical;}
+.rr-form input:focus-visible,.rr-form select:focus-visible,.rr-salida textarea:focus-visible,.rr-form button:focus-visible,.rr-salida button:focus-visible{outline:2px solid var(--terra);outline-offset:2px;}
+.rr-form fieldset{border:0;margin:0;padding:0;min-width:0;}
+.rr-estrellas{display:flex;gap:8px;flex-wrap:wrap;}
+.rr-estrellas label{display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 14px;border:1px solid var(--border-strong);border-radius:999px;font-weight:600;cursor:pointer;background:var(--bg);}
+.rr-estrellas input{accent-color:var(--terra);}
+.rr-estrellas label:has(input:checked){border-color:var(--ink);background:var(--surface-2);}
+.rr-estrellas label:has(input:focus-visible){outline:2px solid var(--terra);outline-offset:2px;}
+.rr-ayuda{font-size:13.5px;color:var(--text-faint);margin:6px 0 0;line-height:1.55;}
+.rr-acciones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.rr-acciones .btn{justify-content:center;padding-left:10px;padding-right:10px;font-size:14.5px;}
+.rr-cuenta{font-size:13px;color:var(--text-faint);margin:8px 0 0;}
+.rr-estado{margin:10px 0 0;min-height:1.5em;font-size:15px;line-height:1.6;color:var(--ink);}
+.rr-consejo{margin:14px 0 0;padding:14px 16px;border-left:4px solid var(--terra);background:var(--surface-2);border-radius:10px;font-size:14.5px;line-height:1.55;color:var(--ink);}
+.rr-consejo:empty{display:none;}
+.rr-aviso{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:#fdf1dc;color:#7a4300;font-size:14px;line-height:1.55;}
+.rr-aviso[hidden]{display:none;}
+.rr-pasos{counter-reset:p;list-style:none;padding:0;margin:20px 0;display:grid;gap:10px;}
+.rr-pasos li{counter-increment:p;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 52px;position:relative;margin:0;font-size:15.5px;}
+.rr-pasos li::before{content:counter(p);position:absolute;left:16px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;}
+.rr-no{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+.rr-no li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
+.rr-no li::before{content:"×";position:absolute;left:18px;top:10px;color:#b04a3a;font-weight:700;font-size:20px;}
+@media(max-width:520px){.rr-herr{padding:22px 16px;}.rr-acciones{grid-template-columns:1fr;}}
+@media(prefers-reduced-motion:reduce){.art-hero h1 .rr-p{animation:none;opacity:1;transform:none;}}
