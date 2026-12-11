@@ -63,6 +63,9 @@ Fuera de Gipuzkoa trabaja a distancia, con el mismo precio: [toda España](https
 - [Contacto](https://oiwebstudio.com/contacto.html): pedir propuesta.
 - [Presencia en Google y en las IAs](https://oiwebstudio.com/seo-posicionamiento-google.html): SEO local en Tolosa y Gipuzkoa por 120 € (ficha de Google, QR de reseñas, Bing, Apple Maps y cómo te ven Google y ChatGPT) y la cuota única de 28 €/mes; también para webs que no ha hecho OI Studio; ejemplos en la propia web y en los casos de Errotatxo y A.Berri.
 - [Revisión gratis de tu web](https://oiwebstudio.com/revision-web-gratis.html): reviso gratis la web (o la presencia en Google) de un negocio y digo qué arreglar primero.
+- [Generador de QR para pedir reseñas en Google](https://oiwebstudio.com/generador-qr-resenas-google.html): herramienta gratis; enlace y QR imprimible de la ficha de Google, sin registro.
+- [Generador de enlace y QR de WhatsApp](https://oiwebstudio.com/generador-enlace-qr-whatsapp.html): herramienta gratis; enlace wa.me con mensaje y QR, sin registro.
+- [Generador de datos estructurados para negocio local](https://oiwebstudio.com/generador-schema-negocio-local.html): herramienta gratis; JSON-LD LocalBusiness con horarios para Google y las IAs.
 - [Versión en euskera](https://oiwebstudio.com/eu/index.html)
 
 ## Guías
