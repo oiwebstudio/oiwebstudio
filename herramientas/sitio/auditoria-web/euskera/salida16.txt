@@ -1,0 +1,2 @@
+nav_herr	Tresnak doan
+nav_herr2	Zure negoziorako doako tresnak

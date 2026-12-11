@@ -38,6 +38,8 @@ const MAS = [
   ["ayudas", "ayudas-subvenciones-pagina-web-gipuzkoa.html", "nav_ayudas", "Ayudas"],
   ["zonas", "zonas.html", "nav_zonas", "Zonas"],
   ["articulos", "articulos.html", "nav_articulos", "Artículos"],
+  // 11/12/2026 (Oier: «¿dónde están las herramientas?»): índice de herramientas gratis.
+  ["herramientas", "herramientas-gratis.html", "nav_herramientas", "Herramientas gratis"],
 ];
 
 /* Qué entrada del menú corresponde a cada página. Las guías se sacan del
@@ -50,6 +52,7 @@ function seccionDe(rel, guias) {
     "contacto.html": "contacto", "ayudas-subvenciones-pagina-web-gipuzkoa.html": "ayudas",
     "articulos.html": "articulos", "chatbot-reservas.html": "chatbot",
     "seo-posicionamiento-google.html": "seo",
+    "herramientas-gratis.html": "herramientas", "generador-qr-resenas-google.html": "herramientas", "generador-enlace-qr-whatsapp.html": "herramientas", "generador-schema-negocio-local.html": "herramientas", "calculadora-ahorro-automatizacion.html": "herramientas", "test-negocio-preparado-ia.html": "herramientas", "respuestas-resenas-google.html": "herramientas", "vista-previa-google-titulo-descripcion.html": "herramientas", "tarjeta-visita-digital-qr.html": "herramientas",
     "automatizaciones.html": "auto", "branding.html": "branding",
     "servicios.html": "servicios", "diseno-grafico-gipuzkoa.html": "servicios", "catalogos-diseno-gipuzkoa.html": "servicios",
     "carteleria-rotulacion-gipuzkoa.html": "servicios", "gestion-imprenta-gipuzkoa.html": "servicios",

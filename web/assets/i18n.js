@@ -440,6 +440,7 @@ const EU = {
   zon_mapa: "Gipuzkoako mapa, lan egiten dudan herriekin",
   nav_chatbot: "Txatbota",
   nav_articulos: "Artikuluak",
+  nav_herramientas: "Doako tresnak", // Itzultzaile 11/12 (salida16)
   nav_contacto: "Kontaktua",
   btn_presupuesto: "Aurrekontua eskatu",
   btn_vertrabajos: "Lanak ikusi",

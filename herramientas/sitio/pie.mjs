@@ -76,6 +76,7 @@ ${grupo("foot_secciones", "Secciones", [
   li("precios.html", "Precios", "nav_precios"),
   li("ayudas-subvenciones-pagina-web-gipuzkoa.html", "Ayudas", "nav_ayudas"),
   li("articulos.html", "Artículos", "nav_articulos"),
+  li("herramientas-gratis.html", "Herramientas gratis", "nav_herramientas"),
   li("contacto.html", "Contacto", "nav_contacto"),
 ].join("\n"))}
 ${grupo("foot_servicios", "Servicios", [
