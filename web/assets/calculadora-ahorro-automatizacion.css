@@ -1,7 +1,5 @@
 /* Calculadora de ahorro al automatizar (OI Studio, 11/12/2026). Base de página (art-hero, art, cta-band, faq) va en el <style> de la página. */
 .art-hero h1,.ca-herr h2,.ca-herr h3,.art h2,.cta-band h3{text-transform:uppercase;}
-.art-hero h1 .rq-p{display:inline-block;opacity:0;transform:translateY(.45em);animation:rq-sube .8s cubic-bezier(.2,.75,.25,1) forwards;animation-delay:calc(var(--i) * 70ms);}
-@keyframes rq-sube{to{opacity:1;transform:none;}}
 .ca-herr{max-width:900px;margin:6px auto 0;padding:28px;border:1px solid var(--border-strong);border-radius:22px;background:var(--surface);box-shadow:0 24px 50px -34px rgba(25,23,18,.4);scroll-margin-top:96px;}
 .ca-herr h2{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.015em;line-height:1.15;margin:0 0 8px;}
 .ca-intro{color:var(--text-muted);font-size:16px;line-height:1.65;margin:0 0 20px;}
@@ -18,7 +16,7 @@
 .ca-tarea label{margin:0 0 5px;font-size:12.5px;}
 .ca-tarea input[type=text]{background:var(--surface);}
 .ca-tarea .ca-nombre{margin-top:6px;}
-.ca-err{margin:4px 0 0;font-size:12.5px;line-height:1.4;color:#b3412f;}
+.ca-err{margin:4px 0 0;font-size:12.5px;line-height:1.4;color:#a63a29;}
 .ca-err:empty{display:none;}
 .ca-opciones{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 0;}
 .ca-opciones label{margin:0 0 6px;}
@@ -26,9 +24,11 @@
 .ca-pctval{font-family:var(--font-mono);font-size:15px;color:var(--ink);}
 .ca-ayuda{font-size:13.5px;color:var(--text-faint);margin:6px 0 0;line-height:1.55;}
 .ca-acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;}
-.ca-estado{margin:14px 0 0;min-height:1.5em;font-size:15px;line-height:1.5;color:var(--ink);}
+.ca-estado{margin:14px 0 0;min-height:3em;font-size:15px;line-height:1.5;color:var(--ink);}
 .ca-vacio{margin:18px 0 0;padding:18px;border:1px dashed var(--border-strong);border-radius:16px;color:var(--text-faint);font-size:15px;text-align:center;}
 .ca-vacio[hidden],.ca-resultado[hidden]{display:none;}
+.ca-resultado:not([hidden]){animation:ca-entra .3s ease-out;}
+@keyframes ca-entra{from{opacity:0;transform:translateY(8px);}}
 .ca-resultado{margin-top:22px;padding-top:22px;border-top:1px solid var(--border);}
 .ca-numeros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
 .ca-num{background:var(--ink);color:#fff;border-radius:18px;padding:20px 20px 18px;}
@@ -43,7 +43,7 @@
 .ca-d-nombre{font-weight:600;color:var(--ink);font-size:15px;}
 .ca-d-cuenta{font-size:13.5px;color:var(--text-faint);overflow-wrap:anywhere;}
 .ca-barra{display:block;height:8px;border-radius:99px;background:var(--border);overflow:hidden;}
-.ca-barra i{display:block;height:100%;background:var(--terra);border-radius:99px;transition:width .5s cubic-bezier(.2,.75,.25,1);}
+.ca-barra i{display:block;height:100%;background:var(--terra);border-radius:99px;transition:width .35s ease-out;}
 .ca-formula{margin:16px 0 0;font-family:var(--font-mono);font-size:12.5px;line-height:1.6;color:var(--text-muted);background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 14px;overflow-wrap:anywhere;}
 .ca-prudente{margin:14px 0 0;font-size:14px;line-height:1.6;color:var(--text-muted);}
 @media(max-width:640px){
@@ -54,4 +54,4 @@
   .ca-numeros{grid-template-columns:1fr;}
   .ca-acciones .btn{flex:1 1 100%;justify-content:center;}
 }
-@media(prefers-reduced-motion:reduce){.art-hero h1 .rq-p{animation:none;opacity:1;transform:none;}.ca-barra i{transition:none;}}
+@media(prefers-reduced-motion:reduce){.ca-barra i{transition:none;}.ca-resultado:not([hidden]){animation:none;}}

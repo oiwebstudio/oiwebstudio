@@ -1,7 +1,5 @@
 /* Generador de respuestas a reseñas de Google (OI Studio, 11/12/2026) */
 .art-hero h1,.rr-herr h2,.art h2,.cta-band h2{text-transform:uppercase;}
-.art-hero h1 .rr-p{display:inline-block;opacity:0;transform:translateY(.45em);animation:rr-sube .8s cubic-bezier(.2,.75,.25,1) forwards;animation-delay:calc(var(--i) * 70ms);}
-@keyframes rr-sube{to{opacity:1;transform:none;}}
 .rr-herr{max-width:900px;margin:6px auto 0;padding:28px;border:1px solid var(--border-strong);border-radius:22px;background:var(--surface);box-shadow:0 24px 50px -34px rgba(25,23,18,.4);scroll-margin-top:96px;}
 .rr-herr h2{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.015em;line-height:1.15;margin:0 0 8px;}
 .rr-intro{color:var(--text-muted);font-size:16px;line-height:1.65;margin:0 0 18px;}
@@ -23,7 +21,8 @@
 .rr-cuenta{font-size:13px;color:var(--text-faint);margin:8px 0 0;}
 .rr-estado{margin:10px 0 0;min-height:1.5em;font-size:15px;line-height:1.6;color:var(--ink);}
 .rr-consejo{margin:14px 0 0;padding:14px 16px;border-left:4px solid var(--terra);background:var(--surface-2);border-radius:10px;font-size:14.5px;line-height:1.55;color:var(--ink);}
-.rr-consejo:empty{display:none;}
+.rr-consejo{min-height:5.2em;}
+.rr-consejo:empty{visibility:hidden;}
 .rr-aviso{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:#fdf1dc;color:#7a4300;font-size:14px;line-height:1.55;}
 .rr-aviso[hidden]{display:none;}
 .rr-pasos{counter-reset:p;list-style:none;padding:0;margin:20px 0;display:grid;gap:10px;}
@@ -33,4 +32,9 @@
 .rr-no li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
 .rr-no li::before{content:"×";position:absolute;left:18px;top:10px;color:#b04a3a;font-weight:700;font-size:20px;}
 @media(max-width:520px){.rr-herr{padding:22px 16px;}.rr-acciones{grid-template-columns:1fr;}}
-@media(prefers-reduced-motion:reduce){.art-hero h1 .rr-p{animation:none;opacity:1;transform:none;}}
+
+.rr-ejemplo{margin:0 0 16px;padding:16px 20px;border-left:4px solid var(--terra);background:var(--surface-2);border-radius:10px;}
+.rr-ejemplo p{margin:0;font-style:italic;}
+.faq-pre summary:focus-visible{outline:2px solid var(--terra);outline-offset:2px;border-radius:6px;}
+.rr-estrellas label,.rr-form input,.rr-form select{transition:border-color .2s ease-out,background-color .2s ease-out;}
+@media(prefers-reduced-motion:reduce){.rr-estrellas label,.rr-form input,.rr-form select,.faq-pre summary::after{transition:none;}}

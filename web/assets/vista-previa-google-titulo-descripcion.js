@@ -210,7 +210,6 @@
   var elT = $('vp-titulo'), elU = $('vp-url'), elD = $('vp-desc'), elP = $('vp-pueblo'), elS = $('vp-servicio');
   var cuentaT = $('vp-cuenta-t'), cuentaD = $('vp-cuenta-d'), errU = $('vp-url-err');
   var estado = $('vp-estado'), cajaCons = $('vp-consejos'), codigo = $('vp-codigo');
-  var quieto = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Medida: canvas con Arial si el navegador la tiene; si no, la tabla de Arial
   var mide = medidaTabla, usaCanvas = false;
@@ -385,27 +384,6 @@
     }, 120);
   });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
-
-  /* Animación del titular: palabra a palabra (en reposo si el sistema pide menos movimiento) */
-  var h1 = document.querySelector('.art-hero h1');
-  if (h1 && !quieto) {
-    var n = 0;
-    (function envuelve(nodo) {
-      Array.prototype.slice.call(nodo.childNodes).forEach(function (hijo) {
-        if (hijo.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          hijo.nodeValue.split(/(\s+)/).forEach(function (parte) {
-            if (!parte) return;
-            if (/^\s+$/.test(parte)) { frag.appendChild(document.createTextNode(parte)); return; }
-            var s = document.createElement('span');
-            s.className = 'vp-p'; s.style.setProperty('--i', n++); s.textContent = parte;
-            frag.appendChild(s);
-          });
-          nodo.replaceChild(frag, hijo);
-        } else if (hijo.nodeType === 1) envuelve(hijo);
-      });
-    })(h1);
-  }
 
   render();
 })(typeof window !== 'undefined' ? window : this);

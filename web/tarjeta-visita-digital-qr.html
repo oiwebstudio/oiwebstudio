@@ -5,19 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#f6f3ea"/>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self'"/>
-<title>Tarjeta de visita digital con QR (vCard), gratis | OI Studio</title>
-<meta name="description" content="Crea gratis tu tarjeta de visita digital: un QR que guarda tu contacto en el móvil, un fichero .vcf y una tarjeta para imprimir. Sin registro."/>
+<title>Tarjeta de visita digital QR gratis: generador vCard</title>
+<meta name="description" content="Crea tu tarjeta de visita digital con QR gratis: genera la vCard, descarga el .vcf y la tarjeta para imprimir. Sin registro y en tu navegador."/>
 <meta name="robots" content="index, follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="OI Studio"/>
 <meta property="og:url" content="https://oiwebstudio.com/tarjeta-visita-digital-qr.html"/>
-<meta property="og:title" content="Tarjeta de visita digital con QR (vCard), gratis | OI Studio"/>
-<meta property="og:description" content="Un QR que guarda tu contacto en el móvil, un fichero .vcf y una tarjeta para imprimir. Gratis, sin registro y en tu navegador."/>
+<meta property="og:title" content="Tarjeta de visita digital QR gratis: generador vCard"/>
+<meta property="og:description" content="Crea tu tarjeta de visita digital con QR gratis: genera la vCard, descarga el .vcf y la tarjeta para imprimir. Sin registro y en tu navegador."/>
 <meta property="og:image" content="https://oiwebstudio.com/assets/og-contacto.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:locale" content="es_ES"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Tarjeta de visita digital QR gratis: generador vCard"/>
+<meta name="twitter:description" content="Crea tu tarjeta de visita digital con QR gratis: genera la vCard, descarga el .vcf y la tarjeta para imprimir. Sin registro y en tu navegador."/>
 <link rel="canonical" href="https://oiwebstudio.com/tarjeta-visita-digital-qr.html"/>
 <link rel="icon" href="/favicon.ico" sizes="48x48"/>
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
@@ -27,7 +29,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
 <link rel="stylesheet" href="assets/styles.css?v=34"/>
-<link rel="stylesheet" href="assets/tarjeta-visita-digital-qr.css?v=1"/>
+<link rel="stylesheet" href="assets/tarjeta-visita-digital-qr.css?v=2"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -48,28 +50,6 @@
   .art li{margin-bottom:8px;}
   .art li strong{color:var(--ink);}
   .art a:not(.btn){color:var(--terra-link);text-decoration:underline;text-underline-offset:3px;}
-  .art figure{margin:28px 0;}
-  .art figure img{width:100%;display:block;}
-  .art figcaption{font-size:13px;color:var(--text-faint);margin-top:12px;text-align:center;}
-  .browser{border:1px solid var(--border-strong);border-radius:var(--r-md);overflow:hidden;background:var(--surface);box-shadow:0 18px 44px -22px rgba(25,23,18,.28);}
-  .browser__bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--border);}
-  .browser__dots{display:flex;gap:6px;}
-  .browser__dots i{width:10px;height:10px;border-radius:50%;background:var(--border-strong);}
-  .browser__url{flex:1;text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--text-faint);background:var(--bg,#f6f3ea);border:1px solid var(--border);border-radius:var(--r-pill);padding:5px 14px;max-width:280px;margin:0 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  .tbl-wrap{overflow-x:auto;margin:26px 0;}
-  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;font-size:15px;min-width:520px;}
-  .tbl th{font-size:13px;text-align:left;color:var(--text-faint);padding:14px 16px;border-bottom:1px solid var(--border-strong);background:var(--surface-2);}
-  .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top;}
-  .tbl tr:last-child td{border-bottom:none;}
-  .tbl td:first-child{color:var(--ink);font-weight:600;}
-  .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#b04a3a;font-weight:700;}
-  .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
-  .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
-  .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
-  .dev-tip .who b{font-size:14px;color:var(--ink);display:block;}
-  .dev-tip .who small{font-size:12.5px;color:var(--text-faint);}
-  .dev-tip p{margin:0;font-size:15.5px;font-style:italic;}
   .cta-band{background:var(--ink);color:#fff;border-radius:var(--r-md);padding:34px 32px;margin:40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;}
   .cta-band h3{margin:0 0 6px;font-size:21px;color:#fff;}
   .cta-band p{margin:0;color:#c9c2b2;font-size:15px;max-width:44ch;}
@@ -92,9 +72,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Generador de tarjeta de visita digital con QR (vCard)",
+      "name": "Generador de tarjeta de visita digital QR gratis (vCard)",
       "url": "https://oiwebstudio.com/tarjeta-visita-digital-qr.html",
-      "description": "Crea gratis tu tarjeta de visita digital: un QR que guarda tu contacto en el móvil, un fichero .vcf y una tarjeta para imprimir. Sin registro.",
+      "description": "Crea tu tarjeta de visita digital con QR gratis: genera la vCard, descarga el .vcf y la tarjeta para imprimir. Sin registro y en tu navegador.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Cualquier navegador moderno",
       "browserRequirements": "Requiere JavaScript",
@@ -130,7 +110,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Tarjeta de visita digital con QR",
+          "name": "Herramientas gratis",
+          "item": "https://oiwebstudio.com/herramientas-gratis.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tarjeta de visita digital QR gratis",
           "item": "https://oiwebstudio.com/tarjeta-visita-digital-qr.html"
         }
       ]
@@ -138,6 +124,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo hago una tarjeta de visita digital con QR gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe tu nombre o el de tu negocio y un dato de contacto en el formulario de arriba y pulsa «Crear tarjeta y QR». Te sale al momento el QR vCard, el fichero .vcf y una tarjeta para imprimir, sin registro y sin salir del navegador."
+          }
+        },
         {
           "@type": "Question",
           "name": "¿Es gratis de verdad y se guardan mis datos?",
@@ -177,6 +171,14 @@
             "@type": "Answer",
             "text": "Cuantos más datos metas, más cuadros lleva el QR y más grande tiene que imprimirse para que se lea bien. Si te sale denso, quita la dirección o el cargo, o imprímelo más grande. Una tarjeta con nombre, teléfono, correo y web suele leerse sin problema."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre un QR vCard estático y uno dinámico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El estático lleva los datos escritos dentro del código: no caduca y no depende de nadie, pero para cambiar un dato hay que crear otro QR. El dinámico apunta a una dirección editable, y muchos servicios lo cobran o piden registro. Este generador crea QR estáticos."
+          }
         }
       ]
     }
@@ -184,6 +186,7 @@
 }
 </script>
 
+<style id="tw-titulo">.js .art-hero h1{animation:none}.art-hero h1 .tw{display:inline-block;animation:tw-in .75s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms + 60ms)}@keyframes tw-in{from{opacity:0;transform:translateY(.32em);filter:blur(6px)}}@media(prefers-reduced-motion:reduce){.art-hero h1 .tw{animation:none}}</style>
 </head>
 <body>
 
@@ -256,14 +259,14 @@
 
 <div class="container">
 <header class="art-hero">
-<p class="crumbs"><a href="index.html">Inicio</a> / Tarjeta de visita digital con QR</p>
-<h1>Tarjeta de visita <em>digital</em> con QR</h1>
-<p class="lede">Rellena tus datos y te doy un QR que guarda tu contacto en el móvil de quien lo escanee, el fichero .vcf para mandarlo y una tarjeta lista para imprimir. Gratis, sin registrarte y sin dejar el correo.</p>
+<p class="crumbs"><a href="index.html">Inicio</a> / <a href="herramientas-gratis.html">Herramientas gratis</a> / Tarjeta de visita digital QR</p>
+<h1><span class="tw" style="--i:0">Tarjeta</span> <span class="tw" style="--i:1">de</span> <span class="tw" style="--i:2">visita</span> <em><span class="tw" style="--i:3">digital</span></em> <span class="tw" style="--i:4">con</span> <span class="tw" style="--i:5">QR</span> <span class="tw" style="--i:6">gratis</span></h1>
+<p class="lede">Escribe tus datos y te doy al momento un QR vCard que guarda tu contacto en el móvil de quien lo escanee, el fichero .vcf para mandarlo y una tarjeta lista para imprimir. Gratis, sin registrarte y sin dejar el correo.</p>
 <div class="art-meta"><span>Gratis</span><span>Sin registro</span><span>Se queda en tu navegador</span></div>
 </header>
 
 <section class="tv-herr" id="herramienta" aria-labelledby="tv-t">
-<h2 id="tv-t">Crea tu <em>tarjeta</em></h2>
+<h2 id="tv-t">Generar vCard QR: crea tu <em>tarjeta</em> de visita digital</h2>
 <p class="tv-intro">Escribe tu nombre o el de tu negocio y, al menos, un dato de contacto. Los demás campos son opcionales. Lo que escribas no sale de tu navegador.</p>
 <form id="tv-form" class="tv-form" novalidate>
 <div class="tv-dos">
@@ -279,7 +282,7 @@
 <button type="submit" class="btn btn--accent btn--lg tv-crear">Crear tarjeta y QR</button>
 </form>
 <p class="tv-estado" id="tv-estado" role="status" aria-live="polite"></p>
-<p class="tv-vacio" id="tv-vacio">Escribe tu nombre y un dato de contacto para crear el QR y la tarjeta.</p>
+<p class="tv-vacio" id="tv-vacio" aria-live="polite">Escribe tu nombre y un dato de contacto para crear el QR y la tarjeta.</p>
 <div class="tv-salida" id="tv-salida" hidden>
 <div>
 <p class="tv-sub">Tu QR</p>
@@ -310,12 +313,12 @@
 </section>
 
 <article class="art">
-<h2 id="como-funciona">Cómo funciona</h2>
+<h2 id="como-funciona">Cómo funciona una tarjeta de visita digital con QR</h2>
 <p>Una tarjeta de visita digital es un contacto de agenda que se guarda con un gesto. Este generador crea una <strong>vCard 3.0</strong>, el formato estándar de contactos, con tu nombre, negocio, cargo, teléfono, correo, web y dirección. Esa misma vCard va dentro del QR y dentro del fichero <strong>.vcf</strong>.</p>
 <p>Cuando alguien escanea el QR con la cámara del móvil, le aparece la opción de guardar el contacto ya rellenado, sin teclear nada. El fichero .vcf sirve para lo mismo cuando no estás delante: lo mandas por WhatsApp o por correo y quien lo abra lo añade a su agenda.</p>
 <p>Todo se calcula en tu navegador. Los acentos, las eñes y los signos raros se escapan bien, y las líneas largas del fichero se parten como pide el formato, para que Apple, Google y Outlook lo lean sin problema.</p>
 
-<h2 id="que-poner">Qué poner en la tarjeta</h2>
+<h2 id="que-poner">Qué poner en tu vCard QR</h2>
 <ul class="check">
 <li><strong>Nombre y negocio:</strong> con uno de los dos basta. Si solo pones el negocio, se guarda como empresa.</li>
 <li><strong>Un teléfono que cojas:</strong> con prefijo (+34) o, si es de España, con sus 9 cifras. Lo dejo escrito sin espacios para que el móvil lo marque bien.</li>
@@ -325,9 +328,14 @@
 </ul>
 <p>Cuantos más datos pongas, más denso sale el QR. Si el papel es pequeño, quédate con nombre, teléfono, correo y web.</p>
 
-<h2 id="donde-usarla">Dónde usarla</h2>
+<h2 id="estatico-dinamico">QR vCard estático o dinámico</h2>
+<p>Este generador crea un QR <strong>estático</strong>: los datos van escritos dentro del propio código. Por eso no caduca, no depende de ningún servicio y no necesitas cuenta. A cambio, si algún dato cambia tienes que crear un QR nuevo.</p>
+<p>Un QR dinámico, en cambio, apunta a una dirección intermedia que se puede editar después. Es cómodo si cambias mucho de datos, pero muchos servicios lo cobran o lo piden con registro, y si dejas de pagar puede dejar de funcionar. Para una tarjeta con datos estables, el estático es lo más sencillo.</p>
+
+<h2 id="donde-usarla">Dónde usar tu tarjeta de visita digital</h2>
 <p>Imprime la tarjeta en casa o llévala a una imprenta y úsala como cualquier tarjeta de visita. Además, el QR por separado funciona en la furgoneta, en el mostrador, en la firma del correo, en una pegatina o en la solapa de un catálogo. El fichero .vcf, por su parte, es cómodo para enviarlo a un cliente que te pide el contacto por WhatsApp.</p>
 <p>Para imprimirla, pulsa «Imprimir tarjeta»: sale solo la tarjeta, en tamaño de tarjeta de visita. Desde el diálogo de impresión también puedes guardarla como PDF. Antes de encargar cien copias, escanea el papel impreso con tu móvil y con otro distinto.</p>
+<p>Si quieres que, además, te encuentren cuando buscan tu negocio, mira mi <a href="google-business-profile-guia.html">guía de Google Business Profile</a>.</p>
 
 <section class="cta-band" aria-labelledby="tv-cta">
 <div>
@@ -342,6 +350,10 @@
 
 <h2 id="faq">Preguntas frecuentes</h2>
 <div class="faq-pre">
+<details>
+<summary>¿Cómo hago una tarjeta de visita digital con QR gratis?</summary>
+<p>Escribe tu nombre o el de tu negocio y un dato de contacto en el formulario de arriba y pulsa «Crear tarjeta y QR». Te sale al momento el QR vCard, el fichero .vcf y una tarjeta para imprimir, sin registro y sin salir del navegador.</p>
+</details>
 <details>
 <summary>¿Es gratis de verdad y se guardan mis datos?</summary>
 <p>Es gratis, sin registro y sin pedirte el correo. Lo que escribes solo existe en la memoria de tu navegador mientras tienes la página abierta: no se envía a ningún servidor, no se guarda y no aparece en la dirección de esta página.</p>
@@ -361,6 +373,10 @@
 <details>
 <summary>¿Por qué mi QR sale muy denso y cuesta leerlo?</summary>
 <p>Cuantos más datos metas, más cuadros lleva el QR y más grande tiene que imprimirse para que se lea bien. Si te sale denso, quita la dirección o el cargo, o imprímelo más grande. Una tarjeta con nombre, teléfono, correo y web suele leerse sin problema.</p>
+</details>
+<details>
+<summary>¿Qué diferencia hay entre un QR vCard estático y uno dinámico?</summary>
+<p>El estático lleva los datos escritos dentro del código: no caduca y no depende de nadie, pero para cambiar un dato hay que crear otro QR. El dinámico apunta a una dirección editable, y muchos servicios lo cobran o piden registro. Este generador crea QR estáticos.</p>
 </details>
 </div>
 
@@ -457,7 +473,7 @@
 <script src="assets/i18n.js?v=63"></script>
 <script src="assets/main.js?v=22"></script>
 <script src="assets/qr-wa.js?v=1"></script>
-<script src="assets/tarjeta-visita-digital-qr.js?v=1"></script>
+<script src="assets/tarjeta-visita-digital-qr.js?v=3"></script>
 <a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>

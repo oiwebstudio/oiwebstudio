@@ -123,46 +123,15 @@
   var elRes = document.getElementById('ti-resultado');
   var respuestas = {};
 
-  // Animación de texto del titular, palabra a palabra
-  var h1 = document.querySelector('.art-hero h1');
-  if (h1 && !(root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-    var i = 0;
-    var envuelve = function (nodo) {
-      Array.prototype.slice.call(nodo.childNodes).forEach(function (c) {
-        if (c.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          c.textContent.split(/(\s+)/).forEach(function (w) {
-            if (!w) return;
-            if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(w)); return; }
-            var sp = document.createElement('span'); sp.className = 'ti-p'; sp.style.setProperty('--i', i++); sp.textContent = w; frag.appendChild(sp);
-          });
-          nodo.replaceChild(frag, c);
-        } else if (c.nodeType === 1) envuelve(c);
-      });
-    };
-    envuelve(h1);
-  }
-
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
 
-  // Construye las preguntas
-  var cont = document.getElementById('ti-preguntas');
-  PREGUNTAS.forEach(function (p, idx) {
-    var fs = el('fieldset', 'ti-q'); fs.id = 'q-' + p.id;
-    var lg = el('legend'); lg.appendChild(el('span', 'ti-n', String(idx + 1))); lg.appendChild(document.createTextNode(p.texto));
-    fs.appendChild(lg);
-    fs.appendChild(el('p', 'ti-ayuda', p.ayuda));
-    var op = el('div', 'ti-op');
-    [['si', 'Sí'], ['medias', 'A medias'], ['no', 'No']].forEach(function (o) {
-      var id = 'r-' + p.id + '-' + o[0];
-      var lab = el('label', 'ti-radio'); lab.setAttribute('for', id);
-      var inp = el('input'); inp.type = 'radio'; inp.name = 'q-' + p.id; inp.id = id; inp.value = o[0];
-      inp.addEventListener('change', function () { respuestas[p.id] = o[0]; fs.classList.remove('ti-falta'); progreso(); });
-      lab.appendChild(inp); lab.appendChild(el('span', null, o[1]));
-      op.appendChild(lab);
+  // Las preguntas ya vienen en el HTML (sin saltos de maquetación y legibles para buscadores): solo se enlazan
+  PREGUNTAS.forEach(function (p) {
+    var fs = document.getElementById('q-' + p.id);
+    if (!fs) return;
+    Array.prototype.forEach.call(fs.querySelectorAll('input[type=radio]'), function (inp) {
+      inp.addEventListener('change', function () { respuestas[p.id] = inp.value; fs.classList.remove('ti-falta'); progreso(); });
     });
-    fs.appendChild(op);
-    cont.appendChild(fs);
   });
 
   function progreso() {

@@ -249,25 +249,5 @@
   });
   $('tv-imprimir').addEventListener('click', function () { if (actual) root.print(); });
 
-  // Título: entrada palabra a palabra (sin movimiento si el sistema lo pide)
-  var h1 = doc.querySelector('.art-hero h1');
-  if (h1 && !quieto) {
-    var i = 0;
-    var trocear = function (n) {
-      Array.prototype.slice.call(n.childNodes).forEach(function (hijo) {
-        if (hijo.nodeType === 3) {
-          var f = doc.createDocumentFragment();
-          hijo.textContent.split(/(\s+)/).forEach(function (p) {
-            if (!p) return;
-            if (/^\s+$/.test(p)) { f.appendChild(doc.createTextNode(p)); return; }
-            var s = doc.createElement('span'); s.className = 'tv-p'; s.style.setProperty('--i', i++); s.textContent = p; f.appendChild(s);
-          });
-          n.replaceChild(f, hijo);
-        } else if (hijo.nodeType === 1) trocear(hijo);
-      });
-    };
-    trocear(h1);
-  }
-
   render();
 })(typeof window !== 'undefined' ? window : this);

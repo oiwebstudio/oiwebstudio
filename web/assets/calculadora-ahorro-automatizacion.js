@@ -112,27 +112,6 @@
   var elVacio = $('ca-vacio'), elRes = $('ca-resultado'), elEstado = $('ca-estado');
   var ultimo = null;
 
-  // Título: palabra a palabra, como las otras herramientas
-  var h1 = document.querySelector('.art-hero h1');
-  if (h1 && !h1.querySelector('.rq-p')) {
-    var i = 0;
-    (function envuelve(nodo) {
-      Array.prototype.slice.call(nodo.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          var frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach(function (w) {
-            if (!w) return;
-            if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(w)); return; }
-            var s = document.createElement('span');
-            s.className = 'rq-p'; s.style.setProperty('--i', i++); s.textContent = w;
-            frag.appendChild(s);
-          });
-          nodo.replaceChild(frag, n);
-        } else if (n.nodeType === 1) envuelve(n);
-      });
-    })(h1);
-  }
-
   function setErr(input, msg) {
     var e = $(input.id + '-err');
     if (msg) { input.setAttribute('aria-invalid', 'true'); if (e) e.textContent = msg; }

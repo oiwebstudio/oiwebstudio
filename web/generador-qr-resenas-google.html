@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#f6f3ea"/>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self' mailto: https://wa.me"/>
-<title>Generador de QR para reseñas en Google, gratis | OI Studio</title>
-<meta name="description" content="Crea gratis el QR para que tus clientes te dejen una reseña en Google. Descárgalo en PNG o SVG o imprime la tarjeta. Sin registro ni datos guardados."/>
+<title>Generador QR reseñas Google gratis | OI Studio</title>
+<meta name="description" content="Crea gratis tu QR para reseñas de Google: pega el enlace de tu ficha, descarga PNG o SVG o imprime la tarjeta. Sin registro y sin guardar datos."/>
 <meta name="robots" content="index, follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="OI Studio"/>
 <meta property="og:url" content="https://oiwebstudio.com/generador-qr-resenas-google.html"/>
-<meta property="og:title" content="Generador de QR para reseñas en Google, gratis | OI Studio"/>
-<meta property="og:description" content="Pega el enlace de reseñas de tu ficha de Google y descarga el QR para el mostrador. Gratis y sin registro."/>
+<meta property="og:title" content="Generador QR reseñas Google gratis | OI Studio"/>
+<meta property="og:description" content="Crea gratis tu QR para reseñas de Google: pega el enlace de tu ficha, descarga PNG o SVG o imprime la tarjeta. Sin registro y sin guardar datos."/>
 <meta property="og:image" content="https://oiwebstudio.com/assets/og-contacto.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
@@ -27,7 +27,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
 <link rel="stylesheet" href="assets/styles.css?v=34"/>
-<link rel="stylesheet" href="assets/generador-qr-resenas-google.css?v=1"/>
+<link rel="stylesheet" href="assets/generador-qr-resenas-google.css?v=2"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -48,35 +48,10 @@
   .art li{margin-bottom:8px;}
   .art li strong{color:var(--ink);}
   .art a:not(.btn){color:var(--terra-link);text-decoration:underline;text-underline-offset:3px;}
-  .art figure{margin:28px 0;}
-  .art figure img{width:100%;display:block;}
-  .art figcaption{font-size:13px;color:var(--text-faint);margin-top:12px;text-align:center;}
-  .browser{border:1px solid var(--border-strong);border-radius:var(--r-md);overflow:hidden;background:var(--surface);box-shadow:0 18px 44px -22px rgba(25,23,18,.28);}
-  .browser__bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--border);}
-  .browser__dots{display:flex;gap:6px;}
-  .browser__dots i{width:10px;height:10px;border-radius:50%;background:var(--border-strong);}
-  .browser__url{flex:1;text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--text-faint);background:var(--bg,#f6f3ea);border:1px solid var(--border);border-radius:var(--r-pill);padding:5px 14px;max-width:280px;margin:0 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  .tbl-wrap{overflow-x:auto;margin:26px 0;}
-  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;font-size:15px;min-width:520px;}
-  .tbl th{font-size:13px;text-align:left;color:var(--text-faint);padding:14px 16px;border-bottom:1px solid var(--border-strong);background:var(--surface-2);}
-  .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top;}
-  .tbl tr:last-child td{border-bottom:none;}
-  .tbl td:first-child{color:var(--ink);font-weight:600;}
-  .tbl .si{color:var(--ok);font-weight:700;}
-  .tbl .no{color:#b04a3a;font-weight:700;}
-  .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
-  .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
-  .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
-  .dev-tip .who b{font-size:14px;color:var(--ink);display:block;}
-  .dev-tip .who small{font-size:12.5px;color:var(--text-faint);}
-  .dev-tip p{margin:0;font-size:15.5px;font-style:italic;}
   .cta-band{background:var(--ink);color:#fff;border-radius:var(--r-md);padding:34px 32px;margin:40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;}
   .cta-band h3{margin:0 0 6px;font-size:21px;color:#fff;}
   .cta-band p{margin:0;color:#c9c2b2;font-size:15px;max-width:44ch;}
   .cta-band .btn{white-space:nowrap;}
-  .check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
-  .check li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
-  .check li::before{content:"✓";position:absolute;left:18px;top:13px;color:var(--ok);font-weight:700;}
   .faq-pre{display:grid;gap:12px;margin-top:22px;}
   .faq-pre details{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:4px 22px;}
   .faq-pre details[open]{border-color:var(--border-strong);}
@@ -93,9 +68,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Generador de QR para reseñas en Google",
+      "name": "Generador de QR para reseñas de Google",
       "url": "https://oiwebstudio.com/generador-qr-resenas-google.html",
-      "description": "Crea gratis el QR para que tus clientes te dejen una reseña en Google. Descárgalo en PNG o SVG o imprime la tarjeta. Sin registro ni datos guardados.",
+      "description": "Crea gratis tu QR para reseñas de Google: pega el enlace de tu ficha, descarga PNG o SVG o imprime la tarjeta. Sin registro y sin guardar datos.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any",
       "browserRequirements": "Requiere JavaScript",
@@ -172,12 +147,29 @@
             "@type": "Answer",
             "text": "El QR guarda el enlace tal cual, así que no caduca. Si el enlace de tu ficha cambia, genera otro QR con el nuevo."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo creo un código QR para que me dejen reseñas en Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copia el enlace de «Pedir reseñas» de tu ficha de Google Business, pégalo en el generador, escribe el nombre del negocio y pulsa «Generar QR». Después descarga el PNG o el SVG, o imprime la tarjeta. Antes de imprimir, escanéalo con el móvil para comprobar que abre el formulario de reseña."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde pongo el QR para conseguir más reseñas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Donde el cliente esté parado y a gusto: junto a la caja, en el mostrador, en la mesa, en el ticket o en la entrega del trabajo. Lo importante es que lo vea justo después de que le hayas atendido bien."
+          }
         }
       ]
     }
   ]
 }
 </script>
+<style id="tw-titulo">.js .art-hero h1{animation:none}.art-hero h1 .tw{display:inline-block;animation:tw-in .75s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms + 60ms)}@keyframes tw-in{from{opacity:0;transform:translateY(.32em);filter:blur(6px)}}@media(prefers-reduced-motion:reduce){.art-hero h1 .tw{animation:none}}</style>
 </head>
 <body>
 
@@ -250,13 +242,13 @@
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / Generador de QR para reseñas</p>
-<h1>Generador de QR para <em>reseñas en Google</em></h1>
-<p class="lede">Pega el enlace de reseñas de tu ficha, escribe el nombre de tu negocio y descarga un QR listo para el mostrador. Gratis, sin registro y sin que salga nada de tu navegador. Si antes quieres saber cómo pedirlas sin sonar pesado, tienes <a href="conseguir-resenas-google-negocio-local.html">la guía para conseguir reseñas en Google</a>.</p>
+<h1><span class="tw" style="--i:0">Generador</span> <span class="tw" style="--i:1">de</span> <span class="tw" style="--i:2">QR</span> <span class="tw" style="--i:3">para</span> <em><span class="tw" style="--i:4">reseñas</span> <span class="tw" style="--i:5">en</span> <span class="tw" style="--i:6">Google</span></em></h1>
+<p class="lede">Para hacer un QR de reseñas de Google, pega el enlace de «Pedir reseñas» de tu ficha, escribe el nombre de tu negocio y descarga el QR en PNG o SVG, o imprime la tarjeta. Gratis, sin registro y sin que el enlace salga de tu navegador. Si antes quieres saber cómo pedirlas sin sonar pesado, tienes <a href="conseguir-resenas-google-negocio-local.html">la guía para conseguir reseñas en Google</a>.</p>
 <div class="art-meta"><span>Gratis</span><span>Sin registro</span><span>No se guarda nada</span></div>
 </header>
 
 <section class="rq-herr" id="herramienta" aria-labelledby="rq-t">
-<h2 id="rq-t">Crea tu QR de reseñas</h2>
+<h2 id="rq-t">Crea tu QR para reseñas de Google gratis</h2>
 <noscript><p class="rq-intro">Esta herramienta necesita JavaScript activado para generar el QR en tu navegador.</p></noscript>
 <p class="rq-intro">El QR se genera aquí mismo, en tu móvil o en tu ordenador. El enlace que pegas no se envía a ningún sitio.</p>
 <div class="rq-grid" id="rq-grid">
@@ -292,7 +284,7 @@
 </section>
 
 <article class="art">
-<h2 id="enlace">De dónde sale el enlace</h2>
+<h2 id="enlace">Cómo hacer un QR para reseñas de Google: de dónde sale el enlace</h2>
 <p>El enlace de reseñas lo da Google en tu propia ficha, así que no tienes que instalar nada ni darme acceso a ella.</p>
 <ol class="rq-pasos">
 <li>Entra en tu ficha de Google Business (busca el nombre de tu negocio en Google estando con tu cuenta).</li>
@@ -303,7 +295,7 @@
 
 <div class="rq-aviso"><p><strong>Solo reseñas auténticas.</strong> Esta herramienta sirve para que lo tengan fácil los clientes que ya han estado contigo. Google no permite pagar ni regalar nada a cambio de una reseña, ni pedirlas solo a quien sabes que va a puntuar alto. Pídelas a todos.</p></div>
 
-<h2 id="consejos">Tres consejos para pedir reseñas bien</h2>
+<h2 id="consejos">Dónde poner el QR y cómo pedir reseñas bien</h2>
 <h3>1. Pídela en el momento justo</h3>
 <p>El mejor momento es cuando el cliente acaba de sentirse bien atendido: al cobrar, al entregar el coche reparado o al terminar la sesión. Pegar la tarjeta junto a la caja o dársela en mano funciona mejor que un mensaje una semana después, cuando ya no se acuerda.</p>
 <h3>2. Hazle el paso fácil</h3>
@@ -347,8 +339,24 @@
 <summary>¿El QR caduca o puedo cambiarlo?</summary>
 <p>El QR guarda el enlace tal cual, así que no caduca. Si el enlace de tu ficha cambia, genera otro QR con el nuevo.</p>
 </details>
+<details>
+<summary>¿Cómo creo un código QR para que me dejen reseñas en Google?</summary>
+<p>Copia el enlace de «Pedir reseñas» de tu ficha de Google Business, pégalo en el generador, escribe el nombre del negocio y pulsa «Generar QR». Después descarga el PNG o el SVG, o imprime la tarjeta. Antes de imprimir, escanéalo con el móvil para comprobar que abre el formulario de reseña.</p>
+</details>
+<details>
+<summary>¿Dónde pongo el QR para conseguir más reseñas?</summary>
+<p>Donde el cliente esté parado y a gusto: junto a la caja, en el mostrador, en la mesa, en el ticket o en la entrega del trabajo. Lo importante es que lo vea justo después de que le hayas atendido bien.</p>
+</details>
 </div>
-<p style="margin:26px 0 0;font-size:15px;">Más herramientas gratis: <a href="herramientas-gratis.html">todas las herramientas</a> · <a href="revision-web-gratis.html">revisión gratis de tu web</a>.</p>
+
+<h2 id="mas">Más herramientas gratis para tu ficha de Google</h2>
+<ul class="rq-mas">
+<li><a href="respuestas-resenas-google.html">Cómo responder reseñas de Google</a>: frases para contestar a las buenas y a las malas.</li>
+<li><a href="vista-previa-google-titulo-descripcion.html">Vista previa en Google del título y la descripción</a> de tu web.</li>
+<li><a href="generador-enlace-qr-whatsapp.html">Enlace y QR de WhatsApp</a> con el mensaje ya escrito.</li>
+<li><a href="tarjeta-visita-digital-qr.html">Tarjeta de visita digital con QR</a>.</li>
+</ul>
+<p>Si quieres cuidar la ficha entera, lee la <a href="google-business-profile-guia.html">guía de Google Business Profile</a>. Y aquí tienes <a href="herramientas-gratis.html">todas las herramientas gratis</a> y la <a href="revision-web-gratis.html">revisión gratis de tu web</a>.</p>
 </article>
 </div>
 
@@ -443,7 +451,7 @@
 <script src="assets/i18n.js?v=63"></script>
 <script src="assets/main.js?v=22"></script>
 <script src="assets/qr.js?v=1"></script>
-<script src="assets/resenas-qr.js?v=1"></script>
+<script src="assets/resenas-qr.js?v=3"></script>
 <a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
 </a>

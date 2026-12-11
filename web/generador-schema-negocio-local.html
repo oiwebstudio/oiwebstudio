@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#f6f3ea"/>
 <meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self' mailto: https://wa.me"/>
-<title>Generador de datos estructurados JSON-LD | OI Studio</title>
-<meta name="description" content="Genera gratis el JSON-LD de tu negocio local con horarios por día, dirección y teléfono. Para Google y las IAs, en tu navegador."/>
+<title>Generador schema local business JSON-LD gratis | OI Studio</title>
+<meta name="description" content="Genera gratis el JSON-LD de datos estructurados de tu negocio local: horarios por día, dirección y teléfono. Copia, pega y valídalo en Google."/>
 <meta name="robots" content="index, follow"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="OI Studio"/>
 <meta property="og:url" content="https://oiwebstudio.com/generador-schema-negocio-local.html"/>
-<meta property="og:title" content="Generador de datos estructurados JSON-LD | OI Studio"/>
-<meta property="og:description" content="Crea el código de datos estructurados de tu negocio con horarios y cópialo. Gratis y sin registrarte."/>
+<meta property="og:title" content="Generador schema local business JSON-LD gratis | OI Studio"/>
+<meta property="og:description" content="Genera gratis el JSON-LD de datos estructurados de tu negocio local: horarios por día, dirección y teléfono. Copia, pega y valídalo en Google."/>
+<meta name="twitter:title" content="Generador schema local business JSON-LD gratis | OI Studio"/>
+<meta name="twitter:description" content="Genera gratis el JSON-LD de datos estructurados de tu negocio local: horarios por día, dirección y teléfono. Copia, pega y valídalo en Google."/>
 <meta property="og:image" content="https://oiwebstudio.com/assets/og-contacto.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
@@ -27,7 +29,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
 <link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
 <link rel="stylesheet" href="assets/styles.css?v=34"/>
-<link rel="stylesheet" href="assets/generador-schema-negocio-local.css?v=1"/>
+<link rel="stylesheet" href="assets/generador-schema-negocio-local.css?v=2"/>
 <script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 <style>
   .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
@@ -65,7 +67,7 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Generador de datos estructurados para negocio local",
+      "name": "Generador de schema local business (JSON-LD)",
       "url": "https://oiwebstudio.com/generador-schema-negocio-local.html",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Cualquiera (navegador web)",
@@ -82,7 +84,7 @@
         "name": "OI Studio",
         "url": "https://oiwebstudio.com/"
       },
-      "description": "Genera gratis el JSON-LD de tu negocio local con horarios por día, dirección y teléfono. Para Google y las IAs, en tu navegador."
+      "description": "Genera gratis el JSON-LD de datos estructurados de tu negocio local: horarios por día, dirección y teléfono. Copia, pega y valídalo en Google."
     },
     {
       "@type": "BreadcrumbList",
@@ -143,12 +145,29 @@
             "@type": "Answer",
             "text": "Sí. Horario, teléfono y dirección del código deben ser los mismos que se ven en tu web y en tu ficha de Google. Si no coinciden, es peor que no ponerlos."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo compruebo que mi JSON-LD es válido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pega el código en la Prueba de resultados enriquecidos de Google o en el validador de schema.org. Si avisa de un campo que falta, vuelve aquí, complétalo y copia el código de nuevo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Uso LocalBusiness o un tipo más concreto como Restaurant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mejor el más concreto que encaje con tu negocio: Restaurant, HairSalon, AutoRepair… Si ninguno encaja, LocalBusiness vale. La herramienta elige el tipo según lo que marques."
+          }
         }
       ]
     }
   ]
 }
 </script>
+<style id="tw-titulo">.js .art-hero h1{animation:none}.art-hero h1 .tw{display:inline-block;animation:tw-in .75s cubic-bezier(.23,1,.32,1) both;animation-delay:calc(var(--i) * 55ms + 60ms)}@keyframes tw-in{from{opacity:0;transform:translateY(.32em);filter:blur(6px)}}@media(prefers-reduced-motion:reduce){.art-hero h1 .tw{animation:none}}</style>
 </head>
 <body>
 
@@ -221,13 +240,13 @@
 <div class="container">
 <header class="art-hero">
 <p class="crumbs"><a href="index.html">Inicio</a> / Generador de datos estructurados</p>
-<h1>Datos estructurados para <em>tu negocio</em></h1>
-<p class="lede">Rellena los datos de tu negocio y copia el código JSON-LD listo para pegar en tu web, con horarios por día y tramos. Es lo que leen Google y los asistentes de IA para entender quién eres. Gratis y sin registrarte.</p>
+<h1><span class="tw" style="--i:0">Datos</span> <span class="tw" style="--i:1">estructurados</span> <span class="tw" style="--i:2">para</span> <em><span class="tw" style="--i:3">tu</span> <span class="tw" style="--i:4">negocio</span></em></h1>
+<p class="lede">Este generador de schema local business crea el JSON-LD de tu negocio: rellena nombre, dirección, teléfono y horarios por día, copia el código y pégalo en tu web. Es lo que leen Google y los asistentes de IA para entender quién eres. Gratis y sin registrarte.</p>
 <div class="art-meta"><span>Gratis</span><span>En tu navegador</span><span>No se guarda nada</span></div>
 </header>
 
 <section class="sl" id="generador" aria-labelledby="sl-t">
-<h2 id="sl-t">Genera el código de <em>tu negocio</em></h2>
+<h2 id="sl-t">Generador de schema <em>local business</em> en JSON-LD</h2>
 <p class="sl__intro">El resultado se actualiza mientras escribes. Los campos con asterisco son obligatorios.</p>
 <form id="sl-form" novalidate autocomplete="off">
 <label for="sl-tipo">Tipo de negocio *</label>
@@ -282,7 +301,7 @@
 <ul class="sl-avisos" id="sl-avisos" aria-live="polite"></ul>
 <pre class="sl-salida" id="sl-salida" tabindex="0" aria-label="Código JSON-LD generado"></pre>
 <div class="sl__copiar"><button type="button" class="btn btn--accent btn--lg" id="sl-copiar-bloque">Copiar el código</button><span class="sl-copiado" id="sl-copiado" role="status"></span></div>
-<p class="sl__tipo">Tipo de datos: <code id="sl-tipo-txt">Restaurant</code>. No se guarda ni se envía nada.</p>
+<p class="sl__tipo" aria-live="polite">Tipo de datos: <code id="sl-tipo-txt">Restaurant</code>. No se guarda ni se envía nada.</p>
 </div>
 
 <div class="sl-captar">
@@ -293,7 +312,7 @@
 </section>
 
 <article class="art">
-<h2 id="donde">Dónde pegarlo</h2>
+<h2 id="donde">Dónde pegar el JSON-LD</h2>
 <p>El bloque va completo, con las etiquetas de script incluidas. Los nombres de los menús cambian de una versión a otra, así que si no los encuentras, busca «código personalizado» en los ajustes de tu gestor.</p>
 <div class="sl-pegar">
 <details><summary>WordPress</summary><p>Lo más sencillo es un plugin para insertar código en la cabecera, o el bloque «HTML personalizado» en la propia página. Algunos plugins de SEO ya generan datos del negocio: mira antes que no se dupliquen.</p></details>
@@ -305,7 +324,7 @@
 <h2 id="coincidir">Tiene que coincidir con lo que ve la gente</h2>
 <p><strong>Horarios, teléfono y dirección del código deben ser los mismos que se leen en tu web y en tu ficha de Google.</strong> Google compara las fuentes; si dicen cosas distintas, pierde confianza en todas. Revisa también los festivos y los cambios de temporada antes de dar el trabajo por cerrado. Si aún no has cuidado tu ficha, empieza por <a href="google-business-profile-guia.html">la guía de Google Business Profile</a>.</p>
 
-<h2 id="que-son">Qué son los datos estructurados</h2>
+<h2 id="que-son">Qué son los datos estructurados de un negocio local</h2>
 <p>Una página web está escrita para personas. Los datos estructurados son una segunda versión del mismo contenido pensada para máquinas: una lista ordenada con el nombre, la dirección, el teléfono y los horarios del negocio. Usan el vocabulario de schema.org, que acuerdan los buscadores, y se escriben en formato JSON-LD, que es el que Google recomienda.</p>
 <p>Con ese código, un buscador o un asistente de IA no tiene que deducir si «L-V 9-13 y 15-19» significa dos tramos al día. Lo lee tal cual. Es una pieza más de la <a href="seo-posicionamiento-google.html">visibilidad en Google</a>, y también ayuda a que los asistentes de <a href="ia-para-negocios-gipuzkoa.html">inteligencia artificial</a> te describan bien cuando alguien pregunta por negocios de tu zona.</p>
 
@@ -343,8 +362,16 @@
 <summary>¿Tiene que coincidir con lo que se ve en la web?</summary>
 <p>Sí. Horario, teléfono y dirección del código deben ser los mismos que se ven en tu web y en tu ficha de Google. Si no coinciden, es peor que no ponerlos.</p>
 </details>
+<details>
+<summary>¿Cómo compruebo que mi JSON-LD es válido?</summary>
+<p>Pega el código en la Prueba de resultados enriquecidos de Google o en el validador de schema.org. Si avisa de un campo que falta, vuelve aquí, complétalo y copia el código de nuevo.</p>
+</details>
+<details>
+<summary>¿Uso LocalBusiness o un tipo más concreto como Restaurant?</summary>
+<p>Mejor el más concreto que encaje con tu negocio: Restaurant, HairSalon, AutoRepair… Si ninguno encaja, LocalBusiness vale. La herramienta elige el tipo según lo que marques.</p>
+</details>
 </div>
-<p style="margin:26px 0 0;font-size:15px;">Más herramientas gratis: <a href="herramientas-gratis.html">todas las herramientas</a> · <a href="revision-web-gratis.html">revisión gratis de tu web</a>.</p>
+<p style="margin:26px 0 0;font-size:15px;">Más herramientas gratis: <a href="generador-qr-resenas-google.html">QR de reseñas de Google</a> · <a href="generador-enlace-qr-whatsapp.html">enlace y QR de WhatsApp</a> · <a href="respuestas-resenas-google.html">respuestas a reseñas</a> · <a href="herramientas-gratis.html">todas las herramientas</a> · <a href="revision-web-gratis.html">revisión gratis de tu web</a>.</p>
 </article>
 </div>
 

@@ -1,7 +1,7 @@
 /* Generador de QR para reseñas en Google (OI Studio, 11/12/2026) */
 .art-hero h1,.rq-herr h2,.art h2,.cta-band h2{text-transform:uppercase;}
-.art-hero h1 .rq-p{display:inline-block;opacity:0;transform:translateY(.45em);animation:rq-sube .8s cubic-bezier(.2,.75,.25,1) forwards;animation-delay:calc(var(--i) * 70ms);}
-@keyframes rq-sube{to{opacity:1;transform:none;}}
+/* El titular entra palabra a palabra (.tw, en el HTML); sin la animación general del h1 para no animarlo dos veces */
+.js .art-hero h1{animation:none;}
 .rq-herr{max-width:900px;margin:6px auto 0;padding:28px;border:1px solid var(--border-strong);border-radius:22px;background:var(--surface);box-shadow:0 24px 50px -34px rgba(25,23,18,.4);scroll-margin-top:96px;}
 .rq-herr h2{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.015em;line-height:1.15;margin:0 0 8px;}
 .rq-intro{color:var(--text-muted);font-size:16px;line-height:1.65;margin:0 0 18px;}
@@ -39,7 +39,17 @@
 .rq-aviso{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:18px 20px;margin:26px 0;}
 .rq-aviso p{margin:0 !important;font-size:15.5px !important;}
 @media(max-width:520px){.rq-herr{padding:22px 16px;}}
-@media(prefers-reduced-motion:reduce){.art-hero h1 .rq-p{animation:none;opacity:1;transform:none;}}
+/* Resultado: entra suave al pulsar Generar (interacción, ease-out, 300 ms) */
+.rq-resultado:not([hidden]){animation:rq-entra .3s cubic-bezier(.23,1,.32,1) both;}
+@keyframes rq-entra{from{opacity:0;transform:translateY(10px);}}
+.rq-mas{padding-left:22px;margin:0 0 16px;line-height:1.75;color:var(--text-muted);font-size:16px;}
+.rq-mas li{margin-bottom:6px;}
+.rq-idioma label:has(input:focus-visible){outline:2px solid var(--terra);outline-offset:2px;}
+.rq-form input[type=text]::placeholder{color:var(--text-faint);opacity:1;}
+.rq-gracias:not([hidden]){animation:rq-entra .3s cubic-bezier(.23,1,.32,1) both;}
+.rq-form .btn{transition:transform .15s ease-out,background-color .2s ease-out;}
+.rq-form .btn:active,.rq-acciones .btn:active{transform:scale(.98);}
+@media(prefers-reduced-motion:reduce){.rq-resultado:not([hidden]),.rq-gracias:not([hidden]){animation:none;}.rq-form .btn{transition:none;}}
 @media print{
   @page{margin:12mm;}
   body *{visibility:hidden;}

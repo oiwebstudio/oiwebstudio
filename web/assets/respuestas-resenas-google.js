@@ -178,7 +178,6 @@
   if (!doc || !doc.getElementById('rr-form')) return;
 
   var $ = function (id) { return doc.getElementById(id); };
-  var reduce = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var elSector = $('rr-sector'), elNeg = $('rr-negocio'), elNom = $('rr-nombre'), elDet = $('rr-detalle'), elCon = $('rr-contacto');
   var elTexto = $('rr-texto'), elEstado = $('rr-estado'), elConsejo = $('rr-consejo'), elAviso = $('rr-aviso'), elCuenta = $('rr-cuenta');
   var variante = 0, editado = false;
@@ -221,24 +220,4 @@
   });
   $('rr-copiar').addEventListener('click', function () { if (elTexto.value) copia(elTexto.value, 'Respuesta copiada. Pégala en tu ficha de Google.'); });
   pinta();
-
-  // Título: entrada palabra a palabra (sin movimiento si el sistema lo pide)
-  var h1 = doc.querySelector('.art-hero h1');
-  if (h1 && !reduce) {
-    var i = 0;
-    var trocear = function (n) {
-      Array.prototype.slice.call(n.childNodes).forEach(function (hijo) {
-        if (hijo.nodeType === 3) {
-          var f = doc.createDocumentFragment();
-          hijo.textContent.split(/(\s+)/).forEach(function (p) {
-            if (!p) return;
-            if (/^\s+$/.test(p)) { f.appendChild(doc.createTextNode(p)); return; }
-            var s = doc.createElement('span'); s.className = 'rr-p'; s.style.setProperty('--i', i++); s.textContent = p; f.appendChild(s);
-          });
-          n.replaceChild(f, hijo);
-        } else if (hijo.nodeType === 1) trocear(hijo);
-      });
-    };
-    trocear(h1);
-  }
 })(typeof window !== 'undefined' ? window : this);
