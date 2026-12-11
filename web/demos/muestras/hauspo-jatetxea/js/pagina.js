@@ -1,4 +1,4 @@
-/* HAUSPO (muestra de restaurante de OI Studio; diseño de la v3 calcada de RAMU) · movimiento propio de la página, además de anim-texto.js.
+/* HAUSPO (muestra de restaurante de OI Studio; diseño de la v3 calcada de una referencia) · movimiento propio de la página, además de anim-texto.js.
    - HAUSPO de la portada sube letra a letra (sus letras, en SVG) y la foto se asienta despacio.
    - La palabra gigante de la carta sube con el scroll sobre la foto; los títulos suben letra a letra.
    - Las fotos de las tarjetas y la del comedor se deslizan al entrar.
