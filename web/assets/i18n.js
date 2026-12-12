@@ -443,6 +443,7 @@ const EU = {
   nav_herramientas: "Doako tresnak", // Itzultzaile 11/12 (salida16)
   nav_contacto: "Kontaktua",
   btn_presupuesto: "Aurrekontua eskatu",
+  btn_muestra: "Lagin bat doan eskatu", // Itzultzaile 12/12 (salida17)
   btn_vertrabajos: "Lanak ikusi",
   btn_whatsapp: "WhatsApp bidez idatzi",
 
@@ -464,7 +465,7 @@ const EU = {
   hx_conf: "Errotatxok eta A.Berrik badute berea.",
   hx_lema: "Istilu gutxiago.<br/>Ikuspen handiagoa.",
   hero_lede: "Dena neurrira eta pertsona berak egina, Tolosan. Prezioa itxita eta ordainketa amaieran.",
-  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egindako webak egiten ditut, IA duten automatizazioak eta baita marka ere, gaztelaniaz eta euskaraz. OI Studio Tolosako web diseinuko estudio bat da. Prezioa itxita, lagina doan erabaki aurretik eta ordainketa amaieran.",
+  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egindako webak, adimen artifizialaren automatizazioak eta markaren diseinua egiten ditut, gaztelaniaz eta euskaraz. Zure negozioarekin lagin bat prestatuko dizut eta prezioa idatziz emango dizut hasi aurretik. Zuk erabakitzen duzu jarraituko dugun. Ordainketa amaieran. OI Studio Tolosako web diseinuko estudio bat da.", // Itzultzaile 12/12 (auditoria-web salida18-19)
   pre_cu_p: "Argitaratu ondoren denak egunean jarrai dezan. Webgune bakoitzak kuota hori darama, epe-konpromisorik gabe.",
   tra_mu_h2: "Ireki ditzakezun lagin gehiago",
   sob_mu_h2: "Nire lagin batzuk",

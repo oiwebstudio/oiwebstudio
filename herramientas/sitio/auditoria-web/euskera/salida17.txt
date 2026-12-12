@@ -1,0 +1,2 @@
+port_quien	Tolosa, Tolosaldea, Donostia eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egindako webak egiten ditut, automatizazioak adimen artifizialarekin eta markarekin, gaztelaniaz eta euskaraz. Zure negozioarekin lagin bat prestatuko dizut eta prezioa idatziz emango dizut hasi aurretik. Zuk erabakitzen duzu jarraituko dugun. Ordainketa amaieran. OI Studio Tolosako web diseinuko estudio bat da.
+port_muestra	Lagin bat doan eskatu
