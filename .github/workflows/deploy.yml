@@ -65,6 +65,26 @@ jobs:
           [ $falta -eq 0 ] || { echo "Hay URLs del sitemap sin fichero."; exit 1; }
           echo "Sitio completo."
 
+      - name: Minificar el JS propio
+        # 12/12/2026 (plan de eficiencia): los ficheros de web/assets se guardan
+        # legibles en el repositorio y el JS se minifica SOLO aquí, en la copia que
+        # se publica. Va después de generar el euskera (el generador lee i18n.js sin
+        # minificar). Sin --minify-identifiers (no se renombran variables) y con
+        # destino es2019 para que un navegador antiguo no reciba sintaxis nueva.
+        # No toca vendor/, *.min.*, cobe-*, demos/ ni webs-clientes/. Si esbuild
+        # falla, el despliegue se para.
+        # El CSS NO se minifica: medido en local (móvil emulado, CPU x4) el CSS
+        # minificado, incluso solo quitando espacios, retrasaba el primer pintado
+        # 300-500 ms en precios, trabajos, contacto y zonas, aunque pesa menos.
+        # Reconsiderar solo si se mide en el sitio en vivo que mejora.
+        run: |
+          cd web
+          JS=$(ls assets/*.js assets/js/*.js | grep -v '\.min\.' | grep -v '/cobe-')
+          npx --yes esbuild@0.28.1 $JS \
+            --minify-whitespace --minify-syntax --target=es2019 --allow-overwrite \
+            --outdir=assets --outbase=assets --log-level=warning
+          echo "JS minificado."
+
       - name: Limpiar archivos de desarrollo del deploy
         run: |
           cd web

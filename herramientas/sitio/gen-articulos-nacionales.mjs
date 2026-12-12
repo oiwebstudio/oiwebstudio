@@ -16,7 +16,7 @@ const trozo = (a, b) => { const i = base.indexOf(a), j = base.indexOf(b, i); if 
 const estilos = trozo("<style>", "</style>") + "</style>";
 /* El contenido va dentro de <main> (auditoría 7/12/2026, B03-12): se quita de la carcasa y se abre aquí; pagina() lo cierra antes del pie. */
 const nav = trozo('<div class="nav-wrap">', '<div class="container">\n<header class="art-hero">').replace(/<main>\s*/, "").replace(/\s*$/, "\n\n") + "<main>\n\n";
-const pie = trozo('<footer class="footer">', '<script src="assets/i18n.js');
+const pie = trozo('<footer class="footer">', '<script src="assets/main.js');
 const wa = trozo('<a class="wa-float"', "</body>");
 const fuentes = trozo('<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>', '<link rel="stylesheet" href="assets/styles.css');
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -135,8 +135,7 @@ ${a.faq.map(([q, r]) => `<details>\n<summary>${q}</summary>\n<p>${r}</p>\n</deta
 
 </main>
 
-${pie}<script src="assets/i18n.js?v=62"></script>
-<script src="assets/main.js?v=22"></script>
+${pie}<script src="assets/main.js?v=22"></script>
 ${wa}</body>
 </html>
 `;

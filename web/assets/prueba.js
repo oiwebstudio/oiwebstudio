@@ -55,6 +55,19 @@
     } catch (e) {}
   };
 
+  /* 12/12/2026: la letra de la maqueta no se pide al cargar la portada (la prueba está muy abajo):
+     se pide cuando la sección está a 300 px de verse o en cuanto cambian el sector. */
+  var letraPendiente = null, cerca = !("IntersectionObserver" in window);
+  var pedirLetra = function (l) { letraPendiente = l; if (cerca) cargarLetra(l); };
+  if (!cerca) {
+    var vigila = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      cerca = true; vigila.disconnect(); cargarLetra(letraPendiente);
+    }, { rootMargin: "300px 0px" });
+    vigila.observe(raiz);
+  }
+  campo.sector.addEventListener("change", function () { cerca = true; });
+
   var ultimoNombre = "";
   var pintar = function () {
     var clave = SECTORES[campo.sector.value] ? campo.sector.value : "restaurante";
@@ -63,7 +76,7 @@
     var nombre = propio || txt("nombre");
     var pueblo = limpio(campo.pueblo.value, 30) || campo.pueblo.getAttribute("placeholder") || "Tolosa";
     var sector = nombreSector(clave);
-    cargarLetra(s.letra);
+    pedirLetra(s.letra);
     maquetas.forEach(function (m) {
       m.style.setProperty("--acento", s.acento);
       m.style.setProperty("--sobre", s.sobre);

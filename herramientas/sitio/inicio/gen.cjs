@@ -15,7 +15,8 @@ const DELANTE = ["zirkin", "bigun", "etxea", "leiho", "uztai", "ahamen", "lauza"
   "aihen", "lorratz", "txilar", "behako", "orrazkera", "gantxo", "errotatxo", "zehatz", "hauspo", "atzapar", "lerro", "pedala", "ekhi", "malda"];
 const DETRAS = ["arin", "gainetik", "laino", "itun", "uhal", "hari", "irri", "ezki", "tinko", "malgu", "iltze", "erpin", "maila", "agiri"];
 // Muestras antiguas cuya captura lleva arriba la franja «Página de muestra…»: la portada se encuadra un poco más abajo
-const CON_AVISO = ["bigun", "pedala", "ekhi"];
+// (bigun ya no: su imagen se recortó el 12/12/2026 empezando 50 px más abajo y recortada a 650 px de alto)
+const CON_AVISO = ["pedala", "ekhi"];
 
 const idDe = (li) => (li.match(/assets\/sx\/([a-z]+)-c\.webp/) || [])[1];
 function ordenar(lis) {
@@ -39,7 +40,7 @@ function tarjetas() {
     if (!fs.existsSync(path.join(WEB, img))) throw new Error("Falta la portada " + img);
     const fuera = /^caso-/.test(href) ? "" : ' target="_blank" rel="noopener"';
     let r = 0; while (fs.existsSync(path.join(WEB, "assets/inicio", id + "-" + (r + 1) + ".webp"))) r++; // pantallas para la ráfaga al pasar el ratón
-    return '<li class="ini__s"><a class="ini__c" href="' + href + '"' + fuera + ' data-id="' + id + '" data-r="' + r + '" draggable="false"><span class="ini__in"><img src="' + img + '" alt="" width="480" height="1013" decoding="async" draggable="false"' + (CON_AVISO.includes(id) ? ' style="object-position:50% 13%"' : '') + (i < 9 ? ' fetchpriority="' + (i < 3 ? "high" : "auto") + '"' : ' loading="lazy"') + '/><span class="ini__et"><span class="sr-only">' + nombre + ' · </span><span data-t="' + s[1] + '">' + s[2] + "</span></span></span></a></li>";
+    return '<li class="ini__s"><a class="ini__c" href="' + href + '"' + fuera + ' data-id="' + id + '" data-r="' + r + '" draggable="false"><span class="ini__in"><img src="' + img + '" alt="" width="480" height="1013" decoding="async" draggable="false"' + (CON_AVISO.includes(id) ? ' style="object-position:50% 13%"' : '') + (i < 9 ? ' fetchpriority="' + (i < 1 ? "high" : "auto") + '"' : ' loading="lazy"') + '/><span class="ini__et"><span class="sr-only">' + nombre + ' · </span><span data-t="' + s[1] + '">' + s[2] + "</span></span></span></a></li>";
   }).join("\n");
 }
 
