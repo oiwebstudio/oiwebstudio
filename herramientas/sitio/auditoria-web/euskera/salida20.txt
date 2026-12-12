@@ -1,0 +1,7 @@
+hero_precio	Web orri baten diseinua 420 €-tan + 28 €/ hileko, gehi BEZa
+hero_precio2	Kuotak kudeaketa-panela, domeinua, ostatua eta mantentze-lanak barne hartzen ditu.
+pre_panel	Zuk zeuk testuak, argazkiak, produktuak eta nahi duzuna editatzeko panela
+pre_masivo	Aldaketa masibo bat (atalak berregitea, birdiseinua edo eduki asko kargatzea) aurrekontura doa.
+calc_dominio2	Zure webgunea editatzeko panela, ostatua, domeinua, segurtasun-kopiak eta mantentze-lanak hileko 28 €-ko kuotaren barruan daude.
+pre_l1_p2	Aurkitu, deitu edo eros zaitzaten. Webgune bakoitzak 28 €/ hileko kuota du (40 €/ hileko online denda), eta panela, ostatua eta domeinua barruan daude.
+pf11_a2	Bai: webgune bakoitzak 28 €/ hileko kuota dauka. Testuak, argazkiak eta produktuak editatzeko panela, ostatua, web domeinua, segurtasun-kopiak eta mantentze-lanak barne hartzen ditu, eta hilean 3 aldaketa ere egin daitezke, nik egitea nahiago baduzu. Aldaketa masibo bat aurrekontura doa. Erreserbak edo hitzorduak badituzu, gainera, horrek mantentzen ditu martxan. Iraunkortasunik gabe.

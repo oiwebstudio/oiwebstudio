@@ -369,6 +369,11 @@ export const ZONAS_EU = {
        `A.Berri, Getariako landetxe bat`],
       [`, con reservas bajo petición y la web en castellano, euskera e inglés.`,
        `, erreserbak eskatuta eta webgunea gaztelaniaz, euskaraz eta ingelesez.`],
+      // 12/12, con Itzultzaile Neuronala (salida24-25); «Con la carta de platos» para que no lo lea como «gutuna».
+      [`En el propio Zarautz está publicada la web de un restaurante: `,
+       `Zarautzen bertan jatetxe baten webgunea argitaratuta dago: `],
+      [`, con la carta de platos y los botones de llamar y reservar en una sola página.`,
+       `, plater-kartarekin eta deitzeko eta erreserbatzeko botoiekin orri bakar batean.`],
       // 3/11, con Itzultzaile Neuronala («Zarauzko» → «Zarautzko»; «menua» → «karta»).
       [`No todos los negocios de Zarautz necesitan la misma web. A un bar o un restaurante del Malecón lo busca desde el móvil quien ya está en la playa, así que la carta, el horario y el botón de reservar tienen que verse a la primera. Una escuela de surf necesita mostrar cursos, niveles y precios. Un alquiler de apartamentos necesita mostrar fotos y fechas libres. A una tienda del centro tienen que encontrarla también en invierno, cuando la clientela es la de aquí. En hostelería, empieza por esta guía: `,
        `Zarautzko negozio guztiek ez dute webgune bera behar. Malekoiko taberna edo jatetxe bat mugikorretik bilatzen du hondartzan dagoenak; beraz, karta, ordutegia eta erreserbatzeko botoia lehenengoan ikusi behar dira. Surf eskola batek ikastaroak, mailak eta prezioak erakutsi behar ditu. Apartamentuen alokairuak argazkiak eta data libreak erakutsi behar ditu. Zentroko denda bat neguan ere aurkitu behar dute, bezeroak hemengoak direnean. Ostalaritzan, hasi gida honekin: `],

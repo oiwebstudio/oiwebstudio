@@ -1,0 +1,5 @@
+tra_pub	Entregatutako lanak
+tra_mue	Laginak
+tra_honesty2	Lehenengo seiak bezeroei emandako webguneak dira, bakoitza bere kasuarekin. Gainerakoak izena eta asmatutako datuak dituzten laginak dira.
+sx_c_queseria	Gaztagintza
+meta_trabajos2	Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota eta Plakodur, bezeroei emandakoak, eta tokiko negozioetarako sektoreko lagin nabigagarriak.

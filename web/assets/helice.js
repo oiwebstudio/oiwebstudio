@@ -10,10 +10,12 @@
   var cap = sec.querySelector('.wm__cap');
   var esc = sec.querySelector('.wm__esc'), hel = sec.querySelector('.wm__hel');
   var galeria = sec.querySelector('.wm__g'), celdas = [].slice.call(galeria.children);
-  if (celdas.length < 6) return;
+  var esSep = function(li){ return li.classList.contains('wm__sep'); };      // rótulos entre grupos («Trabajos entregados», «Muestras»)
+  var rango = [], nTarj = 0; celdas.forEach(function(li, i){ rango[i] = esSep(li) ? -1 : nTarj++; });
+  if (nTarj < 6) return;
   var BASE = (sec.getAttribute('data-img') || 'assets/wm/');
   sec.classList.add('is-viva');
-  celdas.forEach(function(li, i){ if (i >= 6) li.classList.add('es-resto'); });
+  celdas.forEach(function(li, i){ if (rango[i] >= 6 || (rango[i] < 0 && i > 0)) li.classList.add('es-resto'); });      // el rótulo de arriba sale con la sexta tarjeta
 
   /* HÉLICE (unidades: ancho del escenario = 1): centro, cabeceo y alabeo del eje, radio, subida por radián, perspectiva, paso por tarjeta */
   var CX = 0.0026, CYE = -0.0222, CZ = -0.2799, CAB = -0.0348, ALA = 0.0532, R = 0.506, K = 0.1055, P = 0.6135, DL = 0.4837;
@@ -104,13 +106,22 @@
     // Galería: 3 columnas (2 en el móvil). Cada tarjeta es la de «¿Qué negocio tienes?»: portada 16:10 y, debajo, nombre y sector
     var cols = movil ? 2 : 3, gw = movil ? (W - 16 * 2 - 12) / 2 : Math.min(.25 * U, 400), gx = movil ? 12 : Math.max(16, .014 * U), gy = movil ? 22 : 30;
     var pie = 40, fila = gw * .625 + pie + gy, totW = cols * gw + (cols - 1) * gx, x0 = (W - totW) / 2;
-    var filas6 = 6 / cols, y0 = Math.max(movil ? 84 : 96, (H - (filas6 * fila - gy)) / 2);
+    var SEPH = movil ? 44 : 56, hay = esSep(celdas[0]) ? SEPH : 0;
+    var filas6 = 6 / cols, y0 = Math.max(movil ? 84 : 96, (H - (filas6 * fila - gy + hay)) / 2);
+    var cy = y0, cc = 0;
     cel = celdas.map(function(li, i){
-      var c = i % cols, f = Math.floor(i / cols); li.style.width = gw + 'px';
-      if (i >= 6) { li.style.left = (x0 + c * (gw + gx)) + 'px'; li.style.top = (y0 + f * fila) + 'px'; li.style.setProperty('--d', (c * 90) + 'ms'); }
-      return { x: x0 + c * (gw + gx), y: y0 + f * fila };
+      if (rango[i] < 0) {                                   // rótulo: ocupa una fila entera
+        if (cc) { cy += fila; cc = 0; }
+        li.style.width = totW + 'px'; li.style.setProperty('--d', '0ms');
+        if (i > 0) { li.style.left = x0 + 'px'; li.style.top = cy + 'px'; }      // el de arriba va por transform, como las seis primeras
+        var ps = { x: x0, y: cy }; cy += SEPH; return ps;
+      }
+      var p = { x: x0 + cc * (gw + gx), y: cy }; li.style.width = gw + 'px';
+      if (rango[i] >= 6) { li.style.left = p.x + 'px'; li.style.top = p.y + 'px'; li.style.setProperty('--d', (cc * 90) + 'ms'); }
+      if (++cc === cols) { cc = 0; cy += fila; }
+      return p;
     });
-    var total = y0 + Math.ceil(celdas.length / cols) * fila - gy;            // donde acaba la última fila
+    var total = (cc ? cy + fila : cy) - gy;            // donde acaba la última fila
     LB = Math.max(0, total + (movil ? 40 : 72) - H);                          // lo que hay que bajar para verla entera
     T0 = elegirT0();
     LA = H * (movil ? 5.8 : 6.6) * (TMAX - T0) / TMAX;                        // recorrido del tramo animado (misma velocidad que antes)
@@ -137,14 +148,16 @@
       hel.style.transform = 'translate3d(' + (CX * U) + 'px,' + (CYE * U) + 'px,' + (CZ * U) + 'px) rotateZ(' + ALA + 'rad) rotateX(' + CAB + 'rad) translateY(' + (K * s * U) + 'px) rotateY(' + s + 'rad)'; }
 
     galeria.style.transform = 'translate3d(0,' + (-baja) + 'px,0)';
-    for (var i = 0; i < 6; i++) {
-      var li = celdas[i], g = GR[i], u = sale(cl((T - g.t) / 1.5, 0, 1)), k = 1 - u, c = cel[i];
+    for (var i = 0; i < celdas.length; i++) {
+      if (rango[i] < 0 && i === 0) { var us = sale(cl((T - GR[5].t) / 1.5, 0, 1)), l0 = celdas[0]; l0.style.visibility = us > 0 ? 'visible' : 'hidden'; l0.style.opacity = us; l0.style.transform = 'translate3d(' + cel[0].x + 'px,' + cel[0].y + 'px,0)'; continue; }
+      if (rango[i] < 0 || rango[i] > 5) continue;
+      var li = celdas[i], g = GR[rango[i]], u = sale(cl((T - g.t) / 1.5, 0, 1)), k = 1 - u, c = cel[i];
       li.style.visibility = u > 0 ? 'visible' : 'hidden'; li.style.opacity = u > 0 ? 1 : 0;
       li.style.transform = 'translate3d(' + (c.x + g.dx * W * k) + 'px,' + (c.y + g.dy * H * k) + 'px,0) rotateX(' + (g.x3 * k) + 'deg) rotateZ(' + (g.r * k) + 'deg)';
     }
     // las demás aparecen cuando su fila asoma por abajo (y se quedan); si se vuelve atrás del todo, se recogen
     var listo = T >= TMAX - .01;
-    for (var n = 6; n < celdas.length; n++) celdas[n].classList.toggle('is-vista', listo && baja > 0 && cel[n].y - baja < H * .94);
+    for (var n = 1; n < celdas.length; n++) if (rango[n] < 0 || rango[n] >= 6) celdas[n].classList.toggle('is-vista', listo && baja > 0 && cel[n].y - baja < H * .94);
     sec.classList.toggle('is-lista', T > 10.6);
   }
 

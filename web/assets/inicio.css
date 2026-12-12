@@ -91,7 +91,10 @@
 .ini__aviso { margin: 14px 0 0; font-size: 13.5px; line-height: 1.45; color: var(--text-muted); }
 .ini__aviso.is-falta { color: #a3341a; font-weight: 600; }
 .ini__grupo.is-falta .ini__op span { border-color: #a3341a; }
-.ini__otros { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--border); font-size: 14.5px; }
+.ini__precio { display: flex; flex-direction: column; gap: 2px; margin: 16px 0 0; font-size: 14.5px; line-height: 1.4; color: var(--ink); }
+.ini__precio b { font-weight: 600; text-wrap: balance; }
+.ini__precio span { font-size: 13.5px; color: var(--text-muted); text-wrap: balance; }
+.ini__otros { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14.5px; }
 .ini__otros a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
 @media (max-width: 980px) {
