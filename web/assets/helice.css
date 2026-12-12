@@ -29,3 +29,8 @@
 .wm.is-viva .wm__i.es-resto.is-vista{visibility:visible;opacity:1;transform:none;transition:opacity .6s ease var(--d,0ms),transform .9s cubic-bezier(.2,.75,.25,1) var(--d,0ms),visibility 0s}
 .wm.is-viva:not(.is-lista) .wm__i{pointer-events:none}
 @media (max-width:760px){ .wm.is-viva{height:680vh} }
+
+/* rótulos entre grupos: TRABAJOS ENTREGADOS / MUESTRAS (12/12/2026); en la galería con animación ocupan una fila entera (helice.js) */
+.wm__sep{grid-column:1/-1}
+.wm__sep-t{margin:0;padding-bottom:10px;border-bottom:1px solid rgba(25,23,18,.16);font-family:"Gloock",var(--font-serif);font-weight:400;font-size:clamp(20px,2.2vw,28px);line-height:1.1;letter-spacing:.01em;text-transform:uppercase;color:#191712}
+.wm.is-viva .wm__sep{pointer-events:none}

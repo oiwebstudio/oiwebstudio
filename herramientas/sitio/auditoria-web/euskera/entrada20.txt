@@ -1,0 +1,7 @@
+hero_precio	Web de una página por 420 € de diseño + 28 €/mes, más IVA
+hero_precio2	La cuota incluye panel de gestión, dominio, alojamiento y mantenimiento.
+pre_panel	Panel para editar tú mismo textos, fotos, productos y lo que quieras
+pre_masivo	Un cambio masivo (rehacer secciones, rediseño o cargar mucho contenido) va a presupuesto.
+calc_dominio2	El panel para editar tu web, el alojamiento, el dominio, las copias de seguridad y el mantenimiento van dentro de la cuota de 28 €/mes.
+pre_l1_p2	Para que te encuentren, te llamen o te compren. Cada web lleva la cuota de 28 €/mes (40 €/mes la tienda online), con el panel para editarla, el alojamiento y el dominio dentro.
+pf11_a2	Sí: cada web lleva la cuota de 28 €/mes. Incluye el panel para editar textos, fotos y productos, el alojamiento, el dominio web, las copias de seguridad y el mantenimiento, con hasta 3 cambios al mes si prefieres que los haga yo. Un cambio masivo va a presupuesto. Si tienes reservas o citas, además, es lo que las mantiene en marcha. Sin permanencia.

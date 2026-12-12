@@ -1,0 +1,8 @@
+z_zar_a	Zarautzen bertan Torinoren webgunea argitaratuta daukat
+z_zar_b	Jatetxe bat, karta eta deitzeko eta erreserbatzeko botoiak orrialde bakar batean dituena.
+z_hon_a	Eta Hondarribian Beko Errotaren webgunea argitaratuta daukat
+z_hon_b	Jatetxea karta, ezkontza eta ekitaldiekin.
+z_ori_a	Eta Orion Muniotaren webgunea argitaratuta daukat
+z_ori_b	Gazta baserria online dendarekin.
+z_and_a	Eta Andoainen Plakodurren webgunea argitaratuta daukat
+z_and_b	Eskaiola eta pladur enpresa bat, obra-galeriarekin.

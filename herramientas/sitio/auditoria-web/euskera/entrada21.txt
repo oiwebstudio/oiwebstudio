@@ -1,0 +1,5 @@
+tra_pub	Trabajos entregados
+tra_mue	Muestras
+tra_honesty2	Las seis primeras son webs entregadas a clientes, cada una con su caso completo. Las demás son muestras con nombre y datos inventados.
+sx_c_queseria	Quesería
+meta_trabajos2	Webs hechas en Tolosa: Errotatxo, A.Berri, Torino, Beko Errota, Muniota y Plakodur, entregadas a clientes, y muestras navegables por sector para negocios locales.

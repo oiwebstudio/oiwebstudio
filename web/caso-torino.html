@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#ffffff"/>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self' mailto: https://wa.me"/>
+<title>Diseño web para restaurante en Zarautz: caso Torino</title>
+<meta name="description" content="Diseño web para un restaurante en Zarautz: la web de Torino, con carta y precios por secciones y botones de llamar y reservar a un toque en el móvil."/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="OI Studio"/>
+<meta property="og:url" content="https://oiwebstudio.com/caso-torino.html"/>
+<meta property="og:title" content="Caso real: la web de Torino, restaurante italiano en Zarautz"/>
+<meta property="og:description" content="Carta con precios, índice por secciones y botones de llamar y reservar siempre a mano en el móvil."/>
+<meta property="og:image" content="https://oiwebstudio.com/assets/casos/torino/d-portada.webp"/>
+<meta property="og:locale" content="es_ES"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://oiwebstudio.com/caso-torino.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
+<script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
+<style>
+  .cs-hero{padding:140px 0 0;}
+  .cs-crumbs{font-size:13.5px;color:var(--text-faint);}
+  .cs-crumbs a{color:inherit;}
+  .cs-crumbs a:hover{color:var(--terra-link);}
+  .cs-hero__grid{display:grid;gap:44px;align-items:center;margin-top:26px;}
+  @media(min-width:960px){.cs-hero__grid{grid-template-columns:5fr 6fr;gap:64px;}}
+  .cs-tag{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#1f5f3a;background:#e3f1e7;border-radius:999px;padding:6px 12px;}
+  .cs-tag i{width:7px;height:7px;border-radius:50%;background:#2f9e5b;}
+  .cs-hero h1{font-size:clamp(40px,5.2vw,68px);margin-top:18px;}
+  .cs-hero h1 em{font-family:"Fraunces",serif;font-style:normal;font-weight:500;color:var(--ink);background-image:linear-gradient(120deg,var(--terra-soft),var(--terra-soft));background-repeat:no-repeat;background-position:0 90%;background-size:100% 38%;}
+  .cs-lede{font-size:18.5px;line-height:1.65;color:var(--text-muted);margin-top:20px;max-width:46ch;}
+  .cs-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;}
+
+  /* Escena: la foto de la fachada con la web encima, en portátil y móvil */
+  .cs-escena{position:relative;padding:0 0 40px 0;}
+  .cs-escena__foto{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(40,30,15,.45);aspect-ratio:4/3;}
+  .cs-escena__foto img{width:100%;height:100%;object-fit:cover;display:block;}
+  .cs-escena__web{position:absolute;left:-6%;bottom:0;width:62%;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--border-strong);box-shadow:0 26px 50px -20px rgba(25,23,18,.5);}
+  .cs-escena__web b{display:flex;gap:5px;padding:8px 10px;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .cs-escena__web b i{width:7px;height:7px;border-radius:50%;background:var(--border-strong);}
+  .cs-escena__web img{display:block;width:100%;height:auto;}
+  .cs-escena__movil{position:absolute;right:-3%;bottom:-18px;width:23%;border-radius:22px;padding:5px;background:#1b1712;box-shadow:0 26px 50px -18px rgba(25,23,18,.6);}
+  .cs-escena__movil img{display:block;width:100%;height:auto;border-radius:17px;aspect-ratio:9/19;object-fit:cover;object-position:top;}
+  @media(max-width:600px){.cs-escena__web{left:-2%;width:70%;}.cs-escena__movil{right:0;width:27%;}}
+
+  /* Ficha */
+  .cs-ficha{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);margin:90px 0 0;}
+  @media(min-width:860px){.cs-ficha{grid-template-columns:repeat(5,1fr);}}
+  .cs-ficha div{padding:22px 18px 22px 0;}
+  .cs-ficha span{display:block;font-size:13px;color:var(--text-faint);}
+  .cs-ficha b{display:block;margin-top:8px;font-family:var(--font-serif);font-weight:500;font-size:21px;line-height:1.2;color:var(--ink);}
+  .cs-ficha a{color:var(--terra-link);}
+  .cs-resumen{display:grid;gap:14px;margin:44px 0 0;}
+  @media(min-width:860px){.cs-resumen{grid-template-columns:repeat(3,1fr);gap:18px;}}
+  .cs-resumen div{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 24px 26px;}
+  .cs-resumen .cs-resumen__t{font-size:13.5px;color:var(--text-faint);margin:0 0 12px;font-weight:500;line-height:1.3;}
+  .cs-resumen p{font-size:16px;line-height:1.65;color:var(--text-muted);margin:0;}
+
+  .cs-sec{padding:110px 0 0;}
+  .cs-intro{max-width:760px;}
+  .cs-intro h2{font-size:clamp(32px,4vw,50px);}
+  .cs-intro p{font-size:18px;line-height:1.7;color:var(--text-muted);margin-top:18px;}
+
+  /* Cada pieza de la web: texto + captura, alternando */
+  .cs-pieza{display:grid;gap:34px;align-items:center;margin-top:90px;}
+  @media(min-width:900px){.cs-pieza{grid-template-columns:5fr 7fr;gap:70px;}.cs-pieza--inv .cs-pieza__txt{order:2;}}
+  .cs-num{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--terra-link);}
+  .cs-pieza h3{font-family:var(--font-serif);font-weight:500;font-size:clamp(26px,2.8vw,36px);letter-spacing:-.02em;line-height:1.1;margin-top:12px;}
+  .cs-pieza p{font-size:17px;line-height:1.7;color:var(--text-muted);margin-top:14px;max-width:44ch;}
+  .cs-captura{border-radius:14px;overflow:hidden;border:1px solid var(--border-strong);background:#fff;box-shadow:0 24px 50px -28px rgba(25,23,18,.4);}
+  .cs-captura img{display:block;width:100%;height:auto;}
+  .cs-captura--movil{max-width:300px;margin:0 auto;border-radius:30px;padding:7px;background:#1b1712;border:0;}
+  .cs-captura--movil img{border-radius:24px;aspect-ratio:9/16;object-fit:cover;object-position:top;}
+  .cs-idiomas{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px;}
+  .cs-idiomas span{font-family:var(--font-serif);font-style:normal;font-size:22px;color:var(--ink);background:var(--surface);border:1px solid var(--border-strong);border-radius:16px;padding:14px 20px;}
+  .cs-idiomas small{display:block;font-family:var(--font-mono);font-style:normal;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);margin-bottom:4px;}
+
+  /* Fotos reales */
+  .cs-fotos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px;}
+  @media(min-width:860px){.cs-fotos{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px;}
+    .cs-fotos figure:nth-child(1){grid-column:span 2;grid-row:span 2;}
+    .cs-fotos figure:nth-child(4){grid-row:span 2;}}
+  .cs-fotos figure{margin:0;border-radius:16px;overflow:hidden;position:relative;background:var(--surface-2);}
+  .cs-fotos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease);}
+  @media(max-width:859px){.cs-fotos figure{aspect-ratio:1;}.cs-fotos figure:nth-child(1){grid-column:span 2;aspect-ratio:4/3;}}
+  @media(hover:hover) and (pointer:fine){.cs-fotos figure:hover img{transform:scale(1.04);}}
+  .cs-fotos figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:600;color:#fff;background:rgba(20,16,10,.55);backdrop-filter:blur(6px);border-radius:999px;padding:5px 11px;}
+
+  .cs-incluye{display:grid;gap:12px;margin-top:34px;list-style:none;padding:0;}
+  @media(min-width:760px){.cs-incluye{grid-template-columns:repeat(3,1fr);}}
+  .cs-incluye li{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;font-size:15.5px;line-height:1.55;color:var(--text-muted);}
+  .cs-incluye b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px;}
+
+  .cs-cta{margin:120px 0 110px;background:var(--ink);color:#f6f1e7;border-radius:28px;padding:56px 40px;display:grid;gap:28px;align-items:center;overflow:hidden;position:relative;}
+  @media(min-width:900px){.cs-cta{grid-template-columns:1.4fr 1fr;padding:64px;}}
+  .cs-cta h2{color:#fff;font-size:clamp(30px,3.6vw,46px);}
+  .cs-cta h2 em{font-style:normal;color:#e0a868;}
+  .cs-cta p{color:#c9c2b2;margin-top:14px;font-size:17px;line-height:1.6;max-width:44ch;}
+  .cs-cta__acts{display:flex;flex-wrap:wrap;gap:12px;}
+  .cs-nota{font-size:13px;color:var(--text-faint);margin-top:14px;}
+  @media(prefers-reduced-motion:reduce){.cs-fotos img{transition:none;}}
+  .cs-opinion{margin:64px 0 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:clamp(28px,4vw,48px);display:grid;gap:26px;}
+  @media(min-width:900px){.cs-opinion{grid-template-columns:1.25fr 1fr;align-items:start;gap:48px;}}
+  .cs-opinion__estrellas{color:#c98a2b;font-size:18px;letter-spacing:.12em;}
+  .cs-opinion blockquote{margin:12px 0 0;font-family:var(--font-serif);font-size:clamp(22px,2.6vw,30px);line-height:1.35;letter-spacing:-.01em;color:var(--ink);}
+  .cs-opinion__trad{margin-top:16px;font-size:16px;line-height:1.65;color:var(--text-muted);}
+  .cs-opinion__trad small{display:block;margin-top:6px;font-size:12.5px;color:var(--text-faint);}
+  .cs-opinion__autor{display:flex;flex-direction:column;gap:4px;padding-top:18px;border-top:1px solid var(--border);}
+  .cs-opinion__autor b{font-size:17px;color:var(--ink);}
+  .cs-opinion__autor span{font-size:14.5px;color:var(--text-muted);}
+  .cs-opinion__mejor{font-size:15px;color:var(--text-muted);line-height:1.6;}
+  .cs-opinion__mejor b{color:var(--ink);}
+  @media(min-width:760px){.cs-fotos figure:nth-child(4){grid-row:auto;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Diseño web para restaurante en Zarautz: caso Torino",
+      "url": "https://oiwebstudio.com/caso-torino.html",
+      "about": "Diseño y desarrollo de la web torinozarautz.com",
+      "creator": { "@id": "https://oiwebstudio.com/#estudio" },
+      "image": "https://oiwebstudio.com/assets/casos/torino/d-portada.webp",
+      "inLanguage": "es",
+      "dateCreated": "2026-10-30",
+      "mainEntity": {
+        "@type": "Restaurant",
+        "name": "Torino Jatetxea",
+        "url": "https://torinozarautz.com/",
+        "servesCuisine": "Italiana",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bizkaia kalea, 1",
+          "addressLocality": "Zarautz",
+          "addressRegion": "Gipuzkoa",
+          "postalCode": "20800",
+          "addressCountry": "ES"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Qué web hiciste para Torino?", "acceptedAnswer": { "@type": "Answer", "text": "Una web de una página para su restaurante italiano de Zarautz, en torinozarautz.com: carta con precios por secciones, horario con el día de hoy marcado y botones de llamar y reservar siempre a mano en el móvil." } },
+        { "@type": "Question", "name": "¿Dónde reservan los clientes?", "acceptedAnswer": { "@type": "Answer", "text": "Los botones de Reservar abren en otra pestaña el sistema de reservas que el restaurante ya usaba." } },
+        { "@type": "Question", "name": "¿Puedo tener algo parecido para mi restaurante?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Te preparo una muestra con tu negocio y te doy el precio por escrito antes de empezar." } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://oiwebstudio.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Trabajos", "item": "https://oiwebstudio.com/trabajos.html" },
+        { "@type": "ListItem", "position": 3, "name": "Caso real: Torino", "item": "https://oiwebstudio.com/caso-torino.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="nav-wrap">
+<nav class="nav">
+<a href="index.html" class="nav__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="nav__logo-img" width="320" height="86"/></a>
+<ul class="nav__links">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+<li class="nav__mas"><button type="button" class="nav__mas-btn" aria-expanded="false" aria-controls="nav-mas"><span data-t="nav_mas">Más</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="nav__drop" id="nav-mas">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul></li>
+</ul>
+<div class="nav__right">
+<a href="tel:+34611497409" class="nav__phone" aria-label="Llamar al 611 49 74 09">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+<span>611 49 74 09</span>
+</a>
+<a href="contacto.html" class="btn btn--accent nav__cta" data-t="btn_presupuesto">Solicitar presupuesto</a>
+<button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="nav__toggle-a" d="M4 7h16M4 12h16M4 17h16"/><path class="nav__toggle-b" d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+</nav>
+</div>
+<div class="mobile-menu" id="menu-movil">
+<ul class="mobile-menu__main">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+<ul class="mobile-menu__sec">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul>
+<div class="mobile-menu__atajos">
+<a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="fm_llamar">Llamar</span></a>
+<a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<a href="contacto.html" class="is-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="mm_presu">Pedir presupuesto</span></a>
+</div>
+</div>
+
+<main>
+<div class="container">
+
+<div class="container">
+<header class="cs-hero">
+<p class="cs-crumbs"><a href="index.html">Inicio</a> / <a href="trabajos.html">Trabajos</a> / Caso real</p>
+<div class="cs-hero__grid">
+<div class="reveal">
+<span class="cs-tag"><i></i>Caso real · en vivo en torinozarautz.com</span>
+<h1>Diseño web para un restaurante en Zarautz: la carta y el teléfono de Torino <em>a un toque</em> en el móvil.</h1>
+<p class="cs-lede">Pasta fresca, pizza y parrilla a unos 300 metros de la playa. Quien busca dónde comer lo hace desde el móvil: la web tenía que dejar leer la carta con precios, ver el horario y llamar o reservar sin buscar nada.</p>
+<div class="cs-acts">
+<a class="btn btn--primary btn--lg" href="https://torinozarautz.com/" target="_blank" rel="noopener">Visitar torinozarautz.com ↗</a>
+<a class="btn btn--ghost btn--lg" href="contacto.html">Quiero una así</a>
+</div>
+</div>
+<div class="cs-escena cs-escena--solo reveal" data-d="1">
+<div class="cs-escena__web"><b><i></i><i></i><i></i></b><picture><source srcset="assets/casos/torino/d-portada.webp" type="image/webp"/><img src="assets/casos/torino/d-portada.webp" alt="Web del restaurante Torino en Zarautz vista en un ordenador: portada con la carta y el botón de reservar" width="1600" height="1000" fetchpriority="high"/></picture></div>
+<div class="cs-escena__movil"><picture><source srcset="assets/casos/torino/m-portada.webp" type="image/webp"/><img src="assets/casos/torino/m-portada.webp" alt="Web del restaurante Torino de Zarautz en un móvil" width="780" height="1688"/></picture></div>
+</div>
+</div>
+</header>
+
+<div class="cs-ficha reveal">
+<div><span>Cliente</span><b>Torino Jatetxea</b></div>
+<div><span>Sector</span><b>Restaurante italiano</b></div>
+<div><span>Lugar</span><b>Bizkaia kalea · Zarautz</b></div>
+<div><span>Idioma</span><b>Castellano</b></div>
+<div><span>En vivo</span><b><a href="https://torinozarautz.com/" target="_blank" rel="noopener">torinozarautz.com</a></b></div>
+</div>
+
+<section class="cs-resumen reveal" aria-label="Resumen del caso">
+<div><p class="cs-resumen__t">Qué necesitaban</p><p>Un restaurante italiano de Zarautz, en Bizkaia kalea, necesitaba una web en su propio dominio, torinozarautz.com, con la carta y sus precios, el horario y una forma clara de reservar o llamar.</p></div>
+<div><p class="cs-resumen__t">Qué hice</p><p>Una web de una página pensada primero para el móvil: carta con un índice por secciones que se queda fijo al bajar, horario con el día de hoy marcado, y una barra fija abajo con Llamar y Reservar. Las reservas se hacen en el sistema que el restaurante ya usa y se abre en otra pestaña.</p></div>
+<div><p class="cs-resumen__t">Cómo va</p><p>Publicada en octubre de 2026. Es pronto para hablar de llamadas o reservas y no voy a inventar cifras.</p></div>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>En el móvil se decide dónde comer: la carta y el teléfono tienen que estar siempre a mano.</h2>
+<p>La parte del móvil es la que más he cuidado. Estas son las tres cosas que lo hacen cómodo, comprobadas en la web publicada.</p>
+</div>
+
+<div class="cs-pieza reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">01 · Llamar o reservar sin buscar</span>
+<h3>Una barra fija con dos botones</h3>
+<p>Mientras se baja por la página, abajo siguen a la vista Llamar y Reservar, y arriba una cabecera con Carta y Reservar. En el ordenador, un botón flotante con el número de teléfono.</p>
+</div>
+<div class="cs-captura cs-captura--movil"><picture><source srcset="assets/casos/torino/m-portada.webp" type="image/webp"/><img src="assets/casos/torino/m-portada.webp" alt="Web de restaurante en el móvil con la barra fija de Llamar y Reservar, caso Torino en Zarautz" width="780" height="1688" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza cs-pieza--inv reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">02 · La carta, por secciones</span>
+<h3>Con precios y un índice que no se pierde</h3>
+<p>Menú del día, entrantes, pasta fresca, pasta rellena, pizzas, parrilla, postres y bodega, cada plato con su precio en euros y, casi siempre, su descripción. Un índice de pestañas se queda fijo arriba y lleva a cada sección; varios platos llevan su foto.</p>
+</div>
+<div class="cs-captura cs-captura--movil"><picture><source srcset="assets/casos/torino/m-pasta.webp" type="image/webp"/><img src="assets/casos/torino/m-pasta.webp" alt="Carta de restaurante con precios en el móvil e índice de secciones fijo, web de Torino" width="780" height="1688" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">03 · Horario y cómo llegar</span>
+<h3>El día de hoy, marcado</h3>
+<p>El horario por días deja claro cuándo está abierto y marca el día de hoy. Debajo, la dirección, el teléfono, el Instagram del restaurante y un enlace para abrir la ruta en Google Maps.</p>
+</div>
+<div class="cs-captura cs-captura--movil"><picture><source srcset="assets/casos/torino/m-llegar.webp" type="image/webp"/><img src="assets/casos/torino/m-llegar.webp" alt="Horario, dirección, teléfono y enlace a Google Maps de un restaurante de Zarautz en el móvil" width="780" height="1688" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza cs-pieza--inv reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">04 · Y en el ordenador</span>
+<h3>La misma carta, con más aire</h3>
+<p>En pantalla grande, la cabecera pasa a llevar el menú y el teléfono, y la carta se lee con títulos grandes en los mismos colores del restaurante: ciruela, naranja y mostaza.</p>
+</div>
+<div class="cs-captura"><picture><source srcset="assets/casos/torino/d-carta.webp" type="image/webp"/><img src="assets/casos/torino/d-carta.webp" alt="Sección de la carta de la web del restaurante Torino en un ordenador" width="1600" height="1000" loading="lazy"/></picture></div>
+</div>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>Qué debe tener la web de un restaurante.</h2>
+<p>Si tienes un restaurante, en la guía <a href="web-para-restaurante-hosteleria.html">web para restaurante: carta, reservas y qué debe tener</a> explico qué incluir y por qué. Si prefieres reservas propias, mira <a href="reservas-online-sin-comisiones.html">reservas online sin comisiones</a>. Trabajo desde Tolosa y hago <a href="zonas/zarautz.html">páginas web en Zarautz</a> y por toda Gipuzkoa; los planes y precios están en <a href="precios.html">precios</a>.</p>
+</div>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>Y lo que no se ve, también.</h2>
+</div>
+<ul class="cs-incluye reveal">
+<li><b>Su propio dominio</b>torinozarautz.com, que apunta a la web nueva.</li>
+<li><b>Reservar, donde ya reservan</b>Los botones de Reservar abren la página de reservas del restaurante en otra pestaña.</li>
+<li><b>Mapa a un toque</b>Enlace para abrir la ruta en Google Maps desde el móvil.</li>
+<li><b>Instagram y teléfono</b>Enlaces directos a su Instagram y a llamar, sin copiar números.</li>
+<li><b>Aviso legal, privacidad y cookies</b>Cada uno en su página, como pide la ley.</li>
+</ul>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>Preguntas sobre esta web.</h2>
+<p><b>¿Qué web hiciste para Torino?</b><br/>Una web de una página para su restaurante italiano de Zarautz, en torinozarautz.com: carta con precios por secciones, horario con el día de hoy marcado y botones de llamar y reservar siempre a mano en el móvil.</p>
+<p><b>¿Dónde reservan los clientes?</b><br/>Los botones de Reservar abren en otra pestaña el sistema de reservas que el restaurante ya usaba.</p>
+<p><b>¿Puedo tener algo parecido para mi restaurante?</b><br/>Sí. Te preparo una muestra con tu negocio y te doy el precio por escrito antes de empezar.</p>
+</div>
+</section>
+
+<section class="cs-cta reveal">
+<div>
+<h2>¿Tienes un restaurante y quieres que te llamen o reserven desde el móvil?</h2>
+<p>Te preparo una muestra con tu negocio y te doy el precio por escrito antes de empezar. Tú decides si seguimos.</p>
+</div>
+<div class="cs-cta__acts">
+<a class="btn btn--light btn--lg" href="index.html#prueba">Pedir una muestra gratis</a>
+<a class="btn btn--lg" style="--btn-bg:transparent;--btn-fg:#f6f1e7;border:1px solid rgba(246,241,231,.3)" href="trabajos.html">Ver más trabajos</a>
+</div>
+</section>
+</div>
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__col footer__col--brand">
+<a href="index.html" class="footer__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="footer__logo-img" width="320" height="86"/></a>
+<p class="footer__desc" data-t="foot_desc">Webs a medida para negocios locales.</p>
+<ul class="foot-contacto">
+<li><a href="https://wa.me/34611497409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a></li>
+<li><a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>611 49 74 09</span></a></li>
+<li><a class="js-mail" data-u="contactoiwebstudio" data-d="gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="ft_correo">Correo</span></a></li>
+<li><a href="https://instagram.com/oi.webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a></li>
+</ul>
+</div>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_secciones">Secciones</span></summary>
+<ul>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="trabajos.html" data-t="foot_portfolio">Portfolio</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_servicios">Servicios</span></summary>
+<ul>
+<li><a href="precios.html#plan-una" data-t="ft_s1">Web de una página ·&nbsp;420&nbsp;€</a></li>
+<li><a href="precios.html#plan-web" data-t="ft_s2">Web con secciones ·&nbsp;540&nbsp;€</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="ft_s6">SEO y presencia en Google ·&nbsp;120&nbsp;€</a></li>
+<li><a href="precios.html" data-t="ft_s3">Tienda online ·&nbsp;880&nbsp;€</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="ft_s5">Reservas online sin comisiones</a></li>
+<li><a href="automatizaciones.html" data-t="ft_auto">Automatizaciones para negocios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="ft_ia">IA para negocios en Gipuzkoa</a></li>
+<li><a href="branding.html" data-t="ft_brand">Branding y diseño de logos</a></li>
+<li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
+<li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
+<li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
+<li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_guias">Guías</span></summary>
+<ul>
+<li><a href="precio-diseno-web-profesional.html">Cuánto cuesta una web profesional</a></li>
+<li><a href="pagina-web-para-autonomos.html">Página web para autónomos</a></li>
+<li><a href="landing-page-o-web-completa.html">Landing o web completa</a></li>
+<li><a href="como-crear-pagina-web-negocio-paso-a-paso.html">Crear la web de tu negocio</a></li>
+<li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
+<li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_zonas">Dónde trabajo</span></summary>
+<ul class="footer__zonas">
+<li><a href="zonas/tolosaldea.html">Tolosaldea</a></li>
+<li><a href="zonas/buruntzaldea.html">Buruntzaldea</a></li>
+<li><a href="zonas/donostialdea.html">Donostialdea</a></li>
+<li><a href="zonas/oarsoaldea.html">Oarsoaldea</a></li>
+<li><a href="zonas/bidasoa.html">Bidasoa</a></li>
+<li><a href="zonas/goierri.html">Goierri</a></li>
+<li><a href="zonas/urola-garaia.html">Urola Garaia</a></li>
+<li><a href="zonas/urola-erdia.html">Urola Erdia</a></li>
+<li><a href="zonas/urola-kosta.html">Urola Kosta</a></li>
+<li><a href="zonas/debabarrena.html">Debabarrena</a></li>
+<li><a href="zonas/debagoiena.html">Debagoiena</a></li>
+<li><a href="diseno-web-negocios-espana.html" data-t="ft_esp">Toda España</a></li>
+<li><a href="zonas.html" data-t="ft_todas">Los 88 municipios</a></li>
+</ul>
+</details>
+</div>
+<div class="footer__bottom">
+<p>© 2026 OI Studio · <a href="legal.html" data-t="foot_legal">Aviso legal y privacidad</a></p>
+<p data-t="foot_made">Diseñado y desarrollado en Tolosa</p>
+</div>
+</div>
+<div class="footer__mark" aria-hidden="true">OI STUDIO</div>
+</footer>
+
+<script src="assets/main.js?v=22"></script>
+<script src="/assets/analitica.js?v=2" defer></script>
+</body>
+</html>

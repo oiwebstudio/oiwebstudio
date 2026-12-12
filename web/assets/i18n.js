@@ -445,6 +445,13 @@ const EU = {
   btn_presupuesto: "Aurrekontua eskatu",
   btn_muestra: "Lagin bat doan eskatu", // Itzultzaile 12/12 (salida17)
   btn_vertrabajos: "Lanak ikusi",
+  hero_precio: "Web orri baten diseinua 420 €-tan + 28 €/hileko, gehi BEZa", // Itzultzaile 12/12 (salida20)
+  hero_precio2: "Kuotak kudeaketa-panela, domeinua, ostatua eta mantentze-lanak barne hartzen ditu.", // Itzultzaile 12/12 (salida20)
+  pre_panel: "Zuk zeuk testuak, argazkiak, produktuak eta nahi duzuna editatzeko panela", // Itzultzaile 12/12 (salida20)
+  pre_masivo: "Aldaketa masibo bat (atalak berregitea, birdiseinua edo eduki asko kargatzea) aurrekontura doa.", // Itzultzaile 12/12 (salida20)
+  calc_dominio2: "Zure webgunea editatzeko panela, ostatua, domeinua, segurtasun-kopiak eta mantentze-lanak hileko 28 €-ko kuotaren barruan daude.", // Itzultzaile 12/12 (salida20)
+  pre_l1_p2: "Aurkitu, deitu edo eros zaitzaten. Webgune bakoitzak 28 €/hileko kuota du (40 €/hileko online denda), eta panela, ostatua eta domeinua barruan daude.", // Itzultzaile 12/12 (salida20)
+  pf11_a2: "Bai: webgune bakoitzak 28 €/hileko kuota dauka. Testuak, argazkiak eta produktuak editatzeko panela, ostatua, web domeinua, segurtasun-kopiak eta mantentze-lanak barne hartzen ditu, eta hilean 3 aldaketa ere egin daitezke, nik egitea nahiago baduzu. Aldaketa masibo bat aurrekontura doa. Erreserbak edo hitzorduak badituzu, gainera, horrek mantentzen ditu martxan. Iraunkortasunik gabe.", // Itzultzaile 12/12 (salida20)
   btn_whatsapp: "WhatsApp bidez idatzi",
 
   /* Hero index */
@@ -826,6 +833,10 @@ const EU = {
   caso_tag: "Benetako kasua · bezeroa",
   caso_h: "Errotatxo, Tolosako okindegia 1996tik",
   caso_p: "Hiru denda, gaztelaniaz eta euskaraz, eta irekita dagoen zuzenean esaten duen webgunea.",
+  tra_pub: "Entregatutako lanak", // Itzultzaile 12/12 (salida21)
+  tra_mue: "Laginak", // Itzultzaile 12/12 (salida21)
+  tra_honesty2: "Lehenengo seiak bezeroei emandako webguneak dira, bakoitza bere kasuarekin. Gainerakoak izena eta asmatutako datuak dituzten laginak dira.", // Itzultzaile 12/12 (salida21)
+  sx_c_queseria: "Gaztagintza", // Itzultzaile 12/12 (salida21)
   caso_go: "Ikusi kasu osoa",
   pro_c_de: "WhatsApp bidez eskatutako aldaketa",
   pro_c_txt: "Webgunearen hasierako orriko argazkia aldatuko didazu?",

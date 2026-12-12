@@ -1,0 +1,8 @@
+z_zar_a	En el propio Zarautz tengo publicada la web de Torino
+z_zar_b	Un restaurante con la carta y los botones de llamar y reservar en una sola página.
+z_hon_a	Y en Hondarribia tengo publicada la web de Beko Errota
+z_hon_b	Un restaurante con carta, bodas y eventos.
+z_ori_a	Y en Orio tengo publicada la web de Muniota
+z_ori_b	Un caserío de quesos con tienda online.
+z_and_a	Y en Andoain tengo publicada la web de Plakodur
+z_and_b	Una empresa de escayola y pladur con galería de obras.
