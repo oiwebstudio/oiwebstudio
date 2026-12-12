@@ -50,3 +50,29 @@ herramientas/demos/fotos-biciprecision.mjs
 # Capturas de trabajo de las muestras (se usan para generar las tarjetas de
 # web/assets/; no se publican).
 web/demos/muestras/*/_capturas/
+
+# Inspiración de otras webs (capturas y material de terceros): no se sube al repo público.
+herramientas/inspiracion/
+
+# Plan de negocio de Lanbide (lleva DNI y datos personales: nunca al repo público)
+plan de negocio lanbide/
+
+# Capturas sueltas en la raíz (pruebas de diseño): no se suben (repo público). Las de la web van dentro de web/.
+/*.png
+
+# Trabajo interno con nombres o teléfonos de clientes: nunca al repo público (sí de Oier 1/12/2026).
+/capturas/
+/herramientas/diseno/capturas/
+/herramientas/diseno/informes/
+/herramientas/diseno/paletas/
+
+# Ficheros de claves y sesiones (preventivo).
+claves.env
+token.json
+client_secret_*.json
+.token-*.json
+.gemini-key
+*credenciales*.json
+*.secreto
+passkeys.json
+*.pem
