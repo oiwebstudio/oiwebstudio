@@ -76,3 +76,13 @@ client_secret_*.json
 *.secreto
 passkeys.json
 *.pem
+# Herramientas internas con datos de clientes, chats o finanzas personales (Seguridad 12/12, sí de Oier 1/12): nunca al repo público.
+/herramientas/demos/auto/
+/herramientas/automatizaciones/cambios-por-audio/
+/herramientas/automatizaciones/asistente-whatsapp/
+/herramientas/automatizaciones/resumen-borrador/
+/herramientas/automatizaciones/bot-telegram/
+/herramientas/extensiones/
+/proyectos/asistente-ia/pruebas/
+/proyectos/asistente-ia/prueba-local/
+/proyectos/panel-finanzas/servidor/
