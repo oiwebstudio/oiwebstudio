@@ -169,6 +169,14 @@ export const ARTICULOS = [
 <li><strong>Horario y cómo pedir presupuesto.</strong> Un formulario corto o un botón de WhatsApp con el mensaje ya escrito.</li>
 </ul>
 
+<h2 id="oficio">Según tu oficio, cambia lo primero</h2>
+<p>La base es la misma para todos, pero lo que tiene que verse nada más entrar depende de por qué te llaman:</p>
+<ul class="check">
+<li><strong>Obras y reparaciones</strong> (fontanería, electricidad, reformas, carpintería): el teléfono a un toque, los pueblos que atiendes y fotos de trabajos terminados. Si tienes taller, mira la guía de <a href="web-para-taller-mecanico.html">web para taller mecánico</a>; si trabajas para la industria, la de <a href="web-para-empresa-industrial-gipuzkoa.html">web para empresa industrial</a>.</li>
+<li><strong>Consulta o salón con cita</strong> (fisioterapia, psicología, estética, peluquería): qué tratas, cuánto dura la sesión y cómo coger hora. Tienes las guías de <a href="web-para-fisioterapia-clinica.html">fisioterapia y clínica</a>, <a href="web-para-psicologo-consulta.html">consulta de psicología</a> y <a href="web-para-peluqueria-centro-estetica.html">peluquería y estética</a>.</li>
+<li><strong>Asesoría, clases y servicios a empresas:</strong> en qué casos puedes ayudar, contado con las palabras del cliente, y una forma sencilla de pedirte una primera llamada.</li>
+</ul>
+
 <h2 id="legal">Lo que exige la ley</h2>
 <p>Una web con actividad económica tiene que mostrar los <strong>datos identificativos del titular</strong> (nombre o denominación, domicilio, NIF y un medio de contacto), normalmente en un aviso legal. Si recoges datos con un formulario hace falta una política de privacidad, y si usas cookies de analítica o publicidad, un aviso de cookies. Es poco trabajo si se prepara desde el principio; si tienes dudas concretas, consúltalas con tu gestor.</p>
 

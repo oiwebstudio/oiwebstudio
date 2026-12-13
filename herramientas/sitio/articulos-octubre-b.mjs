@@ -118,6 +118,7 @@ ${figura("arin-desk", "arin · muestra", "Muestra de web de fisioterapia con map
 
 <h2 id="google">Y fuera de la web: la ficha de Google</h2>
 <p>En fisioterapia, la mayoría de pacientes llegan por <strong>«fisioterapeuta cerca de mí»</strong> y por el mapa. Cuida tu <a href="google-business-profile-guia.html">ficha de Google Business</a> (categoría correcta, fotos del local, horario) y pide <a href="conseguir-resenas-google-negocio-local.html">reseñas</a> a quien se quede contento, siempre sin entrar en detalles clínicos.</p>
+<p>Si pasas consulta por tu cuenta, la guía de <a href="pagina-web-para-autonomos.html">página web para autónomos</a> explica qué datos legales y qué partes básicas necesitas.</p>
 
 ${consejo("Pon en la web las preguntas que haces tú por teléfono: «¿dónde te duele?», «¿desde cuándo?». Si la web ya guía esa conversación, el paciente llega con la cita medio decidida.")}
 
