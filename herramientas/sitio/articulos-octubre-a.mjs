@@ -16,13 +16,13 @@ export const ARTICULOS_A = [
 {
   slug: "diseno-web-profesional-que-incluye",
   fecha: FECHA,
-  title: "Diseño web profesional: qué incluye y en qué se nota",
+  title: "Diseño de páginas web profesionales: qué incluye y precio",
   headline: "Diseño web profesional: qué incluye, en qué se diferencia de una plantilla y cómo reconocerlo",
-  desc: "Qué es un diseño web profesional para un negocio local: qué incluye de verdad, en qué se nota frente a una plantilla y cómo comprobarlo antes de pagar.",
+  desc: "Diseño de página web profesional para negocios locales: qué incluye, en qué se nota frente a una plantilla, cuánto cuesta y cómo comprobarlo antes de pagar.",
   ogdesc: "Qué incluye una web profesional, en qué se nota y cómo comprobarlo antes de contratar.",
   keywords: "diseño web profesional, página web profesional, web profesional, qué incluye una web profesional, diseño web a medida, web profesional negocio local",
   crumb: "Diseño web profesional",
-  h1: "Diseño web profesional: <em>qué incluye de verdad</em>",
+  h1: "Diseño de páginas web profesionales: <em>qué incluye de verdad</em>",
   lede: "«Web profesional» lo dice todo el mundo, incluso quien te monta una plantilla en una tarde. Aquí va una lista concreta de lo que debe incluir una web para llamarse así, cómo comprobarlo tú mismo y qué señales indican que te están vendiendo humo.",
   img: "etxea-desk", min: 7,
   cuerpo: `
@@ -41,6 +41,16 @@ export const ARTICULOS_A = [
 <li><strong>Dominio y alojamiento a tu nombre,</strong> con HTTPS desde el primer día.</li>
 <li><strong>Qué pasa después.</strong> Quién hace los cambios, cuánto cuesta y en cuánto tiempo.</li>
 </ul>
+
+<h2 id="tipos">Qué diseño de página web profesional necesita tu negocio</h2>
+<p>Depende de lo que tenga que hacer la web, no del tamaño del negocio:</p>
+<ul>
+<li><strong>Una sola página,</strong> si ofreces pocas cosas y lo que quieres es que te llamen o te escriban. Antes de decidir, mira <a href="landing-page-o-web-completa.html">si te basta una landing o necesitas una web completa</a>.</li>
+<li><strong>Web con secciones,</strong> si tienes varios servicios y cada uno merece su explicación, como les pasa a muchos <a href="pagina-web-para-autonomos.html">autónomos</a> y talleres.</li>
+<li><strong>Web con reservas o citas,</strong> si hoy las apuntas por teléfono. Así funcionan las <a href="reservas-online-sin-comisiones.html">reservas online sin comisiones</a>.</li>
+<li><strong>Tienda online,</strong> si vas a cobrar por internet. Aquí tienes <a href="cuanto-cuesta-tienda-online-pequeno-comercio.html">lo que cuesta una tienda online para un comercio pequeño</a>.</li>
+</ul>
+<p>Si tu clientela es de Gipuzkoa, la web tiene además que decir en qué pueblo estás y a qué zona llegas: tienes las <a href="zonas.html">páginas de diseño web por pueblo</a>.</p>
 
 <h2 id="plantilla">En qué se nota frente a una plantilla</h2>
 ${tabla(["Aspecto", "Web de plantilla", "Web profesional a medida"], [
@@ -64,7 +74,7 @@ ${figura("etxea-desk", "etxea · muestra", "Muestra de web de inmobiliaria con f
 </ol>
 
 <h2 id="precio">Cuánto cuesta una web profesional</h2>
-<p>En el mercado local verás desde unos cientos de euros hasta varios miles, según quién la haga y qué incluya. En OI Studio una web de una página cuesta 420 € + IVA y una web con secciones 540 € + IVA, con el <a href="precios.html">precio cerrado por escrito</a>. El desglose completo del mercado está en la <a href="precio-diseno-web-profesional.html">guía de precios</a>.</p>
+<p>En el mercado local verás desde unos cientos de euros hasta varios miles, según quién la haga y qué incluya. En OI Studio una web de una página cuesta 420 € + IVA y una web con secciones 540 € + IVA, con el <a href="precios.html">precio cerrado por escrito</a>. Después, cada web lleva la cuota de 28 €/mes (alojamiento, dominio, copias y hasta 3 cambios al mes, sin permanencia). El desglose completo del mercado está en la <a href="precio-diseno-web-profesional.html">guía de precios</a>.</p>
 
 ${consejo("Una web profesional se nota en lo que no tiene: ni diez fuentes distintas, ni un carrusel que nadie mira, ni cuatro formas de contactar que se pisan. Lo bueno de verdad suele ser sencillo.")}
 
