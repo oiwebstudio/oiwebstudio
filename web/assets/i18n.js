@@ -472,7 +472,7 @@ const EU = {
   hx_conf: "Errotatxok eta A.Berrik badute berea.",
   hx_lema: "Istilu gutxiago.<br/>Ikuspen handiagoa.",
   hero_lede: "Dena neurrira eta pertsona berak egina, Tolosan. Prezioa itxita eta ordainketa amaieran.",
-  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako: adimen artifizialak betiko posta eta WhatsApp-ak erantzuten ditu, erreserbak apuntatzen ditu eta oroigarriak bidaltzen ditu. Neurrira egindako webguneak eta markaren diseinua ere egiten ditut, gaztelaniaz eta euskaraz. OI Studio Tolosako web diseinuko estudio bat da.", // Itzultzaile 15/12 (salida26 + salida18-19)
+  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako: adimen artifizialak betiko mezuak eta WhatsApp-ak erantzuten ditu, eta erreserbek eta oroigarriek ezer egin beharrik gabe funtzionatzen dute. Neurrira egindako webguneak eta markaren diseinua ere egiten ditut, gaztelaniaz eta euskaraz. OI Studio Tolosako web diseinuko estudio bat da.", // Itzultzaile 15/12 (salida26 + salida18-19)
   pre_cu_p: "Argitaratu ondoren denak egunean jarrai dezan. Webgune bakoitzak kuota hori darama, epe-konpromisorik gabe.",
   tra_mu_h2: "Ireki ditzakezun lagin gehiago",
   sob_mu_h2: "Nire lagin batzuk",
