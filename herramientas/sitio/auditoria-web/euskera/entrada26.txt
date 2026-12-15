@@ -1,0 +1,5 @@
+ia_h1	Automatizo con inteligencia artificial las tareas repetitivas y hago webs bonitas que trabajan.
+ia_q1	Para negocios de Tolosa, Tolosaldea, Donostia y el resto de Gipuzkoa: la inteligencia artificial contesta los correos y los WhatsApp de siempre, apunta las reservas y manda los recordatorios.
+ia_q2	También hago webs a medida y diseño de marca, en castellano y euskera.
+ia_meta	Automatizo con inteligencia artificial las tareas repetitivas (correos, WhatsApp y reservas) y hago webs bonitas desde 420 € + IVA para negocios de Tolosa y Gipuzkoa. Precio cerrado y pago al final.
+ia_f4	¿Puede la inteligencia artificial contestar mis WhatsApp?

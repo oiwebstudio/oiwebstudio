@@ -456,7 +456,7 @@ const EU = {
 
   /* Hero index */
   hero_badge: "Proiektu berrietarako prest",
-  hero_h1: "<span class=\"hx__l1\">Negozioak digitalizatzen ditut</span> <em class=\"hx__l2\">webgune politekin, automatizazioekin eta markarekin.</em>",
+  hero_h1: "<span class=\"hx__l1\">Lan errepikakorrak adimen artifizialarekin automatizatzen ditut</span> <em class=\"hx__l2\">eta lan egiten duten webgune politak egiten ditut.</em>", // Itzultzaile 15/12 (auditoria-web salida26)
   hx_sello: "TOLOSATIK ESKUZ EGINA · ",
   hx_c1t: "48&nbsp;ORDUKO PROPOSAMENA.",
   hx_c1s: "Diseinua eta prezio itxia, konpromisorik gabe.",
@@ -472,7 +472,7 @@ const EU = {
   hx_conf: "Errotatxok eta A.Berrik badute berea.",
   hx_lema: "Istilu gutxiago.<br/>Ikuspen handiagoa.",
   hero_lede: "Dena neurrira eta pertsona berak egina, Tolosan. Prezioa itxita eta ordainketa amaieran.",
-  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako neurrira egindako webak, adimen artifizialaren automatizazioak eta markaren diseinua egiten ditut, gaztelaniaz eta euskaraz. Zure negozioarekin lagin bat prestatuko dizut eta prezioa idatziz emango dizut hasi aurretik. Zuk erabakitzen duzu jarraituko dugun. Ordainketa amaieran. OI Studio Tolosako web diseinuko estudio bat da.", // Itzultzaile 12/12 (auditoria-web salida18-19)
+  hero_quien: "<a href=\"zonas/tolosa.html\">Tolosa</a>, Tolosaldea, <a href=\"zonas/donostia-san-sebastian.html\">Donostia</a> eta Gipuzkoako gainerako lurraldeetako negozioetarako: adimen artifizialak betiko posta eta WhatsApp-ak erantzuten ditu, erreserbak apuntatzen ditu eta oroigarriak bidaltzen ditu. Neurrira egindako webguneak eta markaren diseinua ere egiten ditut, gaztelaniaz eta euskaraz. Zure negozioarekin lagin bat prestatuko dizut eta prezioa idatziz emango dizut hasi aurretik. Zuk erabakitzen duzu jarraituko dugun. Ordainketa amaieran. OI Studio Tolosako web diseinuko estudio bat da.", // Itzultzaile 15/12 (salida26 + salida18-19)
   pre_cu_p: "Argitaratu ondoren denak egunean jarrai dezan. Webgune bakoitzak kuota hori darama, epe-konpromisorik gabe.",
   tra_mu_h2: "Ireki ditzakezun lagin gehiago",
   sob_mu_h2: "Nire lagin batzuk",
@@ -1364,7 +1364,7 @@ const EU = {
   ini_f1: "Zenbat balio du webgune batek?",
   ini_f2: "Lagin bat dohainik egingo didazu?",
   ini_f3: "Erreserbarik izan dezaket komisiorik gabe?",
-  ini_f4: "Zenbat denbora behar duzu egiteko?",
+  ini_f4: "Adimen artifizialak erantzun al ditzake nire WhatsApp-ak?", // Itzultzaile 15/12
   ini_f5: "Webgunea euskaraz ere badago?",
   ini_nc: "Laguntzaileak ez du erantzuten.",
   ini_nw: "Idatz iezadazu WhatsApp bidez",

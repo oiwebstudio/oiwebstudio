@@ -47,7 +47,7 @@ const META = {
   // 22/10/2026, identidad «webs bonitas», con Itzultzaile Neuronala tal cual.
   "index.html": {
     title: "Web politak: web diseinua Tolosan eta Gipuzkoan | OI Studio",
-    desc: "Web politak 420 €-tik aurrera + BEZa, automatizazioak eta brandinga Tolosa eta Gipuzkoako negozioetarako. Prezioa itxita, proposamena 48 ordutan eta ordainketa amaieran.",
+    desc: "Lan errepikakorrak (posta elektronikoa, WhatsApp eta erreserbak) adimen artifizialarekin automatizatzen ditut eta webgune politak egiten ditut 420 € + BEZetik aurrera Gipuzkoako negozioetarako. Ordainketa amaieran.",
     // 24/10/2026, con Itzultzaile Neuronala tal cual: el alt de la imagen al compartir.
     imgAlt: "OI Studio: Tolosa eta Gipuzkoako negozioetarako neurrira egindako webguneak, ordenagailuan, tabletean eta mugikorrean erakutsiak",
   },

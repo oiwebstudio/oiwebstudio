@@ -1,0 +1,5 @@
+ia_h1	Lan errepikakorrak adimen artifizialarekin automatizatzen ditut eta lan egiten duten webgune politak egiten ditut.
+ia_q1	Tolosa, Tolosaldea, Donostia eta Gipuzkoako gainerako herrietarako: adimen artifizialak betiko posta eta WhatsApp-ak erantzuten ditu, erreserbak apuntatzen ditu eta oroigarriak bidaltzen ditu.
+ia_q2	Neurrira egindako webguneak eta markaren diseinua ere egiten ditut, gaztelaniaz eta euskaraz.
+ia_meta	Lan errepikakorrak (posta elektronikoa, WhatsApp eta erreserbak) adimen artifizialarekin automatizatzen ditut eta webgune politak egiten ditut 420 €+ BEZetik aurrera Tolosa eta Gipuzkoako negozioetarako. Prezioa itxita eta ordainketa amaieran.
+ia_f4	Adimen artifizialak erantzun al ditzake nire WhatsApp-ak?
