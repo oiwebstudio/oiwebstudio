@@ -1,0 +1,4 @@
+seo_p1_p	La dejo completa: categorías, horario, servicios, descripción en castellano y euskera, y fotos en HD.
+seo_p5_p	Enlace directo, código QR y cartel para el mostrador.
+seo_p6_p	El mismo nombre, dirección, teléfono y horario en Bing Places, Apple Maps y los sitios principales.
+seo_p4_p	Te paso en una página lo que sale en Google y en ChatGPT, antes y después.

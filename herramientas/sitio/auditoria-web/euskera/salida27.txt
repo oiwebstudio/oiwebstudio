@@ -1,0 +1,4 @@
+seo_p1_p	Osorik utziko dut: kategoriak, ordutegia, zerbitzuak, deskribapena gaztelaniaz eta euskaraz, eta argazkiak HDn.
+seo_p5_p	Zuzeneko lotura, QR kodea eta erakusmahairako kartela.
+seo_p6_p	Izen bera, helbidea, telefonoa eta ordutegia Bing Places, Apple Maps eta gune nagusietan.
+seo_p4_p	Orrialde batean pasatzen dizut Googlen eta ChatGPTn ateratzen dena, aurretik eta ondoren.
