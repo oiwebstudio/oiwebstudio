@@ -114,7 +114,7 @@ ${nav}<div class="container">
 <h1>${a.h1}</h1>
 <p class="lede">${a.lede}</p>
 <div class="art-meta">
-<span>Actualizado · ${(a.fecha || "") >= "2026-11" ? "Noviembre" : "Octubre"} 2026</span>
+<span>Actualizado · ${(a.fecha || "") >= "2026-12" ? "Diciembre" : (a.fecha || "") >= "2026-11" ? "Noviembre" : "Octubre"} 2026</span>
 <span>Lectura · ${a.min} min</span>
 <span>Por OI Studio, Tolosa</span>
 </div>
