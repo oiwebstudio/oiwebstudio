@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#ffffff"/>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self' mailto: https://wa.me"/>
+<title>Web para un estudio de arquitectura en Tolosa: caso Arkitalde</title>
+<meta name="description" content="Web en euskera y castellano para un estudio de arquitectura de Tolosa: 47 obras con página propia, filtro por tipo y fotos grandes en el móvil."/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="OI Studio"/>
+<meta property="og:url" content="https://oiwebstudio.com/caso-arkitalde.html"/>
+<meta property="og:title" content="Caso real: la web de Arkitalde, estudio de arquitectura en Tolosa"/>
+<meta property="og:description" content="47 obras ordenadas por tipo, cada una con su página, en euskera y castellano."/>
+<meta property="og:image" content="https://oiwebstudio.com/assets/casos/arkitalde/portada-desk.webp"/>
+<meta property="og:locale" content="es_ES"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://oiwebstudio.com/caso-arkitalde.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
+<link rel="stylesheet" href="assets/styles.css?v=34"/>
+<script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
+<style>
+  .cs-hero{padding:140px 0 0;}
+  .cs-crumbs{font-size:13.5px;color:var(--text-faint);}
+  .cs-crumbs a{color:inherit;}
+  .cs-crumbs a:hover{color:var(--terra-link);}
+  .cs-hero__grid{display:grid;gap:44px;align-items:center;margin-top:26px;}
+  @media(min-width:960px){.cs-hero__grid{grid-template-columns:5fr 6fr;gap:64px;}}
+  .cs-tag{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#1f5f3a;background:#e3f1e7;border-radius:999px;padding:6px 12px;}
+  .cs-tag i{width:7px;height:7px;border-radius:50%;background:#2f9e5b;}
+  .cs-hero h1{font-size:clamp(40px,5.2vw,68px);margin-top:18px;}
+  .cs-hero h1 em{font-family:"Fraunces",serif;font-style:normal;font-weight:500;color:var(--ink);background-image:linear-gradient(120deg,var(--terra-soft),var(--terra-soft));background-repeat:no-repeat;background-position:0 90%;background-size:100% 38%;}
+  .cs-lede{font-size:18.5px;line-height:1.65;color:var(--text-muted);margin-top:20px;max-width:46ch;}
+  .cs-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;}
+
+  /* Escena: la foto de la fachada con la web encima, en portátil y móvil */
+  .cs-escena{position:relative;padding:0 0 40px 0;}
+  .cs-escena__foto{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(40,30,15,.45);aspect-ratio:4/3;}
+  .cs-escena__foto img{width:100%;height:100%;object-fit:cover;display:block;}
+  .cs-escena__web{position:absolute;left:-6%;bottom:0;width:62%;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--border-strong);box-shadow:0 26px 50px -20px rgba(25,23,18,.5);}
+  .cs-escena__web b{display:flex;gap:5px;padding:8px 10px;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .cs-escena__web b i{width:7px;height:7px;border-radius:50%;background:var(--border-strong);}
+  .cs-escena__web img{display:block;width:100%;height:auto;}
+  .cs-escena__movil{position:absolute;right:-3%;bottom:-18px;width:23%;border-radius:22px;padding:5px;background:#1b1712;box-shadow:0 26px 50px -18px rgba(25,23,18,.6);}
+  .cs-escena__movil img{display:block;width:100%;height:auto;border-radius:17px;aspect-ratio:9/19;object-fit:cover;object-position:top;}
+  @media(max-width:600px){.cs-escena__web{left:-2%;width:70%;}.cs-escena__movil{right:0;width:27%;}}
+
+  /* Ficha */
+  .cs-ficha{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);margin:90px 0 0;}
+  @media(min-width:860px){.cs-ficha{grid-template-columns:repeat(5,1fr);}}
+  .cs-ficha div{padding:22px 18px 22px 0;}
+  .cs-ficha span{display:block;font-size:13px;color:var(--text-faint);}
+  .cs-ficha b{display:block;margin-top:8px;font-family:var(--font-serif);font-weight:500;font-size:21px;line-height:1.2;color:var(--ink);}
+  .cs-ficha a{color:var(--terra-link);}
+  .cs-resumen{display:grid;gap:14px;margin:44px 0 0;}
+  @media(min-width:860px){.cs-resumen{grid-template-columns:repeat(3,1fr);gap:18px;}}
+  .cs-resumen div{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 24px 26px;}
+  .cs-resumen .cs-resumen__t{font-size:13.5px;color:var(--text-faint);margin:0 0 12px;font-weight:500;line-height:1.3;}
+  .cs-resumen p{font-size:16px;line-height:1.65;color:var(--text-muted);margin:0;}
+
+  .cs-sec{padding:110px 0 0;}
+  .cs-intro{max-width:760px;}
+  .cs-intro h2{font-size:clamp(32px,4vw,50px);}
+  .cs-intro p{font-size:18px;line-height:1.7;color:var(--text-muted);margin-top:18px;}
+
+  /* Cada pieza de la web: texto + captura, alternando */
+  .cs-pieza{display:grid;gap:34px;align-items:center;margin-top:90px;}
+  @media(min-width:900px){.cs-pieza{grid-template-columns:5fr 7fr;gap:70px;}.cs-pieza--inv .cs-pieza__txt{order:2;}}
+  .cs-num{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;color:var(--terra-link);}
+  .cs-pieza h3{font-family:var(--font-serif);font-weight:500;font-size:clamp(26px,2.8vw,36px);letter-spacing:-.02em;line-height:1.1;margin-top:12px;}
+  .cs-pieza p{font-size:17px;line-height:1.7;color:var(--text-muted);margin-top:14px;max-width:44ch;}
+  .cs-captura{border-radius:14px;overflow:hidden;border:1px solid var(--border-strong);background:#fff;box-shadow:0 24px 50px -28px rgba(25,23,18,.4);}
+  .cs-captura img{display:block;width:100%;height:auto;}
+  .cs-captura--movil{max-width:300px;margin:0 auto;border-radius:30px;padding:7px;background:#1b1712;border:0;}
+  .cs-captura--movil img{border-radius:24px;aspect-ratio:9/16;object-fit:cover;object-position:top;}
+  .cs-idiomas{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px;}
+  .cs-idiomas span{font-family:var(--font-serif);font-style:normal;font-size:22px;color:var(--ink);background:var(--surface);border:1px solid var(--border-strong);border-radius:16px;padding:14px 20px;}
+  .cs-idiomas small{display:block;font-family:var(--font-mono);font-style:normal;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);margin-bottom:4px;}
+
+  /* Fotos reales */
+  .cs-fotos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px;}
+  @media(min-width:860px){.cs-fotos{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px;}
+    .cs-fotos figure:nth-child(1){grid-column:span 2;grid-row:span 2;}
+    .cs-fotos figure:nth-child(4){grid-row:span 2;}}
+  .cs-fotos figure{margin:0;border-radius:16px;overflow:hidden;position:relative;background:var(--surface-2);}
+  .cs-fotos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease);}
+  @media(max-width:859px){.cs-fotos figure{aspect-ratio:1;}.cs-fotos figure:nth-child(1){grid-column:span 2;aspect-ratio:4/3;}}
+  @media(hover:hover) and (pointer:fine){.cs-fotos figure:hover img{transform:scale(1.04);}}
+  .cs-fotos figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:600;color:#fff;background:rgba(20,16,10,.55);backdrop-filter:blur(6px);border-radius:999px;padding:5px 11px;}
+
+  .cs-incluye{display:grid;gap:12px;margin-top:34px;list-style:none;padding:0;}
+  @media(min-width:760px){.cs-incluye{grid-template-columns:repeat(3,1fr);}}
+  .cs-incluye li{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;font-size:15.5px;line-height:1.55;color:var(--text-muted);}
+  .cs-incluye b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px;}
+
+  .cs-cta{margin:120px 0 110px;background:var(--ink);color:#f6f1e7;border-radius:28px;padding:56px 40px;display:grid;gap:28px;align-items:center;overflow:hidden;position:relative;}
+  @media(min-width:900px){.cs-cta{grid-template-columns:1.4fr 1fr;padding:64px;}}
+  .cs-cta h2{color:#fff;font-size:clamp(30px,3.6vw,46px);}
+  .cs-cta h2 em{font-style:normal;color:#e0a868;}
+  .cs-cta p{color:#c9c2b2;margin-top:14px;font-size:17px;line-height:1.6;max-width:44ch;}
+  .cs-cta__acts{display:flex;flex-wrap:wrap;gap:12px;}
+  .cs-nota{font-size:13px;color:var(--text-faint);margin-top:14px;}
+  @media(prefers-reduced-motion:reduce){.cs-fotos img{transition:none;}}
+  .cs-opinion{margin:64px 0 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:clamp(28px,4vw,48px);display:grid;gap:26px;}
+  @media(min-width:900px){.cs-opinion{grid-template-columns:1.25fr 1fr;align-items:start;gap:48px;}}
+  .cs-opinion__estrellas{color:#c98a2b;font-size:18px;letter-spacing:.12em;}
+  .cs-opinion blockquote{margin:12px 0 0;font-family:var(--font-serif);font-size:clamp(22px,2.6vw,30px);line-height:1.35;letter-spacing:-.01em;color:var(--ink);}
+  .cs-opinion__trad{margin-top:16px;font-size:16px;line-height:1.65;color:var(--text-muted);}
+  .cs-opinion__trad small{display:block;margin-top:6px;font-size:12.5px;color:var(--text-faint);}
+  .cs-opinion__autor{display:flex;flex-direction:column;gap:4px;padding-top:18px;border-top:1px solid var(--border);}
+  .cs-opinion__autor b{font-size:17px;color:var(--ink);}
+  .cs-opinion__autor span{font-size:14.5px;color:var(--text-muted);}
+  .cs-opinion__mejor{font-size:15px;color:var(--text-muted);line-height:1.6;}
+  .cs-opinion__mejor b{color:var(--ink);}
+  @media(min-width:760px){.cs-fotos figure:nth-child(4){grid-row:auto;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Web para un estudio de arquitectura en Tolosa: caso Arkitalde",
+      "url": "https://oiwebstudio.com/caso-arkitalde.html",
+      "about": "Diseño y desarrollo de la web arkitalde.com, en euskera y castellano, con 47 obras y filtro por tipo",
+      "creator": { "@id": "https://oiwebstudio.com/#estudio" },
+      "image": "https://oiwebstudio.com/assets/casos/arkitalde/portada-desk.webp",
+      "inLanguage": "es",
+      "mainEntity": {
+        "@type": "ProfessionalService",
+        "name": "Arkitalde",
+        "url": "https://arkitalde.com/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Tolosa",
+          "addressRegion": "Gipuzkoa",
+          "addressCountry": "ES"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"¿Qué necesita la web de un estudio de arquitectura?","acceptedAnswer":{"@type":"Answer","text":"Que las obras se vean grandes y se encuentren rápido. En Arkitalde cada obra tiene su página con fotos, lugar, tipo y superficie, y la lista se filtra por viviendas, rehabilitación, industrial, terciario, urbanismo o concursos."}},
+        {"@type":"Question","name":"¿Se puede tener la web en euskera y castellano?","acceptedAnswer":{"@type":"Answer","text":"Sí. La web de Arkitalde abre en euskera y tiene la versión en castellano a un toque, con las 47 obras en los dos idiomas."}},
+        {"@type":"Question","name":"¿Se pierden las visitas al cambiar de web?","acceptedAnswer":{"@type":"Answer","text":"No tiene por qué. En Arkitalde las direcciones de la web anterior llevan a las páginas nuevas, así los enlaces de Google y de otras webs siguen funcionando."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://oiwebstudio.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Trabajos", "item": "https://oiwebstudio.com/trabajos.html" },
+        { "@type": "ListItem", "position": 3, "name": "Caso real: Arkitalde", "item": "https://oiwebstudio.com/caso-arkitalde.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+
+
+<div class="nav-wrap">
+<nav class="nav">
+<a href="index.html" class="nav__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="nav__logo-img" width="320" height="86"/></a>
+<ul class="nav__links">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+<li class="nav__mas"><button type="button" class="nav__mas-btn" aria-expanded="false" aria-controls="nav-mas"><span data-t="nav_mas">Más</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="nav__drop" id="nav-mas">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul></li>
+</ul>
+<div class="nav__right">
+<a href="tel:+34611497409" class="nav__phone" aria-label="Llamar al 611 49 74 09">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+<span>611 49 74 09</span>
+</a>
+<a href="contacto.html" class="btn btn--accent nav__cta" data-t="btn_presupuesto">Solicitar presupuesto</a>
+<button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="nav__toggle-a" d="M4 7h16M4 12h16M4 17h16"/><path class="nav__toggle-b" d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+</nav>
+</div>
+<div class="mobile-menu" id="menu-movil">
+<ul class="mobile-menu__main">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+<ul class="mobile-menu__sec">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul>
+<div class="mobile-menu__atajos">
+<a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="fm_llamar">Llamar</span></a>
+<a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<a href="contacto.html" class="is-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="mm_presu">Pedir presupuesto</span></a>
+</div>
+</div>
+
+<main>
+<div class="container">
+<header class="cs-hero">
+<p class="cs-crumbs"><a href="index.html">Inicio</a> / <a href="trabajos.html">Trabajos</a> / Caso real</p>
+<div class="cs-hero__grid">
+<div class="reveal">
+<span class="cs-tag"><i></i>Caso real · en vivo en arkitalde.com</span>
+<h1>Web para un estudio de arquitectura en Tolosa: 47 obras <em>que se ven en grande</em>.</h1>
+<p class="cs-lede">Arkitalde es un estudio de arquitectura y urbanismo de Tolosa, con obras en Gipuzkoa, Navarra, Bizkaia, La Rioja y Albacete. Les hice una web nueva, en euskera y castellano, donde lo primero son las obras.</p>
+<div class="cs-acts">
+<a class="btn btn--primary btn--lg" href="https://arkitalde.com/es/index.html" target="_blank" rel="noopener">Visitar arkitalde.com ↗</a>
+<a class="btn btn--ghost btn--lg" href="contacto.html">Quiero una así</a>
+</div>
+</div>
+<div class="cs-escena reveal" data-d="1">
+<div class="cs-escena__foto"><picture><source srcset="assets/casos/arkitalde/obra-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/obra-desk.webp" alt="Página de una obra en la web de Arkitalde, estudio de arquitectura de Tolosa: el pabellón Voith en Ibarra" width="1920" height="1200" loading="eager" fetchpriority="high"/></picture></div>
+<div class="cs-escena__web"><b><i></i><i></i><i></i></b><picture><source srcset="assets/casos/arkitalde/obras-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/obras-desk.webp" alt="Lista de obras de arkitalde.com con el filtro por tipo" width="1920" height="1200" /></picture></div>
+<div class="cs-escena__movil"><picture><source srcset="assets/casos/arkitalde/portada-mov.webp" type="image/webp"/><img src="assets/casos/arkitalde/portada-mov.webp" alt="Portada de la web de Arkitalde en un móvil" width="780" height="1688" /></picture></div>
+</div>
+</div>
+</header>
+
+<div class="cs-ficha reveal">
+<div><span>Cliente</span><b>Arkitalde</b></div>
+<div><span>Sector</span><b>Arquitectura y urbanismo</b></div>
+<div><span>Lugar</span><b>Tolosa · Gipuzkoa</b></div>
+<div><span>Idiomas</span><b>Euskera y castellano</b></div>
+<div><span>En vivo</span><b><a href="https://arkitalde.com/es/index.html" target="_blank" rel="noopener">arkitalde.com</a></b></div>
+</div>
+
+<section class="cs-resumen reveal" aria-label="Resumen del caso">
+<div><p class="cs-resumen__t">Qué necesitaban</p><p>Su web anterior había dejado de funcionar. Querían una nueva que enseñara su trabajo de verdad: muchas obras, de casas y caseríos a naves y planes urbanísticos, con fotos grandes y en los dos idiomas.</p></div>
+<div><p class="cs-resumen__t">Qué hice</p><p>Una web con 47 obras, cada una con su página, y una lista que se filtra por tipo. Recuperé las fotos originales de su web antigua y sumé las de su Instagram. Las direcciones viejas llevan a las páginas nuevas.</p></div>
+<div><p class="cs-resumen__t">Cómo va</p><p>La web está en vivo desde diciembre de 2026, en el alojamiento que ya tenían. Es muy reciente: no tengo cifras de visitas ni de contactos y no voy a inventarlas.</p></div>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>En un estudio de arquitectura, la web son las obras.</h2>
+<p>Quien busca arquitecto quiere ver qué ha hecho antes. Por eso la web abre con una foto a toda la pantalla y lleva en dos pasos a cualquier obra.</p>
+</div>
+
+<div class="cs-pieza reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">01 · Portada</span>
+<h3>Una obra a toda la pantalla, y la siguiente</h3>
+<p>La portada pasa por varias obras, cada una con su frase y su miniatura abajo. Encima, el nombre del estudio, lo que hace y dónde está. Un botón lleva a todas las obras.</p>
+</div>
+<div class="cs-captura"><picture><source srcset="assets/casos/arkitalde/portada-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/portada-desk.webp" alt="Portada de arkitalde.com con la foto de un caserío rehabilitado en 2026" width="1920" height="1200" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza cs-pieza--inv reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">02 · Obras con filtro</span>
+<h3>47 obras, ordenadas por tipo</h3>
+<p>La lista se filtra por viviendas, rehabilitación, industrial, terciario, planeamiento urbanístico y concursos, con el número de obras al lado de cada tipo. Las fotos van en un mosaico con el nombre, el tipo y el pueblo debajo.</p>
+</div>
+<div class="cs-captura"><picture><source srcset="assets/casos/arkitalde/obras-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/obras-desk.webp" alt="Página de obras de Arkitalde con el filtro por tipo y el mosaico de fotos" width="1920" height="1200" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">03 · Una página por obra</span>
+<h3>Foto grande, datos claros y galería</h3>
+<p>Cada obra tiene su página: foto a sangre con el nombre y el lugar, un texto corto, los datos (lugar, tipo y superficie) y la galería de fotos. Al final, otras obras para seguir mirando.</p>
+</div>
+<div class="cs-captura"><picture><source srcset="assets/casos/arkitalde/obra-datos-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/obra-datos-desk.webp" alt="Página de la obra del pabellón Voith con sus datos y fotos" width="1920" height="1200" loading="lazy"/></picture></div>
+</div>
+
+<div class="cs-pieza cs-pieza--inv reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">04 · En el móvil</span>
+<h3>Todo hacia abajo, nada de lado</h3>
+<p>En el teléfono el filtro se desliza con el dedo y las obras van una debajo de otra, cada foto con su proporción real. El teléfono del estudio está en la cabecera, a un toque.</p>
+</div>
+<div class="cs-captura cs-captura--movil"><picture><source srcset="assets/casos/arkitalde/obras-mov.webp" type="image/webp"/><img src="assets/casos/arkitalde/obras-mov.webp" alt="Lista de obras de Arkitalde en el móvil" width="780" height="1688" loading="lazy" style="aspect-ratio:auto;height:auto"/></picture></div>
+</div>
+
+<div class="cs-pieza reveal">
+<div class="cs-pieza__txt">
+<span class="cs-num">05 · Euskera primero</span>
+<h3>Abre en euskera, y en castellano a un toque</h3>
+<p>La web abre en euskera, el idioma del estudio, y el botón ES de la cabecera lleva a la misma página en castellano. Las 47 obras están en los dos idiomas.</p>
+<div class="cs-idiomas"><span><small>Euskera</small>Obrak</span><span><small>Castellano</small>Obras</span></div>
+</div>
+<div class="cs-captura"><picture><source srcset="assets/casos/arkitalde/euskera-desk.webp" type="image/webp"/><img src="assets/casos/arkitalde/euskera-desk.webp" alt="Portada de arkitalde.com en euskera" width="1920" height="1200" loading="lazy"/></picture></div>
+</div>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>Y lo que no se ve, también.</h2>
+</div>
+<ul class="cs-incluye reveal">
+<li><b>Su propia dirección</b>La web está en arkitalde.com, en el alojamiento que ya tenían.</li>
+<li><b>Sin enlaces rotos</b>Las direcciones de la web anterior llevan a las páginas nuevas.</li>
+<li><b>Fotos recuperadas</b>Las originales de su web antigua y las de su Instagram, elegidas con el estudio.</li>
+<li><b>Una página por obra</b>Cada obra con su título y su descripción, para que Google la encuentre.</li>
+<li><b>Aviso legal</b>Con los datos de la empresa en la propia web.</li>
+<li><b>Firma discreta</b>«Diseñado por OI Studio» en el pie, con enlace.</li>
+</ul>
+</section>
+
+<section class="cs-sec">
+<div class="cs-intro reveal">
+<h2>Preguntas sobre la web de un estudio de arquitectura.</h2>
+</div>
+<div class="cs-intro reveal">
+<h3 style="font-family:var(--font-serif);font-weight:500;font-size:24px;margin-top:28px">¿Qué necesita la web de un estudio de arquitectura?</h3>
+<p>Que las obras se vean grandes y se encuentren rápido. En Arkitalde cada obra tiene su página con fotos, lugar, tipo y superficie, y la lista se filtra por viviendas, rehabilitación, industrial, terciario, urbanismo o concursos.</p>
+<h3 style="font-family:var(--font-serif);font-weight:500;font-size:24px;margin-top:28px">¿Se puede tener la web en euskera y castellano?</h3>
+<p>Sí. La web de Arkitalde abre en euskera y tiene la versión en castellano a un toque, con las 47 obras en los dos idiomas. También hago <a href="zonas/tolosa.html">páginas web en Tolosa</a> y por toda <a href="zonas/tolosaldea.html">Tolosaldea</a>.</p>
+<h3 style="font-family:var(--font-serif);font-weight:500;font-size:24px;margin-top:28px">¿Se pierden las visitas al cambiar de web?</h3>
+<p>No tiene por qué. En Arkitalde las direcciones de la web anterior llevan a las páginas nuevas, así los enlaces de Google y de otras webs siguen funcionando. Los planes y sus precios están en <a href="precios.html">precios</a>.</p>
+</div>
+</section>
+
+<section class="cs-cta reveal">
+<div>
+<h2>¿Tu trabajo se ve mejor en fotos? <em>Que se vea en grande.</em></h2>
+<p>Cuéntame qué haces y te preparo una muestra con tu negocio; te doy el precio por escrito antes de empezar.</p>
+</div>
+<div class="cs-cta__acts">
+<a class="btn btn--light btn--lg" href="index.html#prueba">Pedir una muestra gratis</a>
+<a class="btn btn--lg" style="--btn-bg:transparent;--btn-fg:#f6f1e7;border:1px solid rgba(246,241,231,.3)" href="trabajos.html">Ver más trabajos</a>
+</div>
+</section>
+</div>
+</main>
+
+
+
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__col footer__col--brand">
+<a href="index.html" class="footer__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="footer__logo-img" width="320" height="86"/></a>
+<p class="footer__desc" data-t="foot_desc">Webs a medida para negocios locales.</p>
+<ul class="foot-contacto">
+<li><a href="https://wa.me/34611497409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a></li>
+<li><a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>611 49 74 09</span></a></li>
+<li><a class="js-mail" data-u="contactoiwebstudio" data-d="gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="ft_correo">Correo</span></a></li>
+<li><a href="https://instagram.com/oi.webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a></li>
+</ul>
+</div>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_secciones">Secciones</span></summary>
+<ul>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="trabajos.html" data-t="foot_portfolio">Portfolio</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_servicios">Servicios</span></summary>
+<ul>
+<li><a href="precios.html#plan-una" data-t="ft_s1">Web de una página ·&nbsp;420&nbsp;€</a></li>
+<li><a href="precios.html#plan-web" data-t="ft_s2">Web con secciones ·&nbsp;540&nbsp;€</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="ft_s6">SEO y presencia en Google ·&nbsp;120&nbsp;€</a></li>
+<li><a href="precios.html" data-t="ft_s3">Tienda online ·&nbsp;880&nbsp;€</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="ft_s5">Reservas online sin comisiones</a></li>
+<li><a href="automatizaciones.html" data-t="ft_auto">Automatizaciones para negocios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="ft_ia">IA para negocios en Gipuzkoa</a></li>
+<li><a href="branding.html" data-t="ft_brand">Branding y diseño de logos</a></li>
+<li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
+<li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
+<li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
+<li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_guias">Guías</span></summary>
+<ul>
+<li><a href="precio-diseno-web-profesional.html">Cuánto cuesta una web profesional</a></li>
+<li><a href="pagina-web-para-autonomos.html">Página web para autónomos</a></li>
+<li><a href="landing-page-o-web-completa.html">Landing o web completa</a></li>
+<li><a href="como-crear-pagina-web-negocio-paso-a-paso.html">Crear la web de tu negocio</a></li>
+<li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
+<li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_zonas">Dónde trabajo</span></summary>
+<ul class="footer__zonas">
+<li><a href="zonas/tolosaldea.html">Tolosaldea</a></li>
+<li><a href="zonas/buruntzaldea.html">Buruntzaldea</a></li>
+<li><a href="zonas/donostialdea.html">Donostialdea</a></li>
+<li><a href="zonas/oarsoaldea.html">Oarsoaldea</a></li>
+<li><a href="zonas/bidasoa.html">Bidasoa</a></li>
+<li><a href="zonas/goierri.html">Goierri</a></li>
+<li><a href="zonas/urola-garaia.html">Urola Garaia</a></li>
+<li><a href="zonas/urola-erdia.html">Urola Erdia</a></li>
+<li><a href="zonas/urola-kosta.html">Urola Kosta</a></li>
+<li><a href="zonas/debabarrena.html">Debabarrena</a></li>
+<li><a href="zonas/debagoiena.html">Debagoiena</a></li>
+<li><a href="diseno-web-negocios-espana.html" data-t="ft_esp">Toda España</a></li>
+<li><a href="zonas.html" data-t="ft_todas">Los 88 municipios</a></li>
+</ul>
+</details>
+</div>
+<div class="footer__bottom">
+<p>© 2026 OI Studio · <a href="legal.html" data-t="foot_legal">Aviso legal y privacidad</a></p>
+<p data-t="foot_made">Diseñado y desarrollado en Tolosa</p>
+</div>
+</div>
+<div class="footer__mark" aria-hidden="true">OI STUDIO</div>
+</footer>
+
+<script src="assets/main.js?v=22"></script>
+<script src="/assets/analitica.js?v=2" defer></script>
+</body>
+</html>

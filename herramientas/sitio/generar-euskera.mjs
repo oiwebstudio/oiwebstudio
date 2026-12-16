@@ -63,7 +63,7 @@ const META = {
   "trabajos.html": {
     title: "Webgune adibideak negozio lokalentzat | OI Studio",
     // 7/12/2026 (auditoría): sin número de muestras, como en castellano; con Itzultzaile Neuronala tal cual.
-    desc: "Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota eta Plakodur, eta tokiko negozioetarako sektoreko lagin nabigagarriak.",
+    desc: "Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota, Plakodur eta Arkitalde, eta tokiko negozioetarako sektoreko lagin nabigagarriak.",
   },
   "sobre-mi.html": {
     title: "OI Studio: web diseinua Tolosan ingeniaritza metodoarekin",

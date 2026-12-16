@@ -5,7 +5,7 @@
 const fs = require("fs"), path = require("path");
 const WEB = path.join(__dirname, "../../../web");
 // 12/12/2026 (plan «Más proyectos reales»): las seis primeras son los trabajos entregados, con su caso; después, el rótulo MUESTRAS y las demás.
-const PRIMERAS = ["errotatxo", "aberri", "torino", "beko-errota", "muniota", "plakodur"];
+const PRIMERAS = ["errotatxo", "aberri", "torino", "beko-errota", "muniota", "plakodur", "arkitalde"];
 // Además de las muestras de sector: los dos casos reales (van los primeros, con las demás: Oier 14/11 «no los diferencies, ponlos juntos»)
 // y las muestras anteriores que no son de un sector de la galería. Están en extras.json.
 const EXTRAS = JSON.parse(fs.readFileSync(path.join(__dirname, "extras.json"), "utf8"));

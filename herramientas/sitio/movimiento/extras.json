@@ -5,6 +5,7 @@
  {"id":"beko-errota","nombre":"BEKO ERROTA","href":"caso-beko-errota.html","sector":"Restaurante","clave":"tag_res","abre":"Ver el caso completo","claveAbre":"caso_go","nueva":false},
  {"id":"muniota","nombre":"MUNIOTA","href":"caso-muniota.html","sector":"Quesería","clave":"sx_c_queseria","abre":"Ver el caso completo","claveAbre":"caso_go","nueva":false},
  {"id":"plakodur","nombre":"PLAKODUR","href":"caso-plakodur.html","sector":"Construcción","clave":"sx_c_reformas","abre":"Ver el caso completo","claveAbre":"caso_go","nueva":false},
+ {"id":"arkitalde","nombre":"ARKITALDE","href":"caso-arkitalde.html","sector":"Arquitectura","clave":"tag_arq","abre":"Ver el caso completo","claveAbre":"caso_go","nueva":false},
  {"id":"etxea","nombre":"ETXEA","href":"/demos/muestras/etxea-inmobiliaria/","sector":"Inmobiliaria","clave":"tag_inm"},
  {"id":"pedala","nombre":"PEDALA","href":"/demos/muestras/pedala-bizikletak/","sector":"Tienda de bicis","clave":"tag_bici"},
  {"id":"ekhi","nombre":"EKHI","href":"/demos/muestras/ekhi-psikologia/","sector":"Psicología","clave":"tag_psi"},

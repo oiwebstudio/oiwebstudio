@@ -90,7 +90,7 @@ export const PARES_PAGINAS_EU = {
 
 /** Cadenas del JSON-LD (nombres de servicios, migas de pan, descripciones): solo si son el valor entero. */
 export const PARES_LD = [
-  ["Webs hechas en Tolosa: Errotatxo, A.Berri, Torino, Beko Errota, Muniota y Plakodur, y muestras navegables por sector para negocios locales.", "Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota eta Plakodur, eta tokiko negozioetarako sektoreko lagin nabigagarriak."],
+  ["Webs hechas en Tolosa: Errotatxo, A.Berri, Torino, Beko Errota, Muniota, Plakodur y Arkitalde, y muestras navegables por sector para negocios locales.", "Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota, Plakodur eta Arkitalde, eta tokiko negozioetarako sektoreko lagin nabigagarriak."],
   ["Estudio de diseño y desarrollo web con base en Tolosa (Gipuzkoa, País Vasco). No confundir con otras empresas llamadas OI Studio o Studio Oi de otros países.", "Web diseinu eta garapeneko enpresa, egoitza Tolosan (Gipuzkoa, Euskadi) duena. Ez nahastu beste herrialde batzuetako OI Studio edo Studio Oi izeneko enpresekin."],
   ["Webs bonitas para cualquier tipo de negocio.", "Web politak edozein negozio motatarako."],
   ["Diseño de webs bonitas y a medida para negocios locales de Tolosa y toda Gipuzkoa, con precio cerrado y pago al final.", "Tolosako eta Gipuzkoa osoko tokiko negozioetarako neurrira egindako webgune ederren diseinua, prezio itxiarekin eta amaieran ordainduta."],

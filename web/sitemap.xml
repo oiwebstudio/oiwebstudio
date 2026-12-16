@@ -4,7 +4,7 @@
        scripts/generar-euskera.mjs; su relación con las de castellano va
        declarada con hreflang en cada una. -->
   <url><loc>https://oiwebstudio.com/eu/index.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://oiwebstudio.com/eu/trabajos.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/eu/trabajos.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/eu/precios.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/eu/automatizaciones.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oiwebstudio.com/eu/branding.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -13,11 +13,11 @@
   <url><loc>https://oiwebstudio.com/eu/seo-posicionamiento-google.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/eu/zonas/donostia-san-sebastian.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/eu/zonas/irun.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://oiwebstudio.com/eu/zonas/tolosa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://oiwebstudio.com/eu/zonas/tolosa.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/eu/zonas/zarautz.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <url><loc>https://oiwebstudio.com/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://oiwebstudio.com/trabajos.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://oiwebstudio.com/trabajos.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://oiwebstudio.com/precios.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/zonas.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://oiwebstudio.com/automatizaciones.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -31,7 +31,7 @@
   <url><loc>https://oiwebstudio.com/programacion-web-a-medida-gipuzkoa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/sobre-mi.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/contacto.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://oiwebstudio.com/articulos.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/articulos.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/caso-errotatxo.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/seo-posicionamiento-google.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/revision-web-gratis.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -85,7 +85,7 @@
   <url><loc>https://oiwebstudio.com/web-para-clinica-veterinaria.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/cuanto-cuesta-tienda-online-pequeno-comercio.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/como-elegir-disenador-web-gipuzkoa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://oiwebstudio.com/ayudas-subvenciones-pagina-web-gipuzkoa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/ayudas-subvenciones-pagina-web-gipuzkoa.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/legal.html</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://oiwebstudio.com/zonas/tolosaldea.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/zonas/buruntzaldea.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -102,7 +102,7 @@
   <url><loc>https://oiwebstudio.com/diseno-web-bizkaia.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/diseno-web-alava-araba.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oiwebstudio.com/diseno-web-navarra.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://oiwebstudio.com/zonas/tolosa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://oiwebstudio.com/zonas/tolosa.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://oiwebstudio.com/zonas/pasaia.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oiwebstudio.com/zonas/oiartzun.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oiwebstudio.com/zonas/lezo.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -155,12 +155,13 @@
   <url><loc>https://oiwebstudio.com/caso-beko-errota.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/caso-muniota.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/caso-plakodur.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/caso-arkitalde.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/cuanto-cobra-disenador-web-freelance.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/diseno-web-euskadi-pais-vasco.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/cuanto-cuesta-un-logo.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/branding-para-negocio-pequeno.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://oiwebstudio.com/que-automatizar-negocio-pequeno.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://oiwebstudio.com/inteligencia-artificial-negocio-pequeno.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/que-automatizar-negocio-pequeno.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oiwebstudio.com/inteligencia-artificial-negocio-pequeno.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/ia-para-negocios-gipuzkoa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/ia-para-negocios-tolosa.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://oiwebstudio.com/ia-para-negocios-donostia.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
