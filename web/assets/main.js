@@ -14,8 +14,12 @@ var OI_TARDE = function (fn) {
 
 /* Contador de visitas (Cloudflare Web Analytics, 2/11/2026): sin cookies ni datos personales.
    Va aquí para estar en todas las páginas, y después de la carga para no frenar nada.
-   El token es público: viaja en la página de cualquier web que lo usa. */
-if (location.hostname === 'oiwebstudio.com') OI_TARDE(function () {
+   El token es público: viaja en la página de cualquier web que lo usa.
+   17/12: no cuenta robots de navegador (navigator.webdriver: nuestras comprobaciones con Playwright
+   inflaban la cifra) ni a Oier: abrir una vez oiwebstudio.com/?yo=1 en cada móvil u ordenador suyo. */
+try { if (/[?&]yo=1\b/.test(location.search)) localStorage.setItem('oi_yo', '1'); } catch (e) {}
+var OI_YO = false; try { OI_YO = localStorage.getItem('oi_yo') === '1'; } catch (e) {}
+if (location.hostname === 'oiwebstudio.com' && !navigator.webdriver && !OI_YO) OI_TARDE(function () {
   var s = document.createElement('script');
   s.defer = true;
   s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
