@@ -59,6 +59,7 @@ const HUB = {
   "agentes-ia-empresas-gipuzkoa": { cat: "Automatizaciones", tag: "Agentes de IA", img: "stock/art-seo-local", alt: "Persona usando el móvil en un comercio", h2: "Agentes de IA para empresas en Gipuzkoa: cuándo compensan", p: "Qué es un agente, en qué se diferencia de un chatbot, cuáles compensan en un negocio pequeño, cuánto cuestan y la ley. Con uno para probar." },
   /* Artículos diarios de seo-diario (15/12/2026) */
   "contestar-whatsapp-correos-negocio-pequeno": { cat: "Automatizaciones", tag: "WhatsApp y correo", img: "stock/art-seo-local", alt: "Persona usando el móvil en un comercio", h2: "Contestar WhatsApp y correos sin perder el día", p: "Respuestas rápidas de WhatsApp Business, plantillas de correo y dónde ayuda la IA, con tu tono." },
+  "web-no-segura-https-certificado-negocio": { cat: "Empezar", tag: "Seguridad", img: "stock/art-seo-local", alt: "Persona mirando una web en el móvil", h2: "Tu web aparece como «No segura»: qué hacer", p: "Qué significa el aviso, qué es el certificado https y cómo comprobarlo y arreglarlo en un negocio pequeño." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
@@ -87,6 +88,7 @@ const REL = {
   "ia-para-casas-rurales-gipuzkoa": ["ia-para-negocios-gipuzkoa", "google-business-profile-guia", "conseguir-resenas-google-negocio-local"],
   "agentes-ia-empresas-gipuzkoa": ["como-funciona-oi-studio-agentes-ia", "ia-para-negocios-gipuzkoa", "inteligencia-artificial-negocio-pequeno"],
   "como-funciona-oi-studio-agentes-ia": ["agentes-ia-empresas-gipuzkoa", "ia-para-negocios-gipuzkoa", "que-automatizar-negocio-pequeno"],
+  "web-no-segura-https-certificado-negocio": ["dominio-alojamiento-correo-profesional", "que-debe-tener-web-negocio-local", "mantenimiento-web-al-dia"],
   "contestar-whatsapp-correos-negocio-pequeno": ["que-automatizar-negocio-pequeno", "inteligencia-artificial-negocio-pequeno", "reservas-online-sin-comisiones"],
 };
 

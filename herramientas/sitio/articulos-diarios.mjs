@@ -65,4 +65,69 @@ ${cta("¿Quieres ver qué podrías automatizar tú?", "Dime a qué negocio te de
   ],
   cierre: `Sigue leyendo: <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a>, <a href="inteligencia-artificial-negocio-pequeno.html">inteligencia artificial para un negocio pequeño</a> y <a href="automatizaciones.html">automatizaciones para tu negocio</a>.`,
 },
+/* ------------------------------------------------------------------ 17/12/2026 · Web «No segura» */
+{
+  slug: "web-no-segura-https-certificado-negocio",
+  fecha: "2026-12-17",
+  bodyClass: "ia-pg",
+  title: "Web «No segura»: qué es el https y cómo arreglarlo",
+  headline: "Tu web aparece como «No segura»: qué significa y cómo arreglarlo",
+  desc: "Por qué el navegador marca tu web como «No segura», qué es el certificado https y cómo revisarlo en cinco minutos. Guía para negocios pequeños de Gipuzkoa.",
+  ogdesc: "Qué significa el aviso «No segura» en una web de negocio, qué es el certificado https y cómo comprobar y arreglar el tuyo paso a paso.",
+  keywords: "web no segura, https negocio, certificado ssl web, aviso no seguro chrome, arreglar web no segura, pagina web segura negocio pequeño",
+  crumb: "Web «No segura»",
+  h1: "Tu web aparece como «No segura»: qué hacer",
+  lede: "Un cliente abre tu web desde el móvil y el navegador le dice «No seguro» junto a tu dirección. No hace falta que te hayan hackeado: casi siempre es que falta un certificado. Te cuento cómo comprobarlo y arreglarlo.",
+  img: "stock/art-seo-local", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="que-es">Qué significa «No seguro»</h2>
+<p>Las direcciones de web empiezan por <strong>http</strong> o por <strong>https</strong>. La «s» final indica que la conexión va cifrada con un certificado: lo que escribe tu cliente (un nombre, un teléfono, un mensaje) no viaja a la vista de cualquiera. Cuando una web carga solo por http, los navegadores como Chrome lo marcan como «No seguro», sobre todo si hay un formulario. No quiere decir que tu web tenga un virus: quiere decir que la conexión no está protegida.</p>
+<p>Para una persona que no te conoce, un aviso así justo antes de pedirte una cita o una mesa resta confianza. Es de lo primero que arreglaría.</p>
+
+<h2 id="comprobar">Paso 1 · Comprueba el tuyo en un minuto</h2>
+<ul class="check">
+<li>Abre tu web en el móvil, escribiendo la dirección a mano. Mira si junto a ella hay un candado o el aviso «No seguro».</li>
+<li>Prueba las dos formas: con y sin «www». Las dos tienen que acabar en la misma dirección con https.</li>
+<li>Prueba también <strong>http://</strong> delante: debería saltar solo a https.</li>
+<li>Entra en una página interior (contacto, carta, precios) y mira si el candado sigue ahí.</li>
+</ul>
+
+<h2 id="causas">Paso 2 · Causas habituales</h2>
+<ul class="check">
+<li><strong>No hay certificado.</strong> Webs antiguas o alojamientos baratos que nunca lo activaron.</li>
+<li><strong>Certificado caducado.</strong> Los certificados se renuevan; si nadie lo vigila, un día caducan y el navegador muestra una página roja de advertencia.</li>
+<li><strong>Contenido mixto.</strong> La web tiene https, pero alguna imagen, tipografía o script se carga todavía por http y el candado desaparece.</li>
+<li><strong>Sin redirección.</strong> Existen las dos versiones (http y https) y Google puede encontrar la antigua.</li>
+</ul>
+
+<h2 id="arreglar">Paso 3 · Cómo se arregla</h2>
+<p>La mayoría de alojamientos actuales ofrecen certificados gratuitos (por ejemplo, de Let's Encrypt) que se activan desde el panel. Los pasos, en orden:</p>
+<ul class="check">
+<li>Activa el certificado en tu alojamiento para tu dominio, con y sin «www».</li>
+<li>Redirige todo http a https, en una sola dirección final.</li>
+<li>Cambia en la web las direcciones de imágenes y enlaces internos de http a https.</li>
+<li>Si usas Google Business Profile, redes o tarjetas, pon en ellos la dirección con https.</li>
+<li>Apunta la fecha de renovación o comprueba que se renueva sola.</li>
+</ul>
+${consejo("Si tu web la hizo otra persona y no sabes dónde está alojada, mira primero quién tiene el dominio. Es la llave de todo lo demás: lo cuento en la guía de dominio, alojamiento y correo.")}
+
+<h2 id="negocio">Por qué importa a un negocio local</h2>
+<p>Un ejemplo inventado: una casa rural de Tolosaldea con un formulario de solicitud de reserva. Si la web sale como «No segura», quien quiere reservar desde el móvil duda justo en el paso en que tiene que dejar su teléfono. Con https y un candado, esa duda desaparece. Además, Google prefiere en general las direcciones https, así que también ayuda a que te encuentren.</p>
+<p>En mis webs el https va incluido y la web queda publicada así; está en la <a href="mantenimiento-web-al-dia.html">cuota de mantenimiento</a>, cuyo precio tienes en <a href="precios.html">precios</a>. Lo que falta de la lista de una web que da confianza lo resumo en <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.</p>
+${tabla(["Lo que ves", "Qué pasa", "Qué hacer"], [
+  ["«No seguro» junto a la dirección", "La web carga por http", "Activar certificado y redirigir a https"],
+  ["Página roja de advertencia", "Certificado caducado", "Renovarlo y vigilar la fecha"],
+  ["Candado tachado o aviso en la web", "Contenido mixto", "Cambiar imágenes y enlaces a https"],
+  ["Dos direcciones que cargan", "Falta la redirección", "Dejar una sola dirección final"],
+])}
+${cta("¿Quieres saber cómo está la tuya?", "Dime la dirección de tu web y te digo, sin compromiso, si tiene https bien puesto y qué más conviene revisar.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿«No seguro» significa que me han hackeado?", "No necesariamente. Casi siempre significa que la web carga por http, sin certificado, o que el certificado ha caducado. Aun así conviene arreglarlo cuanto antes."],
+    ["¿Cuánto cuesta un certificado https?", "Muchos alojamientos incluyen certificados gratuitos que se activan desde el panel. Lo importante es que esté activo, bien redirigido y que se renueve."],
+    ["¿Puedo perder visitas por no tener https?", "Puede restarte confianza al visitante, sobre todo si hay formularios, y Google prefiere en general las direcciones https. No prometo posiciones, pero es una de las primeras cosas a dejar bien."],
+  ],
+  cierre: `Sigue leyendo: <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="mantenimiento-web-al-dia.html">mantenimiento web al día</a>.`,
+},
 ];
