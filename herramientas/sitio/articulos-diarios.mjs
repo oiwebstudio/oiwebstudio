@@ -130,4 +130,55 @@ ${cta("¿Quieres saber cómo está la tuya?", "Dime la dirección de tu web y te
   ],
   cierre: `Sigue leyendo: <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="mantenimiento-web-al-dia.html">mantenimiento web al día</a>.`,
 },
+/* ------------------------------------------------------------------ 18/12/2026 · Recordatorios de cita */
+{
+  slug: "recordatorios-de-cita-menos-ausencias-negocio",
+  fecha: "2026-12-18",
+  bodyClass: "ia-pg",
+  title: "Recordatorios de cita: menos ausencias sin perseguir a nadie",
+  headline: "Recordatorios de cita: cómo evitar que te dejen plantado sin perseguir a nadie",
+  desc: "Cómo recordar las citas sin escribir una a una: confirmación al reservar, aviso por correo y un WhatsApp tipo. Guía para negocios de Gipuzkoa.",
+  ogdesc: "Confirmación al reservar, aviso previo por correo y un mensaje de WhatsApp preparado: así reduces las citas en las que nadie aparece, en un negocio pequeño.",
+  keywords: "recordatorio de cita cliente, evitar ausencias citas, no se presentan a la cita, recordatorios automaticos negocio, confirmar citas whatsapp, automatizar tareas repetitivas negocio pequeño",
+  crumb: "Recordatorios de cita",
+  h1: "Recordatorios de cita: menos ausencias sin perseguir a nadie",
+  lede: "Tienes un hueco reservado, te preparas, y la persona no aparece ni avisa. Pasa en peluquerías, clínicas, talleres y restaurantes. Casi siempre no es mala fe: se les olvidó. Te cuento cómo recordárselo sin llamar a nadie.",
+  img: "stock/art-seo-local", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="por-que">Por qué se olvidan las citas</h2>
+<p>Quien reserva con dos semanas de margen lo apunta en su cabeza, y a los tres días ya no está ahí. Un recordatorio a tiempo cuesta unos segundos y te ahorra un hueco vacío, que en un negocio pequeño es una hora de trabajo sin cobrar.</p>
+
+<h2 id="paso1">Paso 1 · Que la confirmación salga en el momento de reservar</h2>
+<p>El primer recordatorio es la propia confirmación: día, hora, dirección y cómo cambiarla o cancelarla. Si reservan desde tu web, el aviso por correo debería salir solo; si reservan por teléfono o WhatsApp, mándalo tú con un mensaje tipo que ya tengas guardado.</p>
+<p>Un ejemplo inventado: en una peluquería de Ordizia, cada cita lleva un mensaje de confirmación con una línea final: «Si no puedes venir, avísame y te cambio el hueco». Esa frase da permiso para cancelar, y una cancelación a tiempo es mucho mejor que una ausencia.</p>
+
+<h2 id="paso2">Paso 2 · Un aviso el día anterior o el mismo día</h2>
+<p>Dos formas que funcionan hoy sin programar nada:</p>
+<ul class="check">
+<li><strong>Calendario con notificación:</strong> si apuntas las citas en Google Calendar y añades al cliente como invitado, le llega un aviso por correo antes del evento.</li>
+<li><strong>WhatsApp con respuesta rápida:</strong> guardas un mensaje tipo («Hola, te recuerdo tu cita mañana a las…») y lo envías a cada cliente de mañana en cinco minutos al final del día. Es manual, pero lleva poco tiempo y se nota.</li>
+</ul>
+${consejo("Pide siempre una respuesta corta («responde OK si vienes»). Si no contestan, sabes a quién llamar y puedes ofrecer ese hueco a otra persona.")}
+
+<h2 id="ia">Dónde ayuda la IA y dónde no</h2>
+<p>La IA sirve para <strong>redactar</strong> el mensaje tipo en tu tono, en castellano o en euskera, y para proponerte variantes (más cercano, más formal). Lo que no conviene es dejar que escriba sola a tus clientes: revísalo una vez y guárdalo. Tampoco pegues en una IA nombres ni teléfonos de clientes sin saber dónde se guardan esos datos.</p>
+<p>Hoy, los avisos automáticos de mis reservas van por correo; los recordatorios por WhatsApp o SMS no forman parte de lo que ofrezco. Lo que sí está hecho lo tienes en <a href="automatizaciones.html">automatizaciones</a>.</p>
+
+<h2 id="paso3">Paso 3 · Una norma clara de cambios</h2>
+<p>Escribe en tu web y en la confirmación hasta cuándo se puede cambiar una cita («hasta 24 horas antes»). Una regla visible evita discusiones y hace que la gente avise. Si tu web aún no lo dice, <a href="reservas-online-sin-comisiones.html">reservar online sin comisiones</a> y <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> te dicen por dónde empezar.</p>
+${tabla(["Momento", "Qué mandas", "Cómo"], [
+  ["Al reservar", "Confirmación con día, hora y cómo cambiarla", "Correo automático o mensaje guardado"],
+  ["Día anterior", "Recordatorio corto con «responde OK»", "WhatsApp con texto guardado o invitación de calendario"],
+  ["Sin respuesta", "Llamada breve y hueco libre si no viene", "Tú, en dos minutos"],
+])}
+${cta("¿Quieres ver qué podrías automatizar tú?", "Dime a qué negocio te dedicas y te enseño, sin compromiso, qué tareas repetidas se pueden quitar de en medio.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Cómo evito que mis clientes no se presenten a la cita?", "Confirma al reservar, manda un aviso corto el día anterior pidiendo una respuesta y deja claro hasta cuándo se puede cambiar. Con eso se reducen las ausencias por olvido."],
+    ["¿Puedo mandar recordatorios por WhatsApp gratis?", "Sí, a mano: con WhatsApp Business guardas un mensaje tipo como respuesta rápida y lo envías a cada cliente. Es gratis y lleva pocos minutos al día."],
+    ["¿Puede la IA escribir los recordatorios?", "Puede redactar el mensaje tipo en tu tono y en el idioma que quieras. Revísalo tú una vez y no le des datos personales de clientes sin saber dónde se guardan."],
+  ],
+  cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];
