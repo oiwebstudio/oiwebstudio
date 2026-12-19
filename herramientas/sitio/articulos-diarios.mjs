@@ -181,4 +181,59 @@ ${cta("¿Quieres ver qué podrías automatizar tú?", "Dime a qué negocio te de
   ],
   cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
 },
+/* ------------------------------------------------------------------ 19/12/2026 · Publicar una web */
+{
+  slug: "como-publicar-pagina-web-negocio-checklist",
+  fecha: "2026-12-19",
+  bodyClass: "ia-pg",
+  title: "Cómo publicar una página web: checklist antes y después",
+  headline: "Cómo publicar una página web para tu negocio: checklist antes y después",
+  desc: "Qué comprobar antes de publicar tu web (dominio, https, móvil, datos) y qué hacer después (Google, ficha, sitemap). Guía para negocios de Gipuzkoa.",
+  ogdesc: "Checklist para publicar la web de tu negocio: dominio, https, móvil y datos antes; Search Console, ficha de Google y sitemap después.",
+  keywords: "como publicar una pagina web, publicar web negocio, subir una web a internet, que hacer despues de publicar una web, dar de alta web en google, search console negocio",
+  crumb: "Cómo publicar una página web",
+  h1: "Cómo publicar una página web para tu negocio",
+  lede: "Tener la web hecha no es lo mismo que tenerla publicada y encontrable. Esta checklist es la que repasaría yo antes de darle al botón y los pasos de después para que Google se entere de que existe.",
+  img: "stock/art-seo-local", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="antes">Antes de publicar: seis comprobaciones</h2>
+<ul class="check">
+<li><strong>Dominio a tu nombre.</strong> Que el dominio esté registrado a tu nombre o al de tu empresa, no al de quien te hizo la web. Es lo que te permite cambiar de proveedor sin perder la dirección. Más en <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>.</li>
+<li><strong>https activo.</strong> Abre la web y mira que el candado aparece sin avisos. Si sale «No segura», lo tienes en <a href="web-no-segura-https-certificado-negocio.html">qué hacer con una web No segura</a>.</li>
+<li><strong>Móvil primero.</strong> Ábrela en tu teléfono: ¿se lee sin hacer zoom?, ¿el teléfono y el WhatsApp se tocan y llaman?, ¿el menú se cierra?</li>
+<li><strong>Datos reales.</strong> Dirección, horario, teléfono y correo, revisados letra a letra y tal como aparecen en tu ficha de Google. Una diferencia pequeña confunde al cliente y a Google.</li>
+<li><strong>Textos y fotos propios.</strong> Sin «lorem ipsum» y sin fotos que no tengas derecho a usar. Una foto real de tu local vale más que una de banco de imágenes.</li>
+<li><strong>Aviso legal y privacidad.</strong> Si hay formulario, reservas o cookies de medición, la web tiene que decir quién eres y qué haces con los datos.</li>
+</ul>
+
+<h2 id="dia">El día de publicar</h2>
+<p>Publicar es apuntar tu dominio al sitio donde vive la web. Suele ser un cambio de DNS que tarda desde unos minutos hasta unas horas en verse en todas partes. Mientras tanto, <strong>no toques el correo</strong>: si el dominio ya tenía correo, comprueba antes que los registros de correo se mantienen, o dejarás de recibir mensajes.</p>
+<p>Un ejemplo inventado: una carpintería de Ordizia cambia su web vieja por una nueva. Antes de mover nada, apunta en un papel dónde está el dominio y cómo se llama el correo. Así, si algo se tuerce, sabe qué volver a poner.</p>
+
+<h2 id="despues">Después de publicar: lo que ayuda a que te encuentren</h2>
+<ul class="check">
+<li><strong>Google Search Console.</strong> Es gratuita. Das de alta tu dominio, subes el mapa del sitio (sitemap) y ves qué páginas ha leído Google y qué consultas te traen visitas.</li>
+<li><strong>Ficha de Google.</strong> Pon la dirección de la web en tu ficha de Google Business Profile y revisa que nombre, dirección y teléfono coinciden con la web.</li>
+<li><strong>Un título claro por página.</strong> «Peluquería en Tolosa | Nombre» dice más que «Inicio».</li>
+<li><strong>Enlaces desde donde ya estás.</strong> Redes sociales, directorios y la firma del correo. Ahí empieza a ser conocida.</li>
+</ul>
+${consejo("No esperes resultados el primer día. Google tarda en leer una web nueva: unos días hasta unas semanas. Lo que sí controlas es que todo esté bien puesto desde el principio.")}
+
+<h2 id="pasados">Una semana después</h2>
+<p>Entra en Search Console y mira si las páginas importantes aparecen como indexadas. Prueba el formulario o la reserva tú mismo con un dato falso y comprueba que te llega el aviso. Pregunta a dos clientes si les ha costado encontrar algo. Si la web se hizo «para que quede bonita» y no para que trabaje, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> te da la lista de lo que suele faltar.</p>
+${tabla(["Cuándo", "Qué haces", "Para qué"], [
+  ["Antes", "Dominio a tu nombre, https, móvil, datos y legal", "Que no haya sustos al abrir"],
+  ["El día", "Apuntar el dominio y cuidar el correo", "Que la web y los mensajes sigan funcionando"],
+  ["Después", "Search Console, ficha de Google y enlaces", "Que Google y tus clientes te encuentren"],
+])}
+${cta("¿Quieres que te la deje publicada y comprobada?", "Dime qué negocio tienes y te enseño, sin compromiso, cómo quedaría tu web.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Cuánto tarda en aparecer mi web en Google?", "Depende: desde unos días hasta unas semanas. Dar de alta el dominio en Google Search Console y subir el sitemap ayuda a que la lea antes, pero nadie puede prometer una posición."],
+    ["¿Necesito Google Search Console?", "No es obligatoria, pero es gratuita y te dice qué páginas ha leído Google y por qué consultas te encuentran. Para un negocio local es la herramienta más útil después de publicar."],
+    ["¿Qué pasa con mi correo cuando publico la web?", "Si el dominio ya tenía correo, comprueba antes de cambiar nada que sus registros se mantienen. Un cambio mal hecho puede dejarte sin recibir mensajes unas horas."],
+  ],
+  cierre: `Sigue leyendo: <a href="como-crear-pagina-web-negocio-paso-a-paso.html">cómo crear una página web para tu negocio paso a paso</a>, <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a> y <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.`,
+},
 ];

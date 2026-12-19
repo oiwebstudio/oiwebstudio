@@ -61,6 +61,7 @@ const HUB = {
   "contestar-whatsapp-correos-negocio-pequeno": { cat: "Automatizaciones", tag: "WhatsApp y correo", img: "stock/art-seo-local", alt: "Persona usando el móvil en un comercio", h2: "Contestar WhatsApp y correos sin perder el día", p: "Respuestas rápidas de WhatsApp Business, plantillas de correo y dónde ayuda la IA, con tu tono." },
   "web-no-segura-https-certificado-negocio": { cat: "Empezar", tag: "Seguridad", img: "stock/art-seo-local", alt: "Persona mirando una web en el móvil", h2: "Tu web aparece como «No segura»: qué hacer", p: "Qué significa el aviso, qué es el certificado https y cómo comprobarlo y arreglarlo en un negocio pequeño." },
   "recordatorios-de-cita-menos-ausencias-negocio": { cat: "Automatizaciones", tag: "Citas", img: "stock/art-seo-local", alt: "Persona usando el móvil en un comercio", h2: "Recordatorios de cita: menos ausencias sin perseguir a nadie", p: "Confirmación al reservar, aviso previo y un mensaje tipo de WhatsApp para que no te dejen plantado, en un negocio pequeño de Gipuzkoa." },
+  "como-publicar-pagina-web-negocio-checklist": { cat: "Empezar", tag: "Publicar", img: "stock/art-seo-local", alt: "Persona mirando una web en el móvil", h2: "Cómo publicar una página web para tu negocio", p: "Checklist de lo que comprobar antes de publicar (dominio, https, móvil, datos) y de lo que hacer después (Search Console, ficha de Google)." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
@@ -91,6 +92,7 @@ const REL = {
   "como-funciona-oi-studio-agentes-ia": ["agentes-ia-empresas-gipuzkoa", "ia-para-negocios-gipuzkoa", "que-automatizar-negocio-pequeno"],
   "web-no-segura-https-certificado-negocio": ["dominio-alojamiento-correo-profesional", "que-debe-tener-web-negocio-local", "mantenimiento-web-al-dia"],
   "recordatorios-de-cita-menos-ausencias-negocio": ["contestar-whatsapp-correos-negocio-pequeno", "reservas-online-sin-comisiones", "que-automatizar-negocio-pequeno"],
+  "como-publicar-pagina-web-negocio-checklist": ["como-crear-pagina-web-negocio-paso-a-paso", "dominio-alojamiento-correo-profesional", "que-debe-tener-web-negocio-local"],
   "contestar-whatsapp-correos-negocio-pequeno": ["que-automatizar-negocio-pequeno", "inteligencia-artificial-negocio-pequeno", "reservas-online-sin-comisiones"],
 };
 
