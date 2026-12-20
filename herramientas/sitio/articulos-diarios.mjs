@@ -236,4 +236,56 @@ ${cta("¿Quieres que te la deje publicada y comprobada?", "Dime qué negocio tie
   ],
   cierre: `Sigue leyendo: <a href="como-crear-pagina-web-negocio-paso-a-paso.html">cómo crear una página web para tu negocio paso a paso</a>, <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a> y <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.`,
 },
+/* ------------------------------------------------------------------ 20/12/2026 · Web lenta */
+{
+  slug: "web-lenta-por-que-y-que-hacer-negocio",
+  fecha: "2026-12-20",
+  bodyClass: "ia-pg",
+  title: "Web lenta: por qué tarda en cargar y qué hacer",
+  headline: "Web lenta: por qué tarda en cargar y qué puedes hacer en tu negocio",
+  desc: "Por qué la web de tu negocio tarda en abrir en el móvil (fotos pesadas, plugins, alojamiento) y qué hacer: cómo medirla y arreglarla paso a paso.",
+  ogdesc: "Fotos pesadas, demasiados plugins o un alojamiento flojo: cómo medir tu web y qué arreglar primero para que cargue rápido en el móvil.",
+  keywords: "web lenta, mi web tarda en cargar, velocidad de una web, mejorar velocidad web negocio, fotos pesadas web, pagespeed insights negocio",
+  crumb: "Web lenta",
+  h1: "Web lenta: por qué tarda en cargar y qué hacer",
+  lede: "Si tu web tarda en abrirse en el móvil, el cliente no se queda a esperar: pulsa atrás y llama al siguiente. Casi siempre la causa es una de tres, y las tres se pueden comprobar en diez minutos.",
+  img: "stock/art-seo-local", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="medir">Paso 1 · Mídela antes de tocar nada</h2>
+<p>Abre la web <strong>en tu móvil con datos</strong>, no con el wifi del negocio, y cuenta hasta cuándo ves el texto y puedes tocar un botón. Después pásale la herramienta gratuita PageSpeed Insights de Google: te da una nota para móvil y una lista de lo que más pesa. No hace falta entender todo; mira solo los tres primeros avisos.</p>
+
+<h2 id="causas">Las tres causas más habituales</h2>
+<ul class="check">
+<li><strong>Fotos demasiado pesadas.</strong> Una foto de cámara subida tal cual puede pesar varios megas. En una web basta una versión redimensionada al tamaño que se ve y en un formato moderno (WebP o AVIF).</li>
+<li><strong>Demasiados añadidos.</strong> Plugins, chats, mapas, vídeos y contadores que cargan al abrir la página. Cada uno suma peso aunque no lo veas. Deja los que de verdad usas.</li>
+<li><strong>Alojamiento flojo o mal configurado.</strong> Si el servidor tarda en responder, no hay foto que lo salve. Más en <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>.</li>
+</ul>
+<p>Un ejemplo inventado: una pastelería de Tolosa tiene en la portada diez fotos de tartas de varios megas cada una. Al reducirlas y dejar que las de más abajo carguen solo cuando se llega a ellas, la portada se abre mucho antes sin cambiar el diseño.</p>
+
+<h2 id="arreglar">Paso 2 · Arréglalo por orden</h2>
+<ol>
+<li>Reduce las fotos de la portada primero: es lo que se ve antes y lo que más pesa.</li>
+<li>Quita lo que no uses: plugins sin función, vídeos que arrancan solos, widgets repetidos.</li>
+<li>Pon las imágenes de más abajo con carga diferida, para que no se descarguen hasta que se necesitan.</li>
+<li>Vuelve a medir en el móvil y compara con la nota de antes.</li>
+</ol>
+${consejo("Cambia una cosa cada vez y mide. Si cambias cinco a la vez, no sabrás cuál ha funcionado.")}
+
+<h2 id="mantener">Paso 3 · Que no vuelva a pasar</h2>
+<p>Una web se vuelve lenta poco a poco: cada foto nueva, cada añadido. Fíjate una regla: toda foto se reduce antes de subirla. Y revisa la velocidad de vez en cuando; es parte de <a href="mantenimiento-web-al-dia.html">mantener la web al día</a>. La velocidad también cuenta para que te encuentren, pero es solo una parte: <a href="seo-posicionamiento-google.html">cómo funciona el posicionamiento en Google</a> lo explica entero, y no se puede prometer una posición.</p>
+${tabla(["Síntoma", "Causa probable", "Qué hacer"], [
+  ["La portada tarda en aparecer", "Fotos pesadas", "Reducirlas y usar WebP"],
+  ["Se mueve todo al cargar", "Añadidos que llegan tarde", "Quitar los que no uses"],
+  ["Todo va lento, también el panel", "Alojamiento", "Revisar el servidor"],
+])}
+${cta("¿Quieres que mire tu web?", "Dime cuál es y te cuento, sin compromiso, qué la frena y cómo quedaría una versión rápida.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Qué tiempo de carga es razonable?", "No hay un número mágico: lo importante es que el móvil muestre el contenido y se pueda tocar sin esperas largas. Mídelo con PageSpeed Insights y compara contigo mismo antes y después."],
+    ["¿Una web lenta me hace perder posiciones en Google?", "La velocidad es una parte de la experiencia que Google tiene en cuenta, pero no puede prometerse ninguna posición. Lo seguro es que una web lenta hace perder clientes que se van antes de leerla."],
+    ["¿Puedo arreglarlo yo sin saber de webs?", "Lo más importante, reducir las fotos antes de subirlas y quitar añadidos que no uses, sí. Si el problema es el alojamiento o el diseño, conviene que lo mire quien la mantiene."],
+  ],
+  cierre: `Sigue leyendo: <a href="mantenimiento-web-al-dia.html">mantener la web al día</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="web-no-segura-https-certificado-negocio.html">qué hacer con una web No segura</a>.`,
+},
 ];
