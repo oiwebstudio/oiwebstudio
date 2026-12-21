@@ -136,33 +136,16 @@
     });
   });
 
-  /* 5 · Precios que cuentan hasta su valor (de 100 a 399, mismas cifras: no
-         baila el ancho). Esperan transparentes hasta verse; el texto real está
-         en la página desde el principio (Google y los lectores lo leen bien) y
-         al final se repone exacto. */
+  /* 5 · Los precios suben y aparecen con su cifra de verdad (antes contaban hasta ella y
+         durante segundo y medio se leía un precio falso; quitado el 21/12/2026). */
   const PRECIOS = '.price__amount b, .pm > b, .pk__pr, .carta__p b, .rs-precios b';
   document.querySelectorAll(PRECIOS).forEach(el => {
     if (el.closest('.hero, header, .footer, [data-quieto]') || !abajo(el)) return;
-    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => /\d/.test(n.data) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP });
-    const nodo = w.nextNode();
-    if (!nodo) return;
-    const m = nodo.data.match(/^(\D*)(\d+)([\s\S]*)$/);
-    if (!m) return;
-    const original = nodo.data, fin = parseInt(m[2], 10);
-    if (fin < 10) return;
-    const ini = Math.pow(10, m[2].length - 1);
+    if (!/\d/.test(el.textContent)) return;
     el.classList.add('mv-cuenta');
     una(el, () => {
       el.classList.add('is-in');
-      const t0 = performance.now(), dur = 1500;
-      const paso = (t) => {
-        const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-        nodo.data = p < 1 ? m[1] + Math.round(ini + (fin - ini) * e) + m[3] : original;
-        if (p < 1) requestAnimationFrame(paso);
-        else setTimeout(() => el.classList.remove('mv-cuenta', 'is-in'), 600);
-      };
-      nodo.data = m[1] + ini + m[3];
-      requestAnimationFrame(paso);
+      setTimeout(() => el.classList.remove('mv-cuenta', 'is-in'), 1000);
     }, '0px 0px -8% 0px');
   });
 

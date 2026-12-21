@@ -22,6 +22,8 @@
       });
       if (antes) pista.insertBefore(frag, pista.firstChild); else pista.appendChild(frag);
     }
+    // La entrada (inicio.css) se escalona con --o según el puesto; se fija antes de meter las copias, que cambian ese puesto
+    orig.forEach(function (li) { li.style.setProperty('--o', getComputedStyle(li).getPropertyValue('--o').trim() || '3'); });
     copia(true); copia(false);
     fila.classList.add('is-js');
     fila.scrollLeft = 0;
@@ -61,21 +63,13 @@
     x = paso * .42;                                   // arranca con una tarjeta asomando por la izquierda, como la referencia
     pon();
 
-    // Orden de entrada: desde el centro de la pantalla hacia los lados
-    var centro = innerWidth / 2;
-    Array.prototype.forEach.call(pista.children, function (li) {
-      var r = li.getBoundingClientRect();
-      if (r.right < -50 || r.left > innerWidth + 50) return;
-      var o = Math.round(Math.abs(r.left + r.width / 2 - centro) / paso);
-      li.querySelector('.ini__in').style.setProperty('--o', o);
-    });
-    requestAnimationFrame(function () { requestAnimationFrame(function () { fila.classList.add('is-lista'); }); });
-    setTimeout(function () {
-      fila.classList.add('is-viva');
-      // Ya ha entrado: el resto de imágenes se cargan sin esperar a que asomen
+    // La entrada de las tarjetas va en inicio.css: no espera a este script
+    setTimeout(function () { fila.classList.add('is-viva'); despierta(); }, quieto ? 0 : 1400);
+    // Con la página ya cargada, el resto de imágenes se piden sin esperar a que asomen
+    function resto() { setTimeout(function () {
       Array.prototype.forEach.call(pista.querySelectorAll('img[loading="lazy"]'), function (im) { im.loading = 'eager'; });
-      despierta();
-    }, quieto ? 0 : 1900);
+    }, 1500); }
+    if (document.readyState === 'complete') resto(); else addEventListener('load', resto);
 
     // Arrastre con ratón, dedo o lápiz. Hasta 6 px cuenta como clic; a partir de ahí se arrastra.
     fila.addEventListener('pointerdown', function (e) {
@@ -260,9 +254,11 @@
     if (tit && window.OI_TITULO && window.SplitText) { try { window.OI_TITULO(tit); } catch (e) {} }
 
     var hoy = new Date(), f = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()), fechas = [];
+    // Festivos de fecha fija (mes-día): no se ofrecen para llamar
+    var FIESTAS = ['1-1', '1-6', '5-1', '7-31', '8-15', '10-12', '11-1', '12-6', '12-8', '12-25'];
     while (fechas.length < 5) {
       f = new Date(f.getFullYear(), f.getMonth(), f.getDate() + 1);
-      if (f.getDay() !== 0 && f.getDay() !== 6) fechas.push(f);
+      if (f.getDay() !== 0 && f.getDay() !== 6 && FIESTAS.indexOf((f.getMonth() + 1) + '-' + f.getDate()) < 0) fechas.push(f);
     }
     // En euskera no se usa Intl: muchos navegadores (Chrome entre ellos) no traen el euskera y sacarían la fecha en castellano.
     // Días, meses y orden salen de Itzultzaile Neuronala (herramientas/sitio/inicio/fechas-eu.json); las abreviaturas son las de Euskaltzaindia.

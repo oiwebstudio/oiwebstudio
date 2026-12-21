@@ -1,0 +1,1 @@
+ap_lede_21dic	Automatizo las reservas y las citas, los correos y mensajes que se repiten, tu ficha de Google y la respuesta a tus reseñas, para que atiendas mejor con menos trabajo.

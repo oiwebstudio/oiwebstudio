@@ -37,7 +37,7 @@
 .sl-av::before{content:"i";color:#a35a00;}
 .sl-ok::before{content:"✓";color:#147a4c;}
 .sl-salida{min-height:240px;margin:0;padding:18px;background:var(--ink);color:#f4efe2;border-radius:14px;font-family:var(--font-mono);font-size:12.5px;line-height:1.55;overflow:auto;max-height:420px;white-space:pre;tab-size:2;}
-.sl-salida--pend{opacity:.55;}
+.sl-salida--pend{color:#b9b3a4;}
 .sl__copiar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px;}
 .sl__copiar .btn[disabled]{opacity:.45;cursor:not-allowed;}
 .sl-copiado{font-size:14px;color:var(--ink);font-weight:600;}

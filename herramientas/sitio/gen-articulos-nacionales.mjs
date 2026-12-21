@@ -99,7 +99,7 @@ export function pagina(a) {
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <link rel="manifest" href="/site.webmanifest"/>
-${fuentes}<link rel="stylesheet" href="assets/styles.css?v=34"/>
+${fuentes}<link rel="stylesheet" href="assets/styles.css?v=35"/>
 <script>if(location.protocol==='http:'&&/(^|\\.)oiwebstudio\\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
 ${estilos}
 <script type="application/ld+json">
@@ -135,7 +135,7 @@ ${a.faq.map(([q, r]) => `<details>\n<summary>${q}</summary>\n<p>${r}</p>\n</deta
 
 </main>
 
-${pie}<script src="assets/main.js?v=22"></script>
+${pie}<script src="assets/main.js?v=23"></script>
 ${wa}</body>
 </html>
 `;

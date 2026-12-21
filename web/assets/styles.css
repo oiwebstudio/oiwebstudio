@@ -1499,6 +1499,7 @@ summary:focus-visible,
    Ahí vuelve el terracota de marca, que sobre --dark da 5,45:1. */
 .dark-section .pillar__num,
 .dark-section .link-terra,
+.sv-zona .link-terra,
 .dark-section [class*="terra"],
 .footer .link-terra {
   color: var(--terra);
@@ -2211,7 +2212,8 @@ html.flotante-fuera .subir { bottom: calc(22px + env(safe-area-inset-bottom, 0px
 
 /* Flotantes: fuera mientras se ve la banda oscura del final (trae sus propios
    botones) y un aro claro para que el botón oscuro no se pierda sobre lo oscuro */
-html.flotante-cta .wa-float, html.flotante-cta .fmenu, html.flotante-cta .subir { opacity: 0; visibility: hidden; pointer-events: none; }
+html.flotante-cta .wa-float, html.flotante-cta .fmenu, html.flotante-cta .subir,
+html.flotante-barra .wa-float, html.flotante-barra .fmenu, html.flotante-barra .subir { opacity: 0; visibility: hidden; pointer-events: none; }
 .fmenu__toggle { box-shadow: 0 0 0 2px rgba(255,255,255,.7), 0 4px 12px rgba(9,10,15,.22), 0 14px 34px -10px rgba(9,10,15,.4); }
 
 /* Cabecera del móvil: más opaca al bajar y una veladura detrás, para que el

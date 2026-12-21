@@ -261,17 +261,10 @@ window.addEventListener('load', function () {
     });
     var cu = document.getElementById('cuota');
     if (cu) gsap.fromTo(cu, { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.35, ease: 'power3.out', clearProps: 'clipPath', scrollTrigger: { trigger: cu, start: 'top 90%', once: true } });
-    /* Precios que cuentan: el número espera transparente (el texto real sigue en la página para
-       Google) y sube desde el 70 % al llegar; antes se veía el precio, caía a 0 y volvía a contar */
+    /* Los precios suben y aparecen con su cifra de verdad. Antes contaban hasta ella y durante un segundo se leía un precio falso (21/12/2026) */
     gsap.utils.toArray('.l3 .l3-num').forEach(function (el) {
       if (el.closest('.pz-res') || !OI_ABAJO(el)) return;
-      var fin = +el.dataset.n, o = { v: Math.round(fin * 0.7) };
-      gsap.set(el, { opacity: 0 });
-      ScrollTrigger.create({ trigger: el, start: 'top 95%', once: true, onEnter: function () {
-        el.textContent = o.v;
-        gsap.to(el, { opacity: 1, duration: 0.7, ease: 'power2.out', clearProps: 'opacity' });
-        gsap.to(o, { v: fin, duration: 1.3, ease: 'power3.out', onUpdate: function () { el.textContent = Math.round(o.v); }, onComplete: function () { el.textContent = fin; } });
-      } });
+      gsap.from(el.parentElement.tagName === 'B' ? el.parentElement : el, { opacity: 0, duration: 0.9, ease: 'power2.out', clearProps: 'opacity', scrollTrigger: { trigger: el, start: 'top 95%', once: true } });
     });
     ScrollTrigger.refresh();
   }));

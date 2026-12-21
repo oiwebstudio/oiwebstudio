@@ -49,7 +49,8 @@ var OI_SOLO_ABAJO = function (fn) {
    por el procesador y se atascaba si la página estaba ocupada (3/11/2026). Lo que ya se ve no se toca. */
 var OI_TITULO = function (h) {
   if (!OI_ABAJO(h)) return;
-  var lineas = SplitText.create(h, { type: 'lines', mask: 'lines', aria: 'auto' }).lines;
+  // aria-label solo vale en encabezados: en un párrafo el lector lee las líneas tal cual
+  var lineas = SplitText.create(h, { type: 'lines', mask: 'lines', aria: /^H[1-6]$/.test(h.tagName) ? 'auto' : 'none' }).lines;
   lineas.forEach(function (l) { l.style.transform = 'translateY(105%)'; });
   var io = new IntersectionObserver(function (es) {
     if (!es[0].isIntersecting) return;
@@ -233,6 +234,16 @@ document.addEventListener('DOMContentLoaded', () => {
   // WhatsApp): mientras se ve en la parte de abajo de la pantalla, los
   // flotantes se esconden para no tapar esos botones (y el oscuro no se pierde
   // sobre el fondo oscuro).
+  // En el móvil, las barras pegadas abajo («Preguntar por WhatsApp» y el total de la calculadora)
+  // ocupan el sitio del flotante: mientras están pegadas, se aparta.
+  const barras = document.querySelectorAll('.cx__pide, .calc__flota');
+  if (barras.length) {
+    const pegada = () => document.documentElement.classList.toggle('flotante-barra', window.innerWidth < 940 && Array.from(barras).some(b => { const r = b.getBoundingClientRect(); return r.height && r.top < window.innerHeight && r.bottom > window.innerHeight - 90; }));
+    window.addEventListener('scroll', pegada, { passive: true });
+    window.addEventListener('resize', pegada, { passive: true });
+    pegada();
+  }
+
   const bandas = document.querySelectorAll('.dark-section, .cs-cta');
   if (bandas.length && 'IntersectionObserver' in window) {
     const vistas = new Set();
@@ -904,7 +915,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (hecho) return;
     hecho = true;
     var s = document.createElement('script');
-    s.src = OI_ASSETS + 'movimiento.js?v=3';
+    s.src = OI_ASSETS + 'movimiento.js?v=4';
     s.async = true;
     document.head.appendChild(s);
   };

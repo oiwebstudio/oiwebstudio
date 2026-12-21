@@ -2,6 +2,7 @@
  * Artículo del día de seo-diario (Oier 15/12/2026: «pon nuestra web como automatizar gracias a la IA tareas
  * repetitivas y también blogs»). Un artículo nuevo cada día; se añade aquí y gen-articulos-nuevos.mjs lo publica.
  * Reglas: IA solo lo que funciona hoy; sin cifras sin fuente; precios solo de precios.html; FAQ visible = JSON-LD.
+ * Imagen: ninguna que ya lleve otro de los diez últimos artículos (hay más en web/assets/stock y en las *-desk), y el alt dice lo que se ve en la foto.
  */
 import { consejo, cta, tabla } from "./gen-articulos-nacionales.mjs";
 
@@ -19,7 +20,7 @@ export const ARTICULOS_DIARIOS = [
   crumb: "Contestar WhatsApp y correos",
   h1: "Contestar WhatsApp y correos sin perder el día",
   lede: "Abres el móvil entre cliente y cliente y hay doce mensajes: horario, precio, si queda hueco el sábado. Casi siempre son las mismas cinco preguntas. Esta guía te cuenta cómo contestarlas en segundos, con tu tono y sin instalar nada raro, y qué papel tiene la IA.",
-  img: "stock/art-seo-local", min: 4,
+  img: "stock/art-redes-sociales", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="lista">Paso 1 · Apunta lo que contestas siempre igual</h2>
@@ -78,7 +79,7 @@ ${cta("¿Quieres ver qué podrías automatizar tú?", "Dime a qué negocio te de
   crumb: "Web «No segura»",
   h1: "Tu web aparece como «No segura»: qué hacer",
   lede: "Un cliente abre tu web desde el móvil y el navegador le dice «No seguro» junto a tu dirección. No hace falta que te hayan hackeado: casi siempre es que falta un certificado. Te cuento cómo comprobarlo y arreglarlo.",
-  img: "stock/art-seo-local", min: 4,
+  img: "stock/sec-pan-2", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="que-es">Qué significa «No seguro»</h2>
@@ -143,7 +144,7 @@ ${cta("¿Quieres saber cómo está la tuya?", "Dime la dirección de tu web y te
   crumb: "Recordatorios de cita",
   h1: "Recordatorios de cita: menos ausencias sin perseguir a nadie",
   lede: "Tienes un hueco reservado, te preparas, y la persona no aparece ni avisa. Pasa en peluquerías, clínicas, talleres y restaurantes. Casi siempre no es mala fe: se les olvidó. Te cuento cómo recordárselo sin llamar a nadie.",
-  img: "stock/art-seo-local", min: 4,
+  img: "stock/sec-pelu-3", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="por-que">Por qué se olvidan las citas</h2>
@@ -194,7 +195,7 @@ ${cta("¿Quieres ver qué podrías automatizar tú?", "Dime a qué negocio te de
   crumb: "Cómo publicar una página web",
   h1: "Cómo publicar una página web para tu negocio",
   lede: "Tener la web hecha no es lo mismo que tenerla publicada y encontrable. Esta checklist es la que repasaría yo antes de darle al botón y los pasos de después para que Google se entere de que existe.",
-  img: "stock/art-seo-local", min: 4,
+  img: "stock/sec-flor-2", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="antes">Antes de publicar: seis comprobaciones</h2>
@@ -249,7 +250,7 @@ ${cta("¿Quieres que te la deje publicada y comprobada?", "Dime qué negocio tie
   crumb: "Web lenta",
   h1: "Web lenta: por qué tarda en cargar y qué hacer",
   lede: "Si tu web tarda en abrirse en el móvil, el cliente no se queda a esperar: pulsa atrás y llama al siguiente. Casi siempre la causa es una de tres, y las tres se pueden comprobar en diez minutos.",
-  img: "stock/art-seo-local", min: 4,
+  img: "stock/sec-cafe-2", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="medir">Paso 1 · Mídela antes de tocar nada</h2>
@@ -301,7 +302,7 @@ ${cta("¿Quieres que mire tu web?", "Dime cuál es y te cuento, sin compromiso, 
   crumb: "Presupuestos más rápidos",
   h1: "Cómo hacer presupuestos más rápido",
   lede: "Llegas a casa a las ocho y te quedan tres presupuestos por escribir. Se quedan para el sábado, y para entonces el cliente ya ha pedido otro. Casi todo lo que escribes en ellos se repite: te cuento cómo dejarlo preparado y qué puede hacer la IA.",
-  img: "stock/art-precio-web", min: 4,
+  img: "stock/sec-taller-3", min: 4,
   area: ["Gipuzkoa"],
   cuerpo: `
 <h2 id="lista">Paso 1 · Haz tu lista de precios una sola vez</h2>
