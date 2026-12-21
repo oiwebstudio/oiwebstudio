@@ -44,33 +44,48 @@ function contenido(html) {
   return [uno(/<title>([^<]*)/i), uno(/<meta name="description" content="([^"]*)/i), texto].join("|");
 }
 
-// Fecha del último commit en que cambió ese contenido (salta los de menú, pie o versión de JS).
-function fechaContenido(ruta) {
-  const commits = git("log", "--format=%H %cs", "--", ruta).split("\n").filter(Boolean).map((l) => l.split(" "));
-  if (!commits.length) return null;
-  const leer = (lista) => {
-    const sal = execFileSync("git", ["cat-file", "--batch"], {
-      input: lista.map(([h]) => `${h}:${ruta}`).join("\n") + "\n",
-      maxBuffer: 256 * 1024 * 1024,
-    });
-    let i = 0;
-    return lista.map(() => {
-      const fin = sal.indexOf(10, i);
-      const cab = sal.subarray(i, fin).toString();
-      const n = Number(cab.split(" ")[2]);
-      if (!Number.isFinite(n)) { i = fin + 1; return null; }
-      const txt = sal.subarray(fin + 1, fin + 1 + n).toString("utf8");
-      i = fin + 1 + n + 1;
-      return contenido(txt);
-    });
-  };
-  for (let d = 0; d < commits.length; d += 11) {
-    const lista = commits.slice(d, d + 12);
-    const textos = leer(lista);
-    for (let k = 0; k < lista.length - 1; k++) if (textos[k] !== textos[k + 1]) return lista[k][1];
-    if (d + 12 >= commits.length) break;
+// Contenido de muchos "commit:ruta" con un solo git (en Windows, un git por página tardaba minutos).
+function leerBlobs(refs) {
+  const sal = execFileSync("git", ["cat-file", "--batch"], { input: refs.join("\n") + "\n", maxBuffer: 2 ** 30 });
+  let i = 0;
+  return refs.map(() => {
+    const fin = sal.indexOf(10, i);
+    const n = Number(sal.subarray(i, fin).toString().split(" ")[2]);
+    if (!Number.isFinite(n)) { i = fin + 1; return null; }
+    const txt = sal.subarray(fin + 1, fin + 1 + n).toString("utf8");
+    i = fin + 1 + n + 1;
+    return contenido(txt);
+  });
+}
+
+// ruta -> [[commit, fecha], …] de más nuevo a más viejo.
+const HISTORIA = new Map();
+{
+  let c = null;
+  for (const l of git("log", "--format=C %H %cs", "--name-only", "--", "web/*.html").split("\n")) {
+    if (l.startsWith("C ")) c = l.split(" ").slice(1);
+    else if (l) (HISTORIA.get(l) || HISTORIA.set(l, []).get(l)).push(c);
   }
-  return commits[commits.length - 1][1];
+}
+
+// Fecha del último commit en que cambió el contenido (salta los de menú, pie o versión de JS).
+const FECHAS = new Map();
+const EN_HEAD = new Map();
+function calcularFechas(rutas) {
+  let quedan = rutas.filter((r) => HISTORIA.has(r));
+  for (let d = 0; quedan.length; d += 7) {
+    const refs = quedan.flatMap((r) => HISTORIA.get(r).slice(d, d + 8).map(([h]) => `${h}:${r}`));
+    const textos = leerBlobs(refs);
+    let k = 0;
+    quedan = quedan.filter((r) => {
+      const h = HISTORIA.get(r), n = Math.min(8, h.length - d), t = textos.slice(k, k + n);
+      k += n;
+      if (d === 0) EN_HEAD.set(r, t[0]);
+      for (let j = 0; j < n - 1; j++) if (t[j] !== t[j + 1]) { FECHAS.set(r, h[d + j][1]); return false; }
+      if (d + 8 >= h.length) { FECHAS.set(r, h[h.length - 1][1]); return false; }
+      return true;
+    });
+  }
 }
 
 // Una sola llamada para saber qué ficheros tienen algo sin commitear (antes, una por página).
@@ -82,14 +97,16 @@ function fechaDe(rel) {
   if (rel.startsWith("eu/")) rel = rel.slice(3);
   const ruta = `web/${rel}`;
   if (!fs.existsSync(path.join(RAIZ, rel))) return null;
-  const cambios = !TOCADOS.has(ruta) ? [] : git("diff", "--ignore-cr-at-eol", "-U0", "--", ruta)
-    .split("\n")
-    .filter((l) => /^[+-]/.test(l) && !/^(\+\+\+|---)/.test(l) && !l.includes("analitica.js"));
-  if (cambios.length) return fs.statSync(path.join(RAIZ, rel)).mtime.toISOString().slice(0, 10);
-  return fechaContenido(ruta);
+  if (TOCADOS.has(ruta)) {
+    const ahora = fs.readFileSync(path.join(RAIZ, rel), "utf8");
+    if (contenido(ahora) !== EN_HEAD.get(ruta))
+      return fs.statSync(path.join(RAIZ, rel)).mtime.toISOString().slice(0, 10);
+  }
+  return FECHAS.get(ruta) || null;
 }
 
 let sm = fs.readFileSync(SITEMAP, "utf8");
+calcularFechas([...new Set([...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => `web/${ficheroDe(m[1]).replace(/^eu\//, "")}`))]);
 let cambiadas = 0, sinFecha = 0;
 sm = sm.replace(/(<loc>)([^<]+)(<\/loc><lastmod>)([\d-]+)(<\/lastmod>)/g, (m, a, loc, b, vieja, c) => {
   const f = fechaDe(ficheroDe(loc));

@@ -105,7 +105,8 @@ ${cta("¿Quieres un precio cerrado para tu web?", "Cuéntame tu negocio y en 48 
 
 <h2 id="euskera">Diseño web en euskera y castellano</h2>
 <p>En Euskadi, parte de tus clientes querrá leer la web en euskera y otra parte en castellano, y en varios municipios de Gipuzkoa hay ayudas para pagarla. Hacerla bien significa una página propia en cada idioma (no un traductor automático encima), etiquetas para que Google sepa qué idioma enseñar y una traducción revisada. Lo explico en <a href="web-bilingue-euskera-castellano.html">cómo hacer una web en euskera y castellano</a> y tienes la lista de <a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">ayudas abiertas en Gipuzkoa</a>.</p>
-<p>Si lo que buscas es diseño web en euskera, conviene decidirlo antes de empezar: el menú, los textos, los títulos que enseña Google y el formulario van en los dos idiomas, no solo la portada. Un caso que puedes abrir es el de <a href="caso-a-berri.html">A.Berri, una casa rural de Getaria</a>, con la web en castellano, euskera e inglés y una dirección propia para cada idioma.</p>
+<p>Si lo que buscas es diseño web en euskera, conviene decidirlo antes de empezar: el menú, los textos, los títulos que enseña Google y el formulario van en los dos idiomas, no solo la portada. El segundo idioma se presupuesta antes de empezar, en la misma propuesta por escrito.</p>
+<p>Dos webs en euskera que he hecho y puedes abrir: <a href="caso-arkitalde.html">Arkitalde, estudio de arquitectura de Tolosa</a>, que abre en euskera y tiene sus 47 obras también en castellano, y <a href="caso-a-berri.html">A.Berri, una casa rural de Getaria</a>, en castellano, euskera e inglés, con una dirección propia para cada idioma.</p>
 
 <h2 id="incluir">Qué debe incluir, sea quien sea quien la haga</h2>
 <ul class="check">
@@ -131,7 +132,7 @@ ${cta("¿Tu negocio está en Euskadi y necesita web?", "Cuéntame qué haces y d
   faq: [
     ["¿Cuánto cuesta una página web en el País Vasco?", "Depende de quién la haga: como orientación del mercado, entre 300 y 1.500 € con un freelance o estudio pequeño, y entre 1.500 y 6.000 € en una agencia. En OI Studio, web de una página 420 €, web con secciones 540 € y tienda online 880 €, más IVA, con precio cerrado, y una cuota de 28 €/mes con dominio, alojamiento, copias y hasta 3 cambios al mes; con tienda online, 40 €/mes."],
     ["¿Trabajas con negocios de Bizkaia y Álava?", "Sí, a distancia desde Tolosa, con el mismo precio y el mismo proceso: charla, propuesta en 48 horas y revisión por WhatsApp hasta publicar."],
-    ["¿Haces la web en euskera?", "Sí. Una página propia en cada idioma, con las etiquetas que Google necesita y traducción revisada. En varios municipios de Gipuzkoa hay ayudas para la web en euskera."],
+    ["¿Haces la web en euskera?", "Sí, solo en euskera o en euskera y castellano. Cada idioma lleva su propia página, con las etiquetas que Google necesita y la traducción revisada. En varios municipios de Gipuzkoa hay ayudas para la web en euskera."],
     ["¿Hay ayudas para hacer la web en Euskadi?", "En Gipuzkoa hay ayudas municipales (imagen digital, euskera en la web) con plazos que cambian cada año; las tengo reunidas en la página de ayudas. Para Bizkaia y Álava, consulta tu ayuntamiento o la Cámara de Comercio."],
   ],
   cierre: `Sigue leyendo: <a href="diseno-web-bizkaia.html">diseño web en Bizkaia</a>, <a href="diseno-web-alava-araba.html">diseño web en Álava</a> y <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>.`,
