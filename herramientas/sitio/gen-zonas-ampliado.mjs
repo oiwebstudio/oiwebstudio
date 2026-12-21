@@ -340,7 +340,7 @@ const COMARCAS = {
     texto: "El Goierri combina industria, producto local —el queso de Idiazabal, el mercado de Ordizia— y la montaña de Aralar y Aizkorri. Son clientelas distintas y se trabajan distinto: la empresa industrial necesita credibilidad, el productor necesita vender más allá del día de mercado y el negocio de montaña necesita que el excursionista lo encuentre antes de salir de casa.",
     faq: ["¿Cubres todos los municipios del Goierri?", "Con los más grandes tengo página propia y los más pequeños figuran en esta lista. El trabajo es el mismo en todos: una web proporcionada al negocio y la ficha de Google bien hecha."] },
   "Urola Garaia": { titulo: "Diseño web en Urola Garaia | Zumarraga, Urretxu y Legazpi", lede: "Zumarraga, Urretxu y Legazpi funcionan como una sola zona comercial. Una web preparada para las tres.",
-    texto: "En el Alto Urola los pueblos están pegados y comparten calle, comercio y clientela. Plantear la web solo alrededor del nombre de tu pueblo deja fuera a media clientela; lo razonable es presentarse como negocio del Alto Urola. Además, varios ayuntamientos de la zona tienen ayudas para poner la web en euskera.",
+    texto: "En el Alto Urola los pueblos están pegados y comparten calle, comercio y clientela. Plantear la web solo alrededor del nombre de tu pueblo deja fuera a media clientela; lo razonable es presentarse como negocio del Alto Urola. Además, varios ayuntamientos de la zona tienen ayudas para poner la web en euskera.", parrafo2: "Zumarraga y Urretxu casi se tocan, separadas por el río Urola, y Legazpi queda valle arriba: quien busca un fontanero, una peluquería o un sitio para comer suele mirar los tres a la vez. Por eso conviene que tu web diga en qué pueblo está tu local y hasta dónde te desplazas, con dirección y horario a la vista. Te lo cuento por pueblo en <a href=\"zumarraga.html\">Zumarraga</a>, <a href=\"urretxu.html\">Urretxu</a> y <a href=\"legazpi.html\">Legazpi</a>; si eres un taller o una empresa del metal, mira la <a href=\"../web-para-empresa-industrial-gipuzkoa.html\">web para empresa industrial</a>, y si das comidas, la <a href=\"../web-para-restaurante-hosteleria.html\">web para restaurante</a>.",
     faq: ["¿Hay ayudas para la web en el Alto Urola?", "Urretxu, Legazpi y Zumarraga convocan cada año una ayuda para la web en euskera; las de Urretxu, Legazpi y Zumarraga de 2026 cerraron el 31 de octubre. En la página de ayudas están las bases y el calendario."] },
   "Urola Erdia": { titulo: "Diseño web en Urola Erdia | Azpeitia y Azkoitia", lede: "Loiola, casco histórico e industria. Dos pueblos que se comparan, y un cliente que elige al que se ve más serio.",
     texto: "Azpeitia y Azkoitia son vecinas y a menudo compiten por el mismo cliente. Cuando alguien busca un servicio en Urola Erdia mira dos o tres opciones en Google y se queda con la que parece más seria y más fácil de contactar. Eso se juega en la ficha de Google, las reseñas y una web que cargue rápido.",
@@ -457,7 +457,7 @@ ${NAV}<header class="zh">
 <div class="zsplit">
 <div>
 <div class="zhead"><span class="k">La comarca</span><h2>Cómo se busca en ${esc(nombreComarca)}</h2></div>
-<p>${esc(c.texto)}</p>
+<p>${esc(c.texto)}</p>${c.parrafo2 ? `\n<p>${c.parrafo2}</p>` : ""}
 </div>
 <div>
 <div class="zhead"><span class="k">Dudas</span><h2>Preguntas frecuentes</h2></div>

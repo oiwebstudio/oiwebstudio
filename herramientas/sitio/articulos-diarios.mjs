@@ -288,4 +288,64 @@ ${cta("¿Quieres que mire tu web?", "Dime cuál es y te cuento, sin compromiso, 
   ],
   cierre: `Sigue leyendo: <a href="mantenimiento-web-al-dia.html">mantener la web al día</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="web-no-segura-https-certificado-negocio.html">qué hacer con una web No segura</a>.`,
 },
+/* ------------------------------------------------------------------ 21/12/2026 · Presupuestos */
+{
+  slug: "presupuestos-mas-rapidos-negocio-pequeno",
+  fecha: "2026-12-21",
+  bodyClass: "ia-pg",
+  title: "Hacer presupuestos más rápido con IA: guía",
+  headline: "Cómo hacer presupuestos más rápido en un negocio pequeño, con y sin IA",
+  desc: "Plantilla, lista de precios y un borrador con IA que tú revisas: cómo mandar presupuestos en minutos en un taller, una reforma o un catering.",
+  ogdesc: "Lista de precios, plantilla y borrador con IA revisado por ti: cómo mandar presupuestos antes en un negocio pequeño de Gipuzkoa.",
+  keywords: "hacer presupuestos rapido, presupuestos con ia, plantilla de presupuesto negocio, automatizar presupuestos, automatizar tareas repetitivas negocio pequeño",
+  crumb: "Presupuestos más rápidos",
+  h1: "Cómo hacer presupuestos más rápido",
+  lede: "Llegas a casa a las ocho y te quedan tres presupuestos por escribir. Se quedan para el sábado, y para entonces el cliente ya ha pedido otro. Casi todo lo que escribes en ellos se repite: te cuento cómo dejarlo preparado y qué puede hacer la IA.",
+  img: "stock/art-precio-web", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="lista">Paso 1 · Haz tu lista de precios una sola vez</h2>
+<p>Abre tus últimos diez presupuestos y apunta en una hoja de cálculo las líneas que se repiten: el concepto, la unidad (hora, metro, pieza, persona), tu precio sin IVA y una frase que explique qué incluye. No hace falta que esté todo; con las líneas que más salen ya has quitado casi todo el trabajo de pensar.</p>
+<p>Pon al lado la fecha en que revisaste cada precio. Un precio viejo copiado deprisa sale caro.</p>
+
+<h2 id="plantilla">Paso 2 · Una plantilla con lo que nunca cambia</h2>
+<p>En un documento o en tu programa de facturación, deja fijo lo que va en todos:</p>
+<ul class="check">
+<li><strong>Tus datos y los del cliente</strong>, número de presupuesto y fecha.</li>
+<li><strong>Las líneas</strong>, con cantidad, precio e IVA desglosado.</li>
+<li><strong>Qué no incluye.</strong> Es lo que más discusiones ahorra después.</li>
+<li><strong>Plazo, forma de pago y hasta cuándo vale</strong> el presupuesto.</li>
+<li><strong>Cómo se acepta:</strong> una respuesta por escrito con «de acuerdo» y la fecha.</li>
+</ul>
+<p>Algunos oficios tienen norma propia sobre presupuestos, como los talleres de reparación de automóviles (Real Decreto 1457/1986). Comprueba la de tu sector antes de fijar la plantilla.</p>
+
+<h2 id="datos">Paso 3 · Pide los datos una sola vez</h2>
+<p>La mayor parte del tiempo no se va en escribir, sino en preguntar. Ten un mensaje guardado, o un formulario en tu web, con las cuatro o cinco cosas que siempre necesitas: qué hay que hacer, dónde, medidas, fotos y para cuándo. En WhatsApp Business puedes guardarlo como respuesta rápida; lo explico en <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>.</p>
+
+<h2 id="ia">Dónde ayuda la IA</h2>
+<p>Con la lista y la plantilla hechas, un asistente de IA puede convertir tus notas, incluso las que dictas al móvil al salir de la visita, en un borrador ordenado y bien escrito, en castellano o en euskera. Un ejemplo inventado: en una empresa de reformas de Ordizia, quien visita la obra dicta «baño, quitar bañera, plato de ducha, alicatar dos paredes», y el borrador sale con esas líneas para ponerles medidas y precio de la lista.</p>
+<ul class="check">
+<li><strong>Los precios salen de tu lista, no de la IA.</strong> Si le dejas inventar uno, lo hará.</li>
+<li><strong>Tú revisas y envías.</strong> Sumas, medidas, IVA y condiciones se miran siempre.</li>
+<li><strong>Sin datos personales de más.</strong> Para redactar las líneas no necesita el nombre, el teléfono ni la dirección del cliente.</li>
+</ul>
+${consejo("Prueba con un presupuesto que ya enviaste: mira cuánto tardas en corregir el borrador frente a escribirlo de cero. Si no ahorras, quédate con la plantilla.")}
+
+<h2 id="seguir">Paso 4 · Que no se enfríen</h2>
+<p>Apunta cada presupuesto enviado con una fecha para volver a preguntar, a los cuatro o cinco días. Basta una columna en la misma hoja o un aviso en el calendario del móvil, y un mensaje corto: «¿Te ha llegado? Si tienes alguna duda, me dices». En <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> cuento el orden en el que yo empezaría, y en <a href="automatizaciones.html">automatizaciones</a>, lo que monto yo hoy.</p>
+${tabla(["Parte del presupuesto", "Cómo lo resuelves", "¿Usa IA?"], [
+  ["Precios", "Una lista propia con fecha de revisión", "No"],
+  ["Datos del cliente", "Mensaje guardado o formulario en tu web", "No"],
+  ["Redacción de las líneas", "Borrador a partir de tus notas, revisado por ti", "Opcional"],
+  ["Seguimiento", "Fecha en el calendario y mensaje corto", "No"],
+])}
+${cta("¿Te piden presupuestos por la web?", "Dime a qué te dedicas y te enseño cómo quedaría una web que te deje los datos ya ordenados.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Puede la IA hacer el presupuesto entero?", "No la dejaría sola. Puede ordenar tus notas y redactar las líneas, pero los precios, las medidas, el IVA y las condiciones los tienes que comprobar tú antes de enviarlo."],
+    ["¿Necesito un programa de pago?", "Para empezar no: una hoja de cálculo con tus precios y un documento como plantilla bastan. Si ya usas un programa de facturación, mira si permite guardar conceptos y plantillas."],
+    ["¿Cuánto tiempo debe valer un presupuesto?", "El que tú pongas por escrito, salvo que tu sector marque un mínimo. Pon siempre la fecha límite para no tener que mantener un precio de hace meses."],
+  ],
+  cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="recordatorios-de-cita-menos-ausencias-negocio.html">recordatorios de cita</a> y <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a>.`,
+},
 ];
