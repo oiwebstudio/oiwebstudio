@@ -1,0 +1,48 @@
+desc	¿Qué es un agente de inteligencia artificial? ¿Cuáles compensan en un negocio pequeño? ¿Cuánto cuestan y qué dice la ley?
+lede1	Un agente de inteligencia artificial es un programa que, además de contestar preguntas, hace tareas por ti.
+lede2	Yo los uso cada día en mi estudio. Aquí te cuento cuáles funcionan y cuáles no compensan, y también puedes probar uno.
+que2	Un agente, además, puede hacer tareas: leer un correo electrónico, mirar tu calendario, rellenar una hoja de cálculo, preparar una respuesta o avisar a una persona, siguiendo las reglas que tú pones.
+que3	La diferencia es importante, porque un agente trabaja con tus datos y con tus clientes. Hay que decidir muy bien qué tareas puede hacer por su cuenta y qué tareas tienes que aprobar tú.
+t1b	El chatbot contesta preguntas.
+t1c	El agente contesta preguntas y también hace tareas: lee, ordena, prepara y avisa.
+t2b	El chatbot trabaja con la información de tu negocio.
+t2c	El agente trabaja también con tus herramientas: correo electrónico, calendario, hojas de cálculo y WhatsApp.
+t3b	El chatbot puede decir algo que no es verdad.
+t3c	El agente puede hacer algo que tú no querías. Por eso, una persona tiene que aprobar las tareas importantes.
+pro2a	Sus respuestas se basan en la información de esta página web.
+pro2b	El asistente lee las páginas públicas y toma los precios únicamente de la página de precios.
+pro5	Cuando no sabe algo, te propone seguir la conversación conmigo por WhatsApp, con un resumen de lo que has preguntado.
+mio2	Uno busca negocios que tienen una página web antigua, otro revisa todos los diseños antes de enseñarlos, otro analiza cada mañana nuestra posición en Google, y cada cliente con la página web en construcción tiene su propio agente.
+mio4	Yo reviso y apruebo todas las páginas web, todos los precios y todas las respuestas antes de enviarlos a un cliente.
+mio5	Las tareas rutinarias se hacen de forma automática, con los límites que yo pongo: las publicaciones, los artículos y algunos mensajes de redes sociales y de primer contacto.
+mio6	En este artículo en castellano cuento cómo funciona todo y qué errores hemos tenido.
+h_cuales	¿Qué agentes compensan en un negocio pequeño?
+th1	El agente
+th2	El trabajo que te quita
+th3	La situación actual
+a1a	Un asistente de inteligencia artificial en tu página web
+a1b	Responde a las preguntas habituales (horario, precios y cómo llegar) a cualquier hora.
+a1c	Ya funciona: es el asistente de esta página web. El de tu página web se hace a medida.
+a2b	Ya no tienes que escribir desde cero la respuesta a cada opinión.
+a2c	Ya funciona: la inteligencia artificial escribe el borrador y tú das el visto bueno.
+a3a	Borradores de correos electrónicos y presupuestos
+a3b	Ya no tienes que escribir siempre las mismas respuestas desde cero.
+a3c	Se hace a medida: la inteligencia artificial prepara el texto, y tú lo revisas y lo envías.
+a4b	Ya no tienes que repetir veinte veces el horario y los precios.
+a5a	Un teléfono con respuesta automática
+a5b	Responde a las llamadas que no puedes atender.
+a5c	Se hace a medida, con uno de los servicios de recepcionista de inteligencia artificial que ya existen.
+a6b	Pasa las facturas de gastos a una hoja de cálculo para la gestoría.
+amed	A medida significa que lo preparo para tu caso con herramientas que ya existen y que lo probamos juntos antes de que pagues. De momento, ninguno de mis clientes tiene un agente a medida.
+h_no	¿Cuándo no compensa?
+no2a	Si la tarea se puede hacer bien con reglas fijas.
+no3a	Si el agente tiene que trabajar con datos de salud o con datos delicados.
+tip1	Te aconsejo empezar por las tareas que más se repiten y que menos riesgo tienen: las preguntas habituales y las respuestas a las reseñas de Google. Cuando eso funcione, podrás dar el siguiente paso.
+cu3	El precio de un agente a medida depende de las tareas que haga y de la herramienta que use. Analizo tu caso y te digo el precio en 24 horas. Pagas al final del trabajo, cuando el agente funciona.
+cu5b	El asistente de esta página web usa la versión gratuita de Cloudflare, que tiene un límite de mensajes al día. Para la mayoría de los negocios pequeños es suficiente.
+cu6b	Según los propios proveedores, una recepcionista telefónica de inteligencia artificial cuesta aproximadamente entre 29 y 99 euros al mes, con los minutos incluidos. Ese precio se lo pagas tú directamente al proveedor.
+cu6c	El asistente de inteligencia artificial de WhatsApp Business tiene un coste por uso, y lo cobra Meta.
+cu7a	El montaje y el mantenimiento.
+ley4	No soy abogado. Si tienes una duda concreta, consulta a tu asesor legal.
+co4	Lo probamos juntos y pagas al final del trabajo, cuando el agente funciona.
+cta1	¿Crees que un agente de inteligencia artificial puede ayudar a tu negocio?

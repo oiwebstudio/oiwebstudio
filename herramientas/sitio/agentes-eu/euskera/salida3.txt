@@ -1,0 +1,16 @@
+lede1	Adimen artifizialeko agente bat galderak erantzuten dituen eta zure alde lan egiten duen programa bat da.
+que3	Aldea handia da, agente batek zure datuekin eta bezeroekin lan egiten duelako. Oso ondo erabaki behar da zer ataza egin ditzakeen bere kontura eta zer atazek behar duten zure oniritzia.
+t1c	Agenteak galderak erantzuten ditu eta zereginak ere egiten ditu: irakurri, sailkatu, prestatu eta abisatu.
+t3c	Agenteak nahi ez zenuen zerbait egin dezake. Horregatik, zeregin garrantzitsuek pertsona baten oniritzia behar dute.
+pro2a	Laguntzailearen erantzunak web orri honetako informazioan oinarritzen dira.
+mio2	Batek web orri zahar bat duten negozioak bilatzen ditu, beste batek diseinu guztiak berrikusten ditu erakutsi aurretik, eta beste batek Googlen dugun posizioa aztertzen du goizero. Gainera, eraikitzen ari diren webgune bakoitzak bere agentea du.
+mio6	Gaztelaniazko artikulu honetan eragile horiekin nola lan egiten dudan eta zer akats izan ditugun kontatzen dut.
+a1b	Bertaratuak edozein ordutan erantzuten ditu ohiko galderak (ordutegia, prezioak eta nola iritsi).
+a3a	Posta elektronikoen zirriborroak eta aurrekontuen zirriborroak
+a5b	Zerbitzuak erantzuten die zuk erantzun ezin dituzun deiei.
+a6b	Agenteak gastuen fakturak gestoriarako kalkulu-orri batera pasatzen ditu.
+amed	Neurrira egiteak esan nahi du zure kasurako prestatzen dudala lehendik dauden tresnekin eta elkarrekin probatzen dugula ordaindu aurretik. Oraingoz, nire bezeroek ez dute neurrira egindako agenterik.
+no2a	Ez du konpentsatzen ataza arau finkoekin ondo egin badaiteke.
+no3a	Ez du konpentsatzen agenteak osasun-datuekin edo datu delikatuekin lan egin behar badu.
+cu6b	Hornitzaileen arabera, adimen artifizialeko telefono-harreragile batek 29-99 euro inguru balio du hilean, minutuak barne. Prezio hori zuk zuzenean ordaintzen diozu hornitzaileari.
+co4	Lehenengo, saiatu agentea nirekin, eta ordaindu lanaren amaieran, agenteak funtzionatzen duenean.

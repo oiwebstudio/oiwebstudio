@@ -1,0 +1,111 @@
+titulo	Gipuzkoako enpresetarako adimen artifizialeko agenteak
+desc	Zer da adimen artifizialeko agentea, zeintzuk konpentsatzen dute negozio txiki batean, zenbat balio dute eta zer dio legeak.
+desc2	Bat probatu dezakezu orri honetan.
+miga	Adimen artifizialeko agenteak
+lede1	Adimen artifizialeko agente bat zereginen bat egiten duen programa bat da, ez du erantzuten bakarrik.
+lede2	Egunero erabiltzen ditut nire estudioa eramateko, beraz, zeintzuk funtzionatzen duten eta zeintzuk ez duten konpentsatzen kontatzen dizut, eta hementxe proba dezakezu.
+act	2026ko abenduan eguneratua
+lec	7 minutuko irakurketa
+h_que	Zer da adimen artifizialeko agente bat eta zertan bereizten da chatbot batetik
+que1	Chatbot batek galderak erantzuten ditu.
+que2	Agente batek, gainera, gauzak egiten ditu: irakurri mezu elektroniko bat, begiratu zure egutegia, bete kalkulu-orri bat, prestatu erantzun bat edo abisatu pertsona bati, zuk jarritako arauei jarraituz.
+que3	Aldea garrantzitsua da, agente batek zure datuak eta bezeroak ukitzen dituelako: oso ondo erabaki behar da zer egin dezakeen bakarrik eta zer gertatu behar duen zugandik.
+t_aspecto	Alderdi hau konparatzen da.
+t1a	Zer egiten duen
+t1b	Erantzun galderak
+t1c	Erantzun eta atazak egiten ditu: irakurri, ordenatu, prestatu eta abisatu
+t2a	Zerekin lan egiten duen
+t2b	Zure negozioaz dakienarekin
+t2c	Gainera, zure tresnekin: posta elektronikoa, egutegia, kalkulu-orriak eta WhatsApp
+t3a	Zer arrisku duen
+t3b	Erantzun dezala egia ez den zerbait
+t3c	Nahi ez zenuen zerbait egin dezala. Horregatik, garrantzitsuena pertsona bat da
+h_probar	Proba ezazu hemen: web orri honetako laguntzailea
+pro1	Web orri honetan bat martxan duzu. Nik muntatu dut eta zure negozioaren web orrian jar dezakedan motor bera da.
+pro2a	Web orriak dioenari erantzuten dio, ez asmatzen denari.
+pro2b	Irakurri orri publikoak, eta prezioak prezioen orritik bakarrik ateratzen dira.
+pro3	Lehen mezutik adimen artifiziala dela dio.
+pro4	Ez ditu elkarrizketak eta IP helbideak gordetzen.
+pro5	Zerbait ez badaki, WhatsAppen gertatzen zaizu, galdetu duzunaren laburpenarekin.
+pro6	Cloudflare barruan eredu ireki batekin funtzionatzen du (Llama 3.3), hirugarrenen konturik gabe, eta euskaraz edo gaztelaniaz erantzuten du.
+h_mios	Nik egunero erabiltzen ditudan agenteak
+c1	Adimen artifizialeko 44 agente ditut.
+c2	12 sail ditut.
+c3	Lau akats izan ditugu.
+mio1	OI Studiok adimen artifizialeko 44 agenterekin funtzionatzen du, 12 sailetan banatuta: komertziala, diseinua, posizionamendua Googlen, administrazioa, saldu ostekoa eta segurtasuna, besteak beste.
+mio2	Batek negozioak bilatzen ditu web orri zaharrarekin, beste batek diseinu bakoitza berrikusten du inork ikusi baino lehen, beste batek Googleko posizionamendua begiratzen du goizero eta bezero bakoitzeko bat dago obran.
+mio3	Telegramen bot batek audioak transkribatzen dizkit eta tokatzen den lekuan apuntatzen ditu.
+mio4	Ez web orririk, ez preziorik eta ez erantzunik ez da bezero batengana ateratzen nik ikusi eta nire onespena eman gabe.
+mio5	Errutinazkoa bakarrik ateratzen da, nik jartzen ditudan mugekin: argitalpenak, artikuluak eta sare sozialetako eta lehen kontaktuko mezu batzuk.
+mio6	Osorik kontatzen dut, huts egin duenarekin, gaztelaniazko artikulu honetan.
+h_cuales	Zeintzuk konpentsatzen dute negozio txiki batean
+th1	Zein agente da?
+th2	Zer lan kentzen dizun
+th3	Nola dago gaur?
+a1a	Zure webgunean adimen artifiziala duen laguntzailea
+a1b	Erantzun betiko galdera berberak (ordutegia, prezioak eta nola iritsi), edozein ordutan
+a1c	Badabil: webgune honena da. Zurerako, neurrira egiten da
+a2a	Googleren erreseinen erantzunak
+a2b	Googleren iritzi bakoitzari zure tonuarekin erantzutea
+a2c	Funciona: adimen artifizialak zirriborroa idazten du eta zuk ontzat ematen duzu
+a3a	Posta elektronikoak eta aurrekontuak zirriborroan
+a3b	Erantzun berberak hutsetik idatzi
+a3c	Neurrira egiten da: adimen artifizialak prestatu egiten du, eta zuk berrikusi eta bideratu egiten duzu
+a4a	Oinarrizkoa erantzuten duen WhatsApp
+a4b	Ordutegia eta prezioak hogei aldiz erantzutea
+a4c	Neurrira egiten da, WhatsApp Businesseko erantzun azkarrekin edo adimen artifizialeko laguntzaile batekin
+a5a	Bakarrik artatzen den telefonoa
+a5b	Hartu ezin dituzun deiak
+a5c	Neurrira egiten da, lehendik dauden adimen artifizialeko harreragile batekin
+a6a	Bulegoko izapideak
+a6b	Gastuen fakturak gestoriarako kalkulu-orri batera pasatzea
+a6c	Neurrira egiten da
+amed	Neurrira, esan nahi du zure kasurako muntatzen dudala lehendik dauden tresnekin, zurekin probatzen dela ordaindu aurretik, eta oraindik ez duela nire bezerorik.
+h_no	Noiz ez du konpentsatzen
+no1a	Gutxi galdetzen badizute.
+no1b	Astean bost mezu jasotzen badituzu, erantzun zuk.
+no2a	Ataza ondo ateratzen bada arau finkoekin.
+no2b	Erreserbak, adibidez: sistema normal bat ez da egunez edo orduz erratzen. Nire erreserbek adimen artifizialik gabe funtzionatzen dute.
+no3a	Osasunari buruzko datuak edo datu delikatuak dauden.
+no3b	Hobe da datu horiek adimen artifizial batetik ez pasatzea.
+no4a	Inork ez badu berrikusiko zer egiten duen.
+no4b	Gainbegiratzailerik gabeko agente batek egia ez den zerbait esaten du azkenean, eta ziurtasun handiz esaten du.
+tip0	Garatzailearen aholkua
+tip1	Gehien errepikatzen denetik hasten da, eta arrisku gutxiago du: betiko galderak eta Googleren erreseinen erantzunak. Horrek funtzionatzen duenean, igo maila bat.
+h_cuanto	Zenbat balio du adimen artifizialeko agente batek?
+cu1	Muntatuta dagoenak prezio itxia du.
+cu2a	Googlen eta adimen artifizialetan egoteak 120 euro gehi BEZa balio du, behin bakarrik.
+cu2b	Zure webgunerako hitzorduen agendak 160 euro (gehi BEZa) eta 20 euro (gehi BEZa) balio du hilean profesional batekin.
+cu3	Neurrira egindako agente bat egiten duenaren eta erabiltzen duen tresnaren araberakoa da: ikasi egiten dut, prezioa 24 ordutan esaten dizut, eta azkenean ordaintzen duzu, funtzionatzen duenean.
+cu4	Ideia bat egin dezazun, hau da zati bakoitzak duen pisua:
+cu5a	Adimen artifizialaren eredua.
+cu5b	Web orri honetako laguntzaileak Cloudflare-ren doako bertsioa erabiltzen du, egunean mezuak bidaltzeko muga batekin. Negozio txiki gehienetarako nahikoa da.
+cu6a	Beste enpresa batzuen tresnak.
+cu6b	Hornitzaileen arabera, adimen artifiziala duen telefono-harreragile batek 29 eta 99 euro arteko kostua du hilean, minutuak barne. Hori zuk ordaintzen diezu.
+cu6c	Metak WhatsApp Businesseko morroia kobratzen du.
+cu7a	Muntatu eta zaindu.
+cu7b	Hori da nik egiten dudana: zure negozioa ulertu, zure datuak eman, mugak jarri eta ondo erantzuten duela berrikusi.
+h_ley	Zer dio legeak?
+ley1	Adimen artifizialari buruzko Europako Erregelamenduaren 50. artikuluaren arabera, adimen artifizial batekin hitz egiten duenak jakin behar du ez dela pertsona batekin hitz egiten ari, agerikoa ez bada behintzat.
+ley2	Horregatik, muntatzen dudan guztia lehenengo mezutik esaten du.
+ley3	Agenteak zure bezeroen datuak tratatzen baditu, datuen babesa ere bete behar da: nork tratatzen dituen jakin behar da, eta zure pribatutasun-politikan kontatu.
+ley4	Ez naiz abokatua: zalantza zehatz bat baduzu, galdetu nori.
+h_como	Nola lan egiten dudan
+co1	Telefonoz, WhatsApp bidez edo zure negozioan denbora kentzen dizuna kontatzen didazu.
+co2	Agente batek konpentsatzen zaituen ala ez esango dizut. Askotan erantzuna ezetz da, edo lehenago beste zerbait dagoela egiteko.
+co3	Prezio itxi bat emango dizut 24 ordutan eta, egokitzen bazaizu, muntatu egingo dut.
+co4	Zurekin probatu eta azkenean ordaintzen duzu, funtzionatzen duenean.
+cta1	Adimen artifizialeko agente batek konpentsatuko lizuke?
+cta2	Kontaidazu zerk kentzen dizun denbora eta esaten dizut, konpromisorik gabe, ea adimen artifizial batek lagunduko lizukeen eta zenbat kostatuko litzatekeen.
+cta3	Idatz iezadazu WhatsApp bidez
+f1q	Zer alde dago chatbot baten eta adimen artifizialeko agente baten artean?
+f1a	Chatbot batek galderak erantzuten ditu. Agente batek, gainera, zereginak egiten ditu zure tresnekin: posta elektroniko bat irakurri, datuak ordenatu, erantzun bat prestatu edo pertsona bati abisatu, jartzen dizkiozun arauei jarraituz.
+f2q	Nire negozioak adimen artifizialeko agente bat behar du?
+f2a	Ia inoiz ez hasieran. Asko errepikatzen den eta arrisku gutxi duen ataza bat dagoenean konpentsatzen du, hala nola betiko galderak edo Googleren erreseinen erantzunak. Gutxi galdetzen badizute edo lana ondo ateratzen bada arau finkoekin, ez da beharrezkoa.
+f3q	Zenbat balio du adimen artifizialeko agente batek?
+f4q	Proba dezaket bat lehenago?
+f4a	Bai: web orri honetako laguntzailea benetako bat da. Ireki orri honetako botoiarekin; zure webgunean jar dezakedan motor bera da.
+f5q	Agenteak nire bezeroen elkarrizketak gordetzen ditu?
+f5a	Nik muntatzen dudan laguntzaileak ez ditu elkarrizketak eta IP helbideak gordetzen: egunean zenbat mezu dauden baino ez du kontatzen, muga ez gainditzeko.
+f6q	Adimen artifiziala dela esan behar da?
+f6a	Bai. Adimen artifizialari buruzko Europako Erregelamenduaren 50. artikuluak abisatzera behartzen du, agerikoa denean izan ezik. Muntatzen dudan guztia lehen mezutik esaten du.

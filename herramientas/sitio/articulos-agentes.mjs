@@ -41,7 +41,7 @@ ${tabla(["Aspecto", "Chatbot", "Agente de IA"], [
 ])}
 
 <h2 id="probar">Pruébalo aquí: el asistente de esta web</h2>
-<p>En esta misma web tienes uno funcionando: abre ${PROBAR} en el menú. Lo he montado yo y es el mismo motor que puedo poner en la web de tu negocio:</p>
+<p>En esta misma web tienes uno funcionando: abre ${PROBAR} en esta página. Lo he montado yo y es el mismo motor que puedo poner en la web de tu negocio:</p>
 <ul class="check">
 <li><strong>Contesta con lo que dice la web</strong>, no con lo que se inventa: lee las páginas públicas y los precios salen solo de la página de precios.</li>
 <li><strong>Dice que es una IA</strong> desde el primer mensaje.</li>
@@ -52,9 +52,9 @@ ${tabla(["Aspecto", "Chatbot", "Agente de IA"], [
 <p><button type="button" class="btn btn--accent" onclick="window.OIAsistente&&window.OIAsistente.abrir()">Habla con la IA</button></p>
 
 <h2 id="los-mios">Los agentes que uso yo cada día</h2>
-<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
+<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="4">4</b><span>fallos contados</span></div></div>
 <p>OI Studio funciona con <strong>44 agentes de IA repartidos en 12 departamentos</strong>: comercial, diseño, SEO, administración, posventa, seguridad… Uno busca negocios con la web vieja, otro revisa cada diseño antes de que lo vea nadie, otro mira el SEO cada mañana y hay uno por cada cliente en obra. Un bot de Telegram me transcribe los audios y los apunta donde toca.</p>
-<p>La regla que no se salta: <strong>ningún agente manda nada a un cliente sin que yo lo vea y diga «sí»</strong>. Lo cuento entero, con lo que ha fallado, en <a href="como-funciona-oi-studio-agentes-ia.html">cómo funciona OI Studio con agentes de IA</a>.</p>
+<p>La regla que no se salta: <strong>ninguna web, ningún precio y ninguna respuesta sale hacia un cliente sin que yo lo vea y diga «sí»</strong>. Lo rutinario sale solo, con los límites que pongo yo: las publicaciones, los artículos y algunos mensajes de redes y de primer contacto. Lo cuento entero, con lo que ha fallado, en <a href="como-funciona-oi-studio-agentes-ia.html">cómo funciona OI Studio con agentes de IA</a>.</p>
 
 <h2 id="cuales">Cuáles compensan en un negocio pequeño</h2>
 ${tabla(["Agente", "Qué te quita", "Hoy"], [
@@ -100,7 +100,7 @@ ${cta("¿Te compensaría un agente de IA?", "Cuéntame qué te quita tiempo y te
     ["¿Qué diferencia hay entre un chatbot y un agente de IA?", "Un chatbot contesta preguntas. Un agente, además, hace tareas con tus herramientas: leer un correo, ordenar datos, preparar una respuesta o avisar a una persona, siguiendo las reglas que le pones."],
     ["¿Mi negocio necesita un agente de IA?", "Casi nunca al principio. Compensa cuando hay una tarea que se repite mucho y tiene poco riesgo, como las preguntas de siempre o las respuestas a reseñas. Si te preguntan poco o la tarea sale bien con reglas fijas, no hace falta."],
     ["¿Cuánto cuesta un agente de IA?", "Lo ya montado tiene precio cerrado: presencia en Google y en las IAs, 120 € + IVA una vez; agenda de citas, 160 € + 20 €/mes con un profesional (más IVA). Un agente a medida depende de lo que haga y de con qué herramienta: lo estudio y te digo el precio en 24 horas, y pagas al final, cuando funciona."],
-    ["¿Puedo probar uno antes?", "Sí: el asistente de esta web es uno de verdad. Ábrelo con «Habla con la IA» en el menú; es el mismo motor que puedo poner en tu web."],
+    ["¿Puedo probar uno antes?", "Sí: el asistente de esta web es uno de verdad. Ábrelo con el botón «Habla con la IA» de esta página; es el mismo motor que puedo poner en tu web."],
     ["¿El agente guarda las conversaciones de mis clientes?", "El asistente que monto yo no guarda conversaciones ni direcciones IP: solo cuenta cuántos mensajes hay al día para no pasarse del límite."],
     ["¿Hay que avisar de que es una IA?", "Sí. El artículo 50 del Reglamento europeo de IA obliga a avisar, salvo que resulte evidente. Todo lo que monto lo dice desde el primer mensaje."],
   ],
@@ -125,7 +125,7 @@ ${cta("¿Te compensaría un agente de IA?", "Cuéntame qué te quita tiempo y te
 <h2 id="por-que">Por qué lo monté así</h2>
 <p>Hago webs y automatizaciones desde Tolosa. Buscar clientes, diseñar, mirar el SEO, llevar las cuentas y atender a quien ya tiene su web es mucho trabajo. En lugar de dejar cosas sin hacer, monté el estudio como una empresa con departamentos, y en cada departamento, agentes de IA con un trabajo concreto.</p>
 
-<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="0">0</b><span>mensajes a clientes sin revisar</span></div></div>
+<div class="ia-cifras"><div><b data-cuenta="44">44</b><span>agentes de IA</span></div><div><b data-cuenta="12">12</b><span>departamentos</span></div><div><b data-cuenta="4">4</b><span>fallos contados</span></div></div>
 
 <h2 id="organigrama">El organigrama</h2>
 ${tabla(["Departamento", "Qué hacen sus agentes"], [
@@ -142,7 +142,8 @@ ${tabla(["Departamento", "Qué hacen sus agentes"], [
 <h2 id="quien-decide">Qué hace la IA y qué hago yo</h2>
 <ul class="check">
 <li><strong>La IA prepara:</strong> busca, redacta, diseña, revisa, mide y me avisa.</li>
-<li><strong>Yo decido:</strong> precios, qué se publica y qué se manda. Ningún agente envía nada a un cliente sin que yo lo vea y diga «sí».</li>
+<li><strong>Yo decido:</strong> los precios, las webs que se entregan y lo que se contesta a cada cliente. Nada de eso sale sin que yo lo vea y diga «sí».</li>
+<li><strong>Lo rutinario sale solo:</strong> las publicaciones, los artículos y algunos mensajes de redes y de primer contacto, con los límites que pongo yo.</li>
 <li><strong>Todo queda escrito:</strong> cada agente apunta lo que ha hecho en un diario común, así el siguiente sabe por dónde va la cosa.</li>
 </ul>
 
@@ -167,7 +168,7 @@ ${consejo("La IA no se equivoca menos que una persona: se equivoca más rápido 
 ${cta("¿Quieres algo así para tu negocio, a tu medida?", "Cuéntame qué te quita tiempo y te digo qué parte haría la IA y cuánto costaría.", "Escríbeme")}
 `,
   faq: [
-    ["¿De verdad funciona el estudio con agentes de IA?", "Sí: 44 agentes en 12 departamentos, cada uno con un trabajo concreto. Preparan, revisan y avisan; las decisiones y lo que sale a los clientes pasan por mí."],
+    ["¿De verdad funciona el estudio con agentes de IA?", "Sí: 44 agentes en 12 departamentos, cada uno con un trabajo concreto. Preparan, revisan y avisan. Lo rutinario sale solo, con límites; los precios, las webs y las respuestas a los clientes pasan por mí."],
     ["¿Qué IA usas?", "Para el trabajo del estudio, Claude, de Anthropic. Para el asistente de la web, un modelo abierto (Llama 3.3) dentro de Cloudflare, sin cuentas de terceros."],
     ["¿Puedo tener algo así en mi negocio?", "Sí, a tu medida y empezando pequeño: una tarea que se repita mucho. Lo estudio y te digo el precio en 24 horas."],
     ["¿Qué es lo que más ha fallado?", "Automatizar los envíos: el correo acabó en spam y el primer WhatsApp automático no envió ni uno; tuve que rehacerlo."],

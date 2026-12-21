@@ -1,0 +1,48 @@
+desc	Zer da adimen artifizialeko agentea? Zeintzuk konpentsatzen dute negozio txiki batean? Zenbat balio dute eta zer dio legeak?
+lede1	Adimen artifizialeko agente bat, galderak erantzuteaz gain, zure aldeko zereginak egiten dituen programa bat da.
+lede2	Egunero erabiltzen ditut estudioan. Hemen kontatzen dizut zeintzuk funtzionatzen duten eta zeintzuk ez, eta bat ere proba dezakezu.
+que2	Agente batek, gainera, atazak egin ditzake: posta elektroniko bat irakurri, zure egutegia begiratu, kalkulu-orri bat bete, erantzun bat prestatu edo pertsona bati abisatu, zuk jarritako arauei jarraituz.
+que3	Aldea handia da, agente batek zure datuekin eta bezeroekin lan egiten duelako. Oso ondo erabaki behar da zer ataza egin ditzakeen bere kontura eta zer ataza gainditu behar dituzun zuk.
+t1b	Chatbotak galderak erantzuten ditu.
+t1c	Agenteak galderak erantzuten ditu eta zereginak ere egiten ditu: irakurri, agindu, prestatu eta abisatu.
+t2b	Chatbotak zure negozioaren informazioarekin lan egiten du.
+t2c	Agenteak zure tresnekin ere lan egiten du: posta elektronikoa, egutegia, kalkulu-orriak eta WhatsApp.
+t3b	Chatbotak egia ez den zerbait esan dezake.
+t3c	Agenteak nahi ez zenuen zerbait egin dezake. Horregatik, pertsona batek zeregin garrantzitsuak gainditu behar ditu.
+pro2a	Zure erantzunak web orri honetako informazioan oinarritzen dira.
+pro2b	Laguntzaileak orrialde publikoak irakurtzen ditu eta prezioak prezioen orrialdetik bakarrik hartzen ditu.
+pro5	Zerbait ez dakienean, WhatsApp bidez nirekin hitz egiten jarraitzea proposatzen dizu, galdetu duzunaren laburpen batekin.
+mio2	Batek web orri zahar bat duten negozioak bilatzen ditu, beste batek diseinu guztiak berrikusten ditu erakutsi aurretik, beste batek Googlen dugun posizioa aztertzen du goizero, eta bezero bakoitzak bere agentea du eraikitzen ari den web orriarekin.
+mio4	Nik webgune, prezio eta erantzun guztiak berrikusi eta onartzen ditut bezero bati bidali aurretik.
+mio5	Ohiko zereginak automatikoki egiten dira, nik jartzen ditudan mugekin: argitalpenak, artikuluak eta sare sozialetako eta lehen kontaktuko mezu batzuk.
+mio6	Gaztelaniazko artikulu honetan guztiak nola funtzionatzen duen eta zer akats izan ditugun kontatzen dut.
+h_cuales	Zer agentek konpentsatzen dute negozio txiki batean?
+th1	Agentea
+th2	Kentzen dizun lana
+th3	Egungo egoera
+a1a	Adimen artifizialeko laguntzailea zure webgunean
+a1b	Erantzun ohiko galderei (ordutegia, prezioak eta nola iritsi) edozein ordutan.
+a1c	Badabil: web orri honetako laguntzailea da. Zure webgunekoa neurrira egiten da.
+a2b	Ez duzu zerotik idatzi behar iritzi bakoitzaren erantzuna.
+a2c	Badabil: adimen artifizialak zirriborroa idazten du eta zuk oniritzia ematen duzu.
+a3a	Posta elektronikoen zirriborroak eta aurrekontuak
+a3b	Ez dituzu beti erantzun berdinak zerotik idatzi behar.
+a3c	Neurrira egiten da: adimen artifizialak testua prestatzen du, eta zuk berrikusi eta bidali egiten duzu.
+a4b	Dagoeneko ez dituzu ordutegia eta prezioak hogei aldiz errepikatu behar.
+a5a	Erantzun automatikoa duen telefono bat
+a5b	Erantzun erantzun ezin dituzun deiei.
+a5c	Neurrira egiten da, adimen artifizialeko harreragile-zerbitzuetako batekin.
+a6b	Pasa itzazu gastuen fakturak gestoriarako kalkulu-orri batera.
+amed	Horrek esan nahi du zure kasurako prestatzen dudala lehendik dauden tresnekin eta elkarrekin probatzen dugula ordaindu aurretik. Oraingoz, nire bezeroek ez dute neurrira egindako agenterik.
+h_no	Noiz ez du konpentsatzen?
+no2a	Ataza arau finkoekin ondo egin daitekeen.
+no3a	Agenteak osasun-datuekin edo datu delikatuekin lan egin behar duen.
+tip1	Gehien errepikatzen diren eta arrisku gutxien duten zereginetatik hastea gomendatzen dizut: ohiko galderak eta Googleren erreseinen erantzunak. Horrek funtzionatzen duenean, hurrengo urratsa eman ahal izango duzu.
+cu3	Neurrira egindako agente baten prezioa egiten dituen lanen eta erabiltzen duen tresnaren araberakoa da. Zure kasua aztertu eta prezioa 24 ordutan esango dizut. Lanaren amaieran ordaintzen duzu, agenteak funtzionatzen duenean.
+cu5b	Web orri honetako laguntzaileak Cloudflare-ren doako bertsioa erabiltzen du, egunean mezuen muga duena. Negozio txiki gehienetarako nahikoa da.
+cu6b	Hornitzaileen arabera, adimen artifizialeko telefono-harreragile batek 29 eta 99 euro arteko kostua du hilean, minutuak barne. Prezio hori zuk zuzenean ordaintzen diozu hornitzaileari.
+cu6c	WhatsApp Businesseko adimen artifizialeko laguntzaileak kostu bat du erabilera bakoitzeko, eta Metak kobratzen du.
+cu7a	Muntaketa eta mantentze-lanak.
+ley4	Ez naiz abokatua. Zalantza zehatzik baduzu, galdetu zure lege-aholkulariari.
+co4	Elkarrekin probatu genuen, eta lanaren amaieran ordaintzen duzu, agenteak funtzionatzen duenean.
+cta1	Uste duzu adimen artifizialeko agente batek lagun diezaiokeela zure negozioari?

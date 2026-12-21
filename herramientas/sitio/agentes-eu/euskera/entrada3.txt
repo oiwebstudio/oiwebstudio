@@ -1,0 +1,16 @@
+lede1	Un agente de inteligencia artificial es un programa que contesta preguntas y también trabaja por ti.
+que3	La diferencia es importante, porque un agente trabaja con tus datos y con tus clientes. Hay que decidir muy bien qué tareas puede hacer por su cuenta y qué tareas necesitan tu visto bueno.
+t1c	El agente contesta preguntas y también hace tareas: lee, clasifica, prepara y avisa.
+t3c	El agente puede hacer algo que tú no querías. Por eso, las tareas importantes necesitan el visto bueno de una persona.
+pro2a	Las respuestas del asistente se basan en la información de esta página web.
+mio2	Uno busca negocios que tienen una página web antigua, otro revisa todos los diseños antes de enseñarlos y otro analiza cada mañana nuestra posición en Google. Además, cada página web en construcción tiene su propio agente.
+mio6	En este artículo en castellano cuento cómo trabajo con estos agentes y qué errores hemos tenido.
+a1b	El asistente responde a las preguntas habituales (horario, precios y cómo llegar) a cualquier hora.
+a3a	Borradores de correos electrónicos y borradores de presupuestos
+a5b	El servicio responde a las llamadas que tú no puedes atender.
+a6b	El agente pasa las facturas de gastos a una hoja de cálculo para la gestoría.
+amed	Hacerlo a medida significa que lo preparo para tu caso con herramientas que ya existen y que lo probamos juntos antes de que pagues. De momento, ninguno de mis clientes tiene un agente a medida.
+no2a	No compensa si la tarea se puede hacer bien con reglas fijas.
+no3a	No compensa si el agente tiene que trabajar con datos de salud o con datos delicados.
+cu6b	Según los propios proveedores, una recepcionista telefónica de inteligencia artificial cuesta más o menos entre 29 y 99 euros al mes, con los minutos incluidos. Ese precio se lo pagas tú directamente al proveedor.
+co4	Primero pruebas el agente conmigo, y pagas al final del trabajo, cuando el agente funciona.

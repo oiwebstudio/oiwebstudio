@@ -1,6 +1,6 @@
 /**
  * Menú y pie en euskera para las páginas en euskera que viven fuera de web/eu/ (14/11/2026):
- * adimen-artifiziala-negozioentzat-*.html. No cargan i18n.js (en una guía forzaría lang="es"), así que
+ * adimen-artifiziala-negozioentzat-*.html y adimen-artifizialeko-agenteak-*.html. No cargan i18n.js (en una guía forzaría lang="es"), así que
  * menu.mjs y pie.mjs les dejan el menú y el pie en castellano. Este script los vuelve a poner en euskera
  * con el diccionario EU de assets/i18n.js y apunta a eu/ los enlaces de las páginas que tienen versión eu/.
  *
@@ -16,7 +16,7 @@ const i18n = fs.readFileSync(path.join(WEB, "assets/i18n.js"), "utf8");
 const DICT = Function(`return ${i18n.match(/const EU = (\{[\s\S]*?\n\});/)[1]}`)();
 const CON_EU = /href="(index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding)\.html(#[^"]*)?"/g;
 
-const sueltas = fs.readdirSync(WEB).filter((f) => /^adimen-artifiziala-negozioentzat-.+\.html$/.test(f));
+const sueltas = fs.readdirSync(WEB).filter((f) => /^adimen-artifizial(a-negozioentzat|eko-agenteak)-.+\.html$/.test(f));
 for (const f of sueltas) {
   const abs = path.join(WEB, f);
   let h = fs.readFileSync(abs, "utf8");
