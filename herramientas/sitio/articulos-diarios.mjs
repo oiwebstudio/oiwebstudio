@@ -287,7 +287,7 @@ ${cta("¿Quieres que mire tu web?", "Dime cuál es y te cuento, sin compromiso, 
     ["¿Una web lenta me hace perder posiciones en Google?", "La velocidad es una parte de la experiencia que Google tiene en cuenta, pero no puede prometerse ninguna posición. Lo seguro es que una web lenta hace perder clientes que se van antes de leerla."],
     ["¿Puedo arreglarlo yo sin saber de webs?", "Lo más importante, reducir las fotos antes de subirlas y quitar añadidos que no uses, sí. Si el problema es el alojamiento o el diseño, conviene que lo mire quien la mantiene."],
   ],
-  cierre: `Sigue leyendo: <a href="mantenimiento-web-al-dia.html">mantener la web al día</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="web-no-segura-https-certificado-negocio.html">qué hacer con una web No segura</a>.`,
+  cierre: `Sigue leyendo: <a href="mantenimiento-web-al-dia.html">mantener la web al día</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="web-no-segura-https-certificado-negocio.html">qué hacer con una web No segura</a>. Y si vas a cambiarla entera, antes lee <a href="renovar-pagina-web-sin-perder-google.html">cómo renovar la web sin perder lo que tienes en Google</a>.`,
 },
 /* ------------------------------------------------------------------ 21/12/2026 · Presupuestos */
 {
@@ -348,5 +348,60 @@ ${cta("¿Te piden presupuestos por la web?", "Dime a qué te dedicas y te enseñ
     ["¿Cuánto tiempo debe valer un presupuesto?", "El que tú pongas por escrito, salvo que tu sector marque un mínimo. Pon siempre la fecha límite para no tener que mantener un precio de hace meses."],
   ],
   cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="recordatorios-de-cita-menos-ausencias-negocio.html">recordatorios de cita</a> y <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a>.`,
+},
+/* ------------------------------------------------------------------ 22/12/2026 · Renovar la web */
+{
+  slug: "renovar-pagina-web-sin-perder-google",
+  fecha: "2026-12-22",
+  bodyClass: "ia-pg",
+  title: "Renovar tu página web sin perder lo que tienes en Google",
+  headline: "Cómo renovar la web de tu negocio sin perder lo que ya tienes en Google",
+  desc: "Antes de cambiar de web: qué apuntar, qué direcciones conservar, redirecciones 301 y qué revisar después para no desaparecer de Google.",
+  ogdesc: "Lista de lo que hay que apuntar, conservar y redirigir antes de cambiar la web de un negocio, y qué revisar en las semanas siguientes.",
+  keywords: "renovar pagina web, rediseño web sin perder posicionamiento, cambiar de web negocio, redireccion 301, actualizar web antigua",
+  crumb: "Renovar la web",
+  h1: "Cómo renovar tu web sin perder lo que tienes en Google",
+  lede: "La web tiene años, en el móvil se ve mal y quieres una nueva. Antes de apagar la vieja conviene saber qué te está trayendo ya: hay direcciones, textos y enlaces que Google conoce y que se pueden perder en una tarde. Te cuento cómo cambiarla sin ese susto.",
+  img: "stock/sec-rest-2", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="apunta">Paso 1 · Apunta lo que funciona hoy</h2>
+<p>Si tienes <strong>Search Console</strong> (es gratis, de Google), abre el informe de rendimiento y exporta las páginas y las búsquedas de los últimos meses. Si no lo tienes, date de alta antes de tocar nada: hay una guía paso a paso en <a href="como-publicar-pagina-web-negocio-checklist.html">cómo publicar una web</a>. Después anota a mano:</p>
+<ul class="check">
+<li><strong>Todas las direcciones</strong> de la web actual (las encuentras en el menú, en el mapa del sitio si lo hay y en el propio informe).</li>
+<li><strong>Las que reciben visitas</strong>, aunque sean pocas.</li>
+<li><strong>Quién te enlaza:</strong> la ficha de Google, redes, asociaciones de comerciantes, directorios, la carta en un QR impreso.</li>
+<li><strong>Los textos y fotos que son tuyos</strong>, copiados en una carpeta.</li>
+</ul>
+
+<h2 id="conserva">Paso 2 · Conserva lo que no haga falta cambiar</h2>
+<p>Si una dirección puede seguir igual, que siga igual. Y no cambies de dominio a la vez que de diseño si puedes evitarlo: juntas dos cambios y, si algo baja, no sabrás cuál ha sido. Los textos que ya responden a lo que busca tu cliente se mejoran, no se borran para dejar tres frases bonitas.</p>
+<p>Un ejemplo inventado: un restaurante de Azpeitia estrena web y la página <em>/menu-del-dia</em> pasa a llamarse <em>/carta</em>. El QR de las mesas, la ficha de Google y un enlace de una guía gastronómica siguen apuntando a la antigua. Sin hacer nada, quien entre por ahí se encuentra un error.</p>
+
+<h2 id="redirige">Paso 3 · Redirige cada dirección que cambie</h2>
+<p>Google recomienda una <strong>redirección permanente (301)</strong> de cada dirección vieja a la nueva que la sustituye. Es una lista de dos columnas, antes y después, que quien haga la web configura en el servidor. Dos errores habituales:</p>
+<ul class="check">
+<li><strong>Mandar todo a la portada.</strong> Cada página vieja debe ir a la que habla de lo mismo.</li>
+<li><strong>Quitar las redirecciones a las pocas semanas.</strong> Google aconseja mantenerlas al menos un año.</li>
+</ul>
+${consejo("Pide la lista de redirecciones por escrito antes de publicar. Si quien te hace la web no sabe de qué hablas, es el momento de preguntar más.")}
+
+<h2 id="despues">Paso 4 · El día que se publica y las semanas siguientes</h2>
+<p>Prueba las direcciones viejas una por una, desde el móvil y desde el QR impreso. Comprueba que la web nueva no se ha quedado con la etiqueta que pide a Google que no la muestre (es común mientras está en pruebas), que carga con <a href="web-no-segura-https-certificado-negocio.html">https</a> y envía el mapa del sitio en Search Console. Durante unas semanas mira el informe de páginas: los errores 404 son direcciones que se te han escapado. Que las posiciones se muevan unos días es normal.</p>
+${tabla(["Antes de publicar", "Para qué", "Quién"], [
+  ["Exportar datos de Search Console", "Saber qué tenías y poder comparar", "Tú o quien haga la web"],
+  ["Lista de direcciones viejas y nuevas", "Preparar las redirecciones 301", "Quien haga la web"],
+  ["Copia de textos y fotos", "No perder contenido propio", "Tú"],
+  ["Prueba en el móvil y del QR", "Que nada lleve a un error", "Los dos"],
+])}
+<p>Si además la web actual tarda en cargar, mira <a href="web-lenta-por-que-y-que-hacer-negocio.html">por qué una web va lenta</a>. Y si dudas entre arreglar la que tienes o hacer otra, en <a href="precios.html">precios</a> está lo que cobro por cada cosa y en <a href="automatizaciones.html">automatizaciones</a> lo que puede hacer sola la web nueva, como recoger reservas.</p>
+${cta("¿Quieres ver cómo quedaría la tuya?", "Pásame la dirección de tu web actual y te enseño, sin compromiso, una muestra de cómo podría ser.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Perderé mi posición en Google al cambiar de web?", "Puede haber movimiento durante unas semanas y nadie puede prometer que no. El riesgo baja mucho si conservas las direcciones y los textos que funcionan y rediriges con un 301 las que cambien."],
+    ["¿Qué es una redirección 301?", "Es una indicación del servidor de que una dirección se ha movido de forma permanente a otra. Quien entra en la antigua llega a la nueva y Google lo tiene en cuenta."],
+    ["¿Tengo que cambiar de dominio para renovar la web?", "No. Puedes estrenar diseño con el mismo dominio y es lo más sencillo. Si necesitas cambiarlo, hazlo como un paso aparte y usa la herramienta de cambio de dirección de Search Console."],
+  ],
+  cierre: `Sigue leyendo: <a href="como-publicar-pagina-web-negocio-checklist.html">publicar una web</a>, <a href="web-lenta-por-que-y-que-hacer-negocio.html">web lenta</a> y <a href="contacto.html">pedir una muestra</a>.`,
 },
 ];

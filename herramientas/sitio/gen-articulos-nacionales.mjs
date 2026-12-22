@@ -155,6 +155,8 @@ export const ARTICULOS = [
   lede: "Quien trabaja por cuenta propia vive de que lo encuentren y de que se fíen de él. La web hace las dos cosas a la vez, pero solo si está bien planteada: no necesitas diez páginas, necesitas las cuatro o cinco cosas que busca tu cliente.",
   img: "maila-desk", min: 7,
   cuerpo: `
+<p><strong>En corto:</strong> una página web para autónomos tiene que decir qué haces y en qué pueblos, dejar el teléfono y el WhatsApp a un toque, enseñar trabajos o reseñas y llevar los datos legales. Para empezar suele bastar una sola página: en OI Studio, desde 420 € + IVA con el precio cerrado, más la cuota de 28 € al mes.</p>
+
 <h2 id="necesita">¿Necesita web un autónomo?</h2>
 <p>Depende de cómo te llegan los clientes. Si todo lo que haces te viene por recomendación y no quieres crecer, puedes funcionar sin web. Pero hasta el cliente recomendado <strong>te busca en Google antes de llamarte</strong>: quiere ver que existes, que el teléfono es el tuyo y que hay trabajos o reseñas que lo respalden. Si hoy solo tienes Instagram, en <a href="pagina-web-o-solo-instagram.html">página web o solo Instagram</a> está lo que te falta.</p>
 <p>Donde más se nota es en los oficios y servicios locales: fontanería, electricidad, reformas, fisioterapia, estética, fotografía, asesoría, clases particulares. El cliente nuevo busca «lo que haces + su ciudad», mira tres opciones y llama a la que parece más seria y más fácil de contactar.</p>
