@@ -130,7 +130,7 @@ export const NUEVAS = [
 
   { slug: "zaldibia", name: "Zaldibia", alt: "Zaldivia", comarca: "Goierri", hero: "flor", mosaico: ["flor", "taller", "pan"],
     lede: "Casi pegado a Ordizia. Una buena parte de tu clientela se mueve entre los dos pueblos.",
-    contexto: "Zaldibia es vecina de Ordizia y comparte con ella clientela y servicios. Para un negocio de aquí, la web sirve para que te encuentren no solo cuando buscan «Zaldibia», sino cuando buscan lo que haces en el Goierri. Con la ficha de Google al día y una web clara te distingues de quien solo tiene un perfil en redes.",
+    contexto: "", contextoHtml: "Zaldibia es vecina de <a href=\"ordizia.html\" class=\"link-terra\">Ordizia</a> y comparte con ella clientela y servicios. Para un negocio de aquí, la web sirve para que te encuentren no solo cuando buscan «Zaldibia», sino cuando buscan lo que haces en el Goierri. Con la ficha de Google al día y una web clara te distingues de quien solo tiene un perfil en redes.",
     sectores: ["Producto de caserío y alimentación", "Comercio de proximidad", "Hostelería", "Oficios y reformas"],
     gancho: "Tu cliente real está en Zaldibia y en Ordizia: la web se escribe para las dos.",
     faq: { q: "¿Salgo también cuando buscan en Ordizia o Beasain?", a: "Sí, si se plantea así. La web y la ficha de Google nombran los pueblos de alrededor, de modo que aparezcas en búsquedas de la zona y no solo en las que contienen tu pueblo." } },

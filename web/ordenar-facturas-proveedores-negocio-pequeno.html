@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#ffffff"/>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; form-action 'self' mailto: https://wa.me"/>
+<title>Ordenar las facturas de proveedores sin perder el domingo</title>
+<meta name="description" content="Un sitio único para las facturas, foto el mismo día, una hoja sencilla y la IA leyendo los datos con tu revisión. Guía para negocios de Gipuzkoa."/>
+<meta name="keywords" content="ordenar facturas negocio, automatizar facturas con ia, facturas proveedores pequeño negocio, escanear facturas movil, facturas para la gestoria, automatizar tareas repetitivas"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="OI Studio"/>
+<meta property="og:url" content="https://oiwebstudio.com/ordenar-facturas-proveedores-negocio-pequeno.html"/>
+<meta property="og:title" content="Ordenar las facturas de proveedores sin perder el domingo"/>
+<meta property="og:description" content="Cómo dejar de buscar facturas a fin de trimestre: un solo sitio, foto al llegar, una hoja y la IA que propone los datos para que tú los revises."/>
+<meta property="og:image" content="https://oiwebstudio.com/assets/stock/sec-cafe-1.jpg"/>
+<meta property="og:locale" content="es_ES"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://oiwebstudio.com/ordenar-facturas-proveedores-negocio-pequeno.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/geist-latin-04ce1a61.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-latin-7d17ec79.woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/fuentes.css?v=1"/>
+<link rel="stylesheet" href="assets/styles.css?v=35"/>
+<script>if(location.protocol==='http:'&&/(^|\.)oiwebstudio\.com$/.test(location.hostname))location.replace('https://'+location.host+location.pathname+location.search+location.hash);document.documentElement.classList.add('js');</script>
+<style>
+  .art-hero{padding:150px 0 30px;max-width:760px;margin:0 auto;}
+  .art-hero .crumbs{font-size:13.5px;color:var(--text-faint);}
+  .art-hero .crumbs a{color:inherit;text-decoration:none;}
+  .art-hero .crumbs a:hover{color:var(--terra-link);}
+  .art-hero h1{font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin-top:18px;letter-spacing:-.02em;}
+  .art-hero h1 em{font-family:"Fraunces",serif;font-style:normal;font-weight:500;color:var(--ink);background-image:linear-gradient(120deg,var(--terra-soft),var(--terra-soft));background-repeat:no-repeat;background-position:0 90%;background-size:100% 38%;}
+  .art-hero .lede{font-size:18.5px;color:var(--text-muted);margin-top:18px;max-width:58ch;line-height:1.65;}
+  .art-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:13.5px;color:var(--text-faint);}
+  .art-meta span{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-pill);padding:8px 14px;}
+  .art{max-width:760px;margin:0 auto;padding:26px 0 40px;}
+  .art h2{font-size:clamp(25px,3.4vw,33px);letter-spacing:-.015em;margin:54px 0 16px;line-height:1.15;}
+  .art h3{font-size:19px;margin:32px 0 10px;color:var(--ink);}
+  .art p{color:var(--text-muted);line-height:1.75;margin:0 0 16px;font-size:16.5px;}
+  .art p strong{color:var(--ink);}
+  .art ul,.art ol{margin:0 0 18px;padding-left:22px;color:var(--text-muted);line-height:1.75;font-size:16.5px;}
+  .art li{margin-bottom:8px;}
+  .art li strong{color:var(--ink);}
+  .art a:not(.btn){color:var(--terra-link);text-decoration:underline;text-underline-offset:3px;}
+  .art figure{margin:28px 0;}
+  .art figure img{width:100%;display:block;}
+  .art figcaption{font-size:13px;color:var(--text-faint);margin-top:12px;text-align:center;}
+  .browser{border:1px solid var(--border-strong);border-radius:var(--r-md);overflow:hidden;background:var(--surface);box-shadow:0 18px 44px -22px rgba(25,23,18,.28);}
+  .browser__bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--border);}
+  .browser__dots{display:flex;gap:6px;}
+  .browser__dots i{width:10px;height:10px;border-radius:50%;background:var(--border-strong);}
+  .browser__url{flex:1;text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--text-faint);background:var(--bg,#f6f3ea);border:1px solid var(--border);border-radius:var(--r-pill);padding:5px 14px;max-width:280px;margin:0 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .tbl-wrap{overflow-x:auto;margin:26px 0;}
+  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;font-size:15px;min-width:520px;}
+  .tbl th{font-size:13px;text-align:left;color:var(--text-faint);padding:14px 16px;border-bottom:1px solid var(--border-strong);background:var(--surface-2);}
+  .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top;}
+  .tbl tr:last-child td{border-bottom:none;}
+  .tbl td:first-child{color:var(--ink);font-weight:600;}
+  .tbl .si{color:var(--ok);font-weight:700;}
+  .tbl .no{color:#b04a3a;font-weight:700;}
+  .dev-tip{background:var(--surface);border:1px solid var(--border-strong);border-left:4px solid var(--terra);border-radius:var(--r-md);padding:22px 24px;margin:30px 0;}
+  .dev-tip .who{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .dev-tip .who img{width:38px;height:38px;border-radius:50%;}
+  .dev-tip .who b{font-size:14px;color:var(--ink);display:block;}
+  .dev-tip .who small{font-size:12.5px;color:var(--text-faint);}
+  .dev-tip p{margin:0;font-size:15.5px;font-style:italic;}
+  .cta-band{background:var(--ink);color:#fff;border-radius:var(--r-md);padding:34px 32px;margin:40px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;}
+  .cta-band h3{margin:0 0 6px;font-size:21px;color:#fff;}
+  .cta-band p{margin:0;color:#c9c2b2;font-size:15px;max-width:44ch;}
+  .cta-band .btn{white-space:nowrap;}
+  .check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+  .check li{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:14px 18px 14px 44px;position:relative;margin:0;color:var(--text-muted);font-size:15.5px;}
+  .check li::before{content:"✓";position:absolute;left:18px;top:13px;color:var(--ok);font-weight:700;}
+  .faq-pre{display:grid;gap:12px;margin-top:22px;}
+  .faq-pre details{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:4px 22px;}
+  .faq-pre details[open]{border-color:var(--border-strong);}
+  .faq-pre summary{cursor:pointer;padding:16px 0;font-weight:600;color:var(--ink);list-style:none;position:relative;padding-right:28px;}
+  .faq-pre summary::-webkit-details-marker{display:none;}
+  .faq-pre summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;font-weight:400;color:var(--terra-link);transition:transform .25s;}
+  .faq-pre details[open] summary::after{transform:rotate(45deg);}
+  .faq-pre p{padding:0 0 18px;font-size:15px;margin:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Service","name":"Soluciones de IA adaptadas a cada empresa","serviceType":"Inteligencia artificial y automatizaciones para negocios pequeños","description":"Cómo dejar de buscar facturas a fin de trimestre: un solo sitio, foto al llegar, una hoja y la IA que propone los datos para que tú los revises.","provider":{"@id":"https://oiwebstudio.com/#estudio"},"areaServed":[{"@type":"Place","name":"Gipuzkoa"}],"availableLanguage":["es","eu"],"offers":[{"@type":"Offer","name":"Presencia en Google y en las IAs","price":"120","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","price":"120","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Agenda de citas para tu web","price":"160","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","price":"160","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Web con reservas o citas","price":"580","priceCurrency":"EUR","priceSpecification":{"@type":"PriceSpecification","price":"580","priceCurrency":"EUR","valueAddedTaxIncluded":false}}]},
+    {
+      "@type": "Article",
+      "headline": "Cómo ordenar las facturas de proveedores en un negocio pequeño, con ayuda de la IA",
+      "description": "Un sitio único para las facturas, foto el mismo día, una hoja sencilla y la IA leyendo los datos con tu revisión. Guía para negocios de Gipuzkoa.",
+      "image": "https://oiwebstudio.com/assets/stock/sec-cafe-1.jpg",
+      "author": {
+        "@type": "ProfessionalService",
+        "@id": "https://oiwebstudio.com/#estudio",
+        "name": "OI Studio",
+        "url": "https://oiwebstudio.com/"
+      },
+      "publisher": {
+        "@type": "ProfessionalService",
+        "@id": "https://oiwebstudio.com/#estudio",
+        "name": "OI Studio",
+        "url": "https://oiwebstudio.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://oiwebstudio.com/icon-512.png"
+        }
+      },
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://oiwebstudio.com/ordenar-facturas-proveedores-negocio-pequeno.html",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://oiwebstudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Artículos",
+          "item": "https://oiwebstudio.com/articulos.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Facturas de proveedores",
+          "item": "https://oiwebstudio.com/ordenar-facturas-proveedores-negocio-pequeno.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puede una IA meter mis facturas en una hoja de cálculo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: puede leer la foto o el PDF y proponer fecha, proveedor e importes. Se equivoca a veces, sobre todo con papel arrugado o letra a mano, así que hay que revisar cada línea antes de darla por buena."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Vale una foto de la factura o tengo que guardar el papel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Guarda el papel salvo que tu gestoría te confirme en qué condiciones puede sustituirlo. La foto sirve para encontrarla y para pasar los datos, no reemplaza por sí sola al original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito un programa de facturación para esto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para ordenar las facturas que recibes puedes empezar con una carpeta y una hoja de cálculo. Para las facturas que emites hay normas propias: consulta con tu gestoría qué programa te toca."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>.ia-pg .art-hero h1,.ia-pg .art h2,.ia-pg .cta-band h3{text-transform:uppercase;letter-spacing:0;}</style>
+</head>
+<body class="ia-pg">
+
+<div class="nav-wrap">
+<nav class="nav">
+<a href="index.html" class="nav__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="nav__logo-img" width="320" height="86"/></a>
+<ul class="nav__links">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+<li class="nav__mas"><button type="button" class="nav__mas-btn is-active" aria-expanded="false" aria-controls="nav-mas"><span data-t="nav_mas">Más</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<ul class="nav__drop" id="nav-mas">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" class="is-active" aria-current="page" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul></li>
+</ul>
+<div class="nav__right">
+<a href="tel:+34611497409" class="nav__phone" aria-label="Llamar al 611 49 74 09">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+<span>611 49 74 09</span>
+</a>
+<a href="contacto.html" class="btn btn--accent nav__cta" data-t="btn_presupuesto">Solicitar presupuesto</a>
+<button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="nav__toggle-a" d="M4 7h16M4 12h16M4 17h16"/><path class="nav__toggle-b" d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+</nav>
+</div>
+<div class="mobile-menu" id="menu-movil">
+<ul class="mobile-menu__main">
+<li><a href="trabajos.html" data-t="nav_webs">Webs</a></li>
+<li><a href="automatizaciones.html" data-t="nav_auto">Automatizaciones</a></li>
+<li><a href="branding.html" data-t="nav_branding">Branding</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+<ul class="mobile-menu__sec">
+<li><a href="servicios.html" data-t="nav_servicios">Servicios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="nav_ia">IA para negocios</a></li>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="nav_reservas">Reservas</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="nav_seo">SEO</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="zonas.html" data-t="nav_zonas">Zonas</a></li>
+<li><a href="articulos.html" class="is-active" aria-current="page" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+</ul>
+<div class="mobile-menu__atajos">
+<a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-t="fm_llamar">Llamar</span></a>
+<a href="https://wa.me/34611497409" target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
+<a href="contacto.html" class="is-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="mm_presu">Pedir presupuesto</span></a>
+</div>
+</div>
+
+<main>
+
+<div class="container">
+<header class="art-hero">
+<p class="crumbs"><a href="index.html">Inicio</a> / <a href="articulos.html">Artículos</a> / Facturas de proveedores</p>
+<h1>Ordenar las facturas sin perder el domingo</h1>
+<p class="lede">Una llega por correo, otra viene dentro de la caja del pedido, la tercera está en la guantera. Cuando la gestoría las pide, toca una tarde de buscar y teclear. Esta guía te cuenta cómo juntarlas según llegan y qué parte puede hacer una IA por ti.</p>
+<div class="art-meta">
+<span>Actualizado · Diciembre 2026</span>
+<span>Lectura · 4 min</span>
+<span>Por OI Studio, Tolosa</span>
+</div>
+</header>
+
+<article class="art">
+<h2 id="sitio">Paso 1 · Un solo sitio para todas</h2>
+<p>Antes de automatizar nada, decide dónde va a vivir cada factura. Basta con una carpeta en Google Drive o similar, con una subcarpeta por trimestre. Pide a los proveedores que te las manden a la misma dirección de correo y, en Gmail, crea un filtro que les ponga la etiqueta «Facturas»: así no se mezclan con los pedidos ni con la publicidad.</p>
+<p>Un ejemplo inventado: una cafetería de Tolosa recibe el café y los lácteos con albarán en mano, la luz por correo y el envasado desde la web del proveedor. Tres caminos distintos, un único destino.</p>
+
+<h2 id="foto">Paso 2 · La de papel, foto el mismo día</h2>
+<p>El móvil ya escanea: la aplicación de Google Drive en Android y la de Notas del iPhone enderezan la hoja y la guardan en PDF. Hazlo al recibirla, antes de dejarla encima de la barra. Ponle siempre el nombre igual, por ejemplo <em>2026-12-23 · proveedor · importe</em>, y la encontrarás sin abrir nada.</p>
+<p>Guarda también el papel y pregunta a tu gestoría cuánto tiempo y en qué condiciones puede bastar la copia: una foto no sustituye por sí sola al original.</p>
+<div class="dev-tip">
+<div class="who">
+<img src="favicon-96.png" alt="OI Studio" width="96" height="96"/>
+<div><b>Consejo del desarrollador</b><small>OI Studio · Tolosa</small></div>
+</div>
+<p>"Pide factura completa, con tus datos fiscales, y no solo el ticket. Con un ticket normalmente no se puede deducir el IVA; confírmalo con tu gestoría."</p>
+</div>
+
+<h2 id="hoja">Paso 3 · Una hoja con cinco columnas</h2>
+<p>No hace falta un programa nuevo para empezar. Una hoja de cálculo con fecha, proveedor, base, IVA y si está pagada ya contesta las dos preguntas de siempre: cuánto he gastado este trimestre y qué me queda por pagar. Si tu gestoría trabaja con un programa concreto, pregunta primero qué formato le viene bien.</p>
+
+<h2 id="ia">Qué puede hacer la IA y qué no</h2>
+<p>La parte pesada es copiar los datos. Las herramientas de IA actuales leen una foto o un PDF y proponen fecha, proveedor e importes, que caen en tu hoja. Funciona bien con facturas claras y falla más con papel arrugado, sellos encima o letra a mano. Por eso:</p>
+<ul class="check">
+<li><strong>Tú revisas cada línea</strong> antes de darla por buena, sobre todo importes e IVA.</li>
+<li><strong>La IA no decide qué es deducible</strong> ni presenta impuestos: eso es de tu gestoría.</li>
+<li><strong>Mira dónde acaban los datos</strong> antes de subir documentos a una herramienta cualquiera.</li>
+</ul>
+<p>Si quieres que la factura que llega al correo acabe sola en la carpeta y en la hoja, eso es una conexión a medida entre tu correo y tus hojas. Lo cuento en <a href="automatizaciones.html">automatizaciones</a>, y si me dices qué usas te doy el precio en 24 horas.</p>
+
+<h2 id="rutina">La rutina que lo mantiene</h2>
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabla: Cuándo, Qué haces, Cuánto lleva">
+<table class="tbl">
+<thead>
+<tr><th>Cuándo</th><th>Qué haces</th><th>Cuánto lleva</th></tr>
+</thead>
+<tbody>
+<tr><td>Al llegar</td><td>Foto o reenvío a la carpeta</td><td>Un momento</td></tr>
+<tr><td>Cada viernes</td><td>Revisar los datos de la hoja y marcar lo pagado</td><td>Un rato corto</td></tr>
+<tr><td>Fin de trimestre</td><td>Compartir la carpeta y la hoja con la gestoría</td><td>Un correo</td></tr>
+</tbody>
+</table>
+</div>
+<p>Empieza solo con las facturas que te llegan por correo durante un mes. Cuando eso vaya rodado, añade las de papel. Si dudas por dónde empezar con otras tareas, en <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> está el orden que yo seguiría.</p>
+<div class="cta-band">
+<div>
+<h3>¿Quieres ver qué se puede conectar en tu negocio?</h3>
+<p>Cuéntame cómo te llegan las facturas y qué usas hoy, y te enseño sin compromiso qué parte puede hacerse sola.</p>
+</div>
+<a class="btn btn--light" href="contacto.html">Pedir una muestra gratis</a>
+</div>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq-pre">
+<details>
+<summary>¿Puede una IA meter mis facturas en una hoja de cálculo?</summary>
+<p>Sí: puede leer la foto o el PDF y proponer fecha, proveedor e importes. Se equivoca a veces, sobre todo con papel arrugado o letra a mano, así que hay que revisar cada línea antes de darla por buena.</p>
+</details>
+<details>
+<summary>¿Vale una foto de la factura o tengo que guardar el papel?</summary>
+<p>Guarda el papel salvo que tu gestoría te confirme en qué condiciones puede sustituirlo. La foto sirve para encontrarla y para pasar los datos, no reemplaza por sí sola al original.</p>
+</details>
+<details>
+<summary>¿Necesito un programa de facturación para esto?</summary>
+<p>Para ordenar las facturas que recibes puedes empezar con una carpeta y una hoja de cálculo. Para las facturas que emites hay normas propias: consulta con tu gestoría qué programa te toca.</p>
+</details>
+</div>
+
+<p style="margin-top:40px;">Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos</a>, <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a> y <a href="contacto.html">pedir una muestra</a>.</p>
+
+</article>
+</div>
+
+<!-- RELACIONADOS:inicio -->
+<section class="rel" aria-labelledby="rel-t">
+<div class="container">
+<style>
+.rel{padding:8px 0 84px;}
+.rel__h{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;margin:0 0 22px;}
+.rel__grid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.rel__grid a{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px 22px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);transition:transform .25s var(--ease),border-color .25s,box-shadow .25s;}
+.rel__grid a:hover{transform:translateY(-3px);border-color:var(--border-strong);box-shadow:var(--shadow-md);}
+.rel__k{font-size:12.5px;color:var(--terra-link);}
+.rel__grid b{font-size:17px;line-height:1.3;letter-spacing:-.01em;color:var(--ink);font-weight:600;}
+.rel__grid span:last-child{font-size:14px;line-height:1.55;color:var(--text-muted);}
+@media(prefers-reduced-motion:reduce){.rel__grid a{transition:none;}}
+</style>
+<h2 id="rel-t" class="rel__h">Sigue leyendo</h2>
+<ul class="rel__grid">
+<li><a href="que-automatizar-negocio-pequeno.html"><span class="rel__k">Automatizaciones</span><b>Qué automatizar en un negocio pequeño y por dónde empezar</b><span>Qué tareas de un negocio pequeño merece la pena automatizar, cuáles no, por dónde empezar y cómo saber si te…</span></a></li>
+<li><a href="presupuestos-mas-rapidos-negocio-pequeno.html"><span class="rel__k">Automatizaciones</span><b>Hacer presupuestos más rápido con IA: guía</b><span>Plantilla, lista de precios y un borrador con IA que tú revisas: cómo mandar presupuestos en minutos en un…</span></a></li>
+<li><a href="contestar-whatsapp-correos-negocio-pequeno.html"><span class="rel__k">Automatizaciones</span><b>Contestar WhatsApp y correos sin perder el día: guía</b><span>Cómo dejar de escribir lo mismo cien veces: respuestas rápidas de WhatsApp Business, plantillas de correo y…</span></a></li>
+</ul>
+</div>
+</section>
+<!-- RELACIONADOS:fin -->
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div class="footer__col footer__col--brand">
+<a href="index.html" class="footer__logo"><img src="assets/logo-nav-black.png" alt="OI Studio" class="footer__logo-img" width="320" height="86"/></a>
+<p class="footer__desc" data-t="foot_desc">Webs a medida para negocios locales.</p>
+<ul class="foot-contacto">
+<li><a href="https://wa.me/34611497409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 20l1-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a></li>
+<li><a href="tel:+34611497409"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>611 49 74 09</span></a></li>
+<li><a class="js-mail" data-u="contactoiwebstudio" data-d="gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="ft_correo">Correo</span></a></li>
+<li><a href="https://instagram.com/oi.webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>Instagram</span></a></li>
+</ul>
+</div>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_secciones">Secciones</span></summary>
+<ul>
+<li><a href="sobre-mi.html" data-t="nav_sobre">Sobre mí</a></li>
+<li><a href="trabajos.html" data-t="foot_portfolio">Portfolio</a></li>
+<li><a href="precios.html" data-t="nav_precios">Precios</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html" data-t="nav_ayudas">Ayudas</a></li>
+<li><a href="articulos.html" data-t="nav_articulos">Artículos</a></li>
+<li><a href="herramientas-gratis.html" data-t="nav_herramientas">Herramientas gratis</a></li>
+<li><a href="contacto.html" data-t="nav_contacto">Contacto</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_servicios">Servicios</span></summary>
+<ul>
+<li><a href="precios.html#plan-una" data-t="ft_s1">Web de una página ·&nbsp;420&nbsp;€</a></li>
+<li><a href="precios.html#plan-web" data-t="ft_s2">Web con secciones ·&nbsp;540&nbsp;€</a></li>
+<li><a href="seo-posicionamiento-google.html" data-t="ft_s6">SEO y presencia en Google ·&nbsp;120&nbsp;€</a></li>
+<li><a href="precios.html" data-t="ft_s3">Tienda online ·&nbsp;880&nbsp;€</a></li>
+<li><a href="reservas-online-sin-comisiones.html" data-t="ft_s5">Reservas online sin comisiones</a></li>
+<li><a href="automatizaciones.html" data-t="ft_auto">Automatizaciones para negocios</a></li>
+<li><a href="ia-para-negocios-gipuzkoa.html" data-t="ft_ia">IA para negocios en Gipuzkoa</a></li>
+<li><a href="branding.html" data-t="ft_brand">Branding y diseño de logos</a></li>
+<li><a href="diseno-grafico-gipuzkoa.html" data-t="ft_graf">Diseño gráfico y catálogos</a></li>
+<li><a href="carteleria-rotulacion-gipuzkoa.html" data-t="ft_rotu">Cartelería y rotulación</a></li>
+<li><a href="dominio-alojamiento-correo-profesional.html" data-t="ft_dom">Dominio, alojamiento y correo</a></li>
+<li><a href="revision-web-gratis.html">Revisión gratis de tu web</a></li>
+<li><a href="mantenimiento-web-al-dia.html">Web al día: cuidar tu web</a></li>
+<li><a href="servicios.html" data-t="ft_todos">Todos los servicios</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_guias">Guías</span></summary>
+<ul>
+<li><a href="precio-diseno-web-profesional.html">Cuánto cuesta una web profesional</a></li>
+<li><a href="pagina-web-para-autonomos.html">Página web para autónomos</a></li>
+<li><a href="landing-page-o-web-completa.html">Landing o web completa</a></li>
+<li><a href="como-crear-pagina-web-negocio-paso-a-paso.html">Crear la web de tu negocio</a></li>
+<li><a href="seo-local-tolosa-google-maps.html">SEO local y Google Maps</a></li>
+<li><a href="google-business-profile-guia.html">Guía de Google Business Profile</a></li>
+<li><a href="ayudas-subvenciones-pagina-web-gipuzkoa.html">Ayudas para tu web en Gipuzkoa</a></li>
+<li><a href="diseno-web-profesional-que-incluye.html">Diseño web profesional: qué incluye</a></li>
+<li><a href="web-bilingue-euskera-castellano.html">Página web en euskera y castellano</a></li>
+</ul>
+</details>
+<details class="foot-g">
+<summary class="foot-h"><span data-t="foot_zonas">Dónde trabajo</span></summary>
+<ul class="footer__zonas">
+<li><a href="zonas/tolosaldea.html">Tolosaldea</a></li>
+<li><a href="zonas/buruntzaldea.html">Buruntzaldea</a></li>
+<li><a href="zonas/donostialdea.html">Donostialdea</a></li>
+<li><a href="zonas/oarsoaldea.html">Oarsoaldea</a></li>
+<li><a href="zonas/bidasoa.html">Bidasoa</a></li>
+<li><a href="zonas/goierri.html">Goierri</a></li>
+<li><a href="zonas/urola-garaia.html">Urola Garaia</a></li>
+<li><a href="zonas/urola-erdia.html">Urola Erdia</a></li>
+<li><a href="zonas/urola-kosta.html">Urola Kosta</a></li>
+<li><a href="zonas/debabarrena.html">Debabarrena</a></li>
+<li><a href="zonas/debagoiena.html">Debagoiena</a></li>
+<li><a href="diseno-web-negocios-espana.html" data-t="ft_esp">Toda España</a></li>
+<li><a href="zonas.html" data-t="ft_todas">Los 88 municipios</a></li>
+</ul>
+</details>
+</div>
+<div class="footer__bottom">
+<p>© 2026 OI Studio · <a href="legal.html" data-t="foot_legal">Aviso legal y privacidad</a></p>
+<p data-t="foot_made">Diseñado y desarrollado en Tolosa</p>
+</div>
+</div>
+<div class="footer__mark" aria-hidden="true">OI STUDIO</div>
+</footer>
+
+<script src="assets/main.js?v=23"></script>
+<a class="wa-float" href="https://wa.me/34611497409?text=Hola%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20de%20tu%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.27-1.38c1.45.79 3.08 1.21 4.72 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+</a>
+<script src="/assets/analitica.js?v=2" defer></script>
+</body>
+</html>

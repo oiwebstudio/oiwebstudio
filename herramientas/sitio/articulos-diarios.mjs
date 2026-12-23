@@ -403,5 +403,58 @@ ${cta("¿Quieres ver cómo quedaría la tuya?", "Pásame la dirección de tu web
     ["¿Tengo que cambiar de dominio para renovar la web?", "No. Puedes estrenar diseño con el mismo dominio y es lo más sencillo. Si necesitas cambiarlo, hazlo como un paso aparte y usa la herramienta de cambio de dirección de Search Console."],
   ],
   cierre: `Sigue leyendo: <a href="como-publicar-pagina-web-negocio-checklist.html">publicar una web</a>, <a href="web-lenta-por-que-y-que-hacer-negocio.html">web lenta</a> y <a href="contacto.html">pedir una muestra</a>.`,
+},
+/* ------------------------------------------------------------------ 23/12/2026 · Facturas de proveedores */
+{
+  slug: "ordenar-facturas-proveedores-negocio-pequeno",
+  fecha: "2026-12-23",
+  bodyClass: "ia-pg",
+  title: "Ordenar las facturas de proveedores sin perder el domingo",
+  headline: "Cómo ordenar las facturas de proveedores en un negocio pequeño, con ayuda de la IA",
+  desc: "Un sitio único para las facturas, foto el mismo día, una hoja sencilla y la IA leyendo los datos con tu revisión. Guía para negocios de Gipuzkoa.",
+  ogdesc: "Cómo dejar de buscar facturas a fin de trimestre: un solo sitio, foto al llegar, una hoja y la IA que propone los datos para que tú los revises.",
+  keywords: "ordenar facturas negocio, automatizar facturas con ia, facturas proveedores pequeño negocio, escanear facturas movil, facturas para la gestoria, automatizar tareas repetitivas",
+  crumb: "Facturas de proveedores",
+  h1: "Ordenar las facturas sin perder el domingo",
+  lede: "Una llega por correo, otra viene dentro de la caja del pedido, la tercera está en la guantera. Cuando la gestoría las pide, toca una tarde de buscar y teclear. Esta guía te cuenta cómo juntarlas según llegan y qué parte puede hacer una IA por ti.",
+  img: "stock/sec-cafe-1", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="sitio">Paso 1 · Un solo sitio para todas</h2>
+<p>Antes de automatizar nada, decide dónde va a vivir cada factura. Basta con una carpeta en Google Drive o similar, con una subcarpeta por trimestre. Pide a los proveedores que te las manden a la misma dirección de correo y, en Gmail, crea un filtro que les ponga la etiqueta «Facturas»: así no se mezclan con los pedidos ni con la publicidad.</p>
+<p>Un ejemplo inventado: una cafetería de Tolosa recibe el café y los lácteos con albarán en mano, la luz por correo y el envasado desde la web del proveedor. Tres caminos distintos, un único destino.</p>
+
+<h2 id="foto">Paso 2 · La de papel, foto el mismo día</h2>
+<p>El móvil ya escanea: la aplicación de Google Drive en Android y la de Notas del iPhone enderezan la hoja y la guardan en PDF. Hazlo al recibirla, antes de dejarla encima de la barra. Ponle siempre el nombre igual, por ejemplo <em>2026-12-23 · proveedor · importe</em>, y la encontrarás sin abrir nada.</p>
+<p>Guarda también el papel y pregunta a tu gestoría cuánto tiempo y en qué condiciones puede bastar la copia: una foto no sustituye por sí sola al original.</p>
+${consejo("Pide factura completa, con tus datos fiscales, y no solo el ticket. Con un ticket normalmente no se puede deducir el IVA; confírmalo con tu gestoría.")}
+
+<h2 id="hoja">Paso 3 · Una hoja con cinco columnas</h2>
+<p>No hace falta un programa nuevo para empezar. Una hoja de cálculo con fecha, proveedor, base, IVA y si está pagada ya contesta las dos preguntas de siempre: cuánto he gastado este trimestre y qué me queda por pagar. Si tu gestoría trabaja con un programa concreto, pregunta primero qué formato le viene bien.</p>
+
+<h2 id="ia">Qué puede hacer la IA y qué no</h2>
+<p>La parte pesada es copiar los datos. Las herramientas de IA actuales leen una foto o un PDF y proponen fecha, proveedor e importes, que caen en tu hoja. Funciona bien con facturas claras y falla más con papel arrugado, sellos encima o letra a mano. Por eso:</p>
+<ul class="check">
+<li><strong>Tú revisas cada línea</strong> antes de darla por buena, sobre todo importes e IVA.</li>
+<li><strong>La IA no decide qué es deducible</strong> ni presenta impuestos: eso es de tu gestoría.</li>
+<li><strong>Mira dónde acaban los datos</strong> antes de subir documentos a una herramienta cualquiera.</li>
+</ul>
+<p>Si quieres que la factura que llega al correo acabe sola en la carpeta y en la hoja, eso es una conexión a medida entre tu correo y tus hojas. Lo cuento en <a href="automatizaciones.html">automatizaciones</a>, y si me dices qué usas te doy el precio en 24 horas.</p>
+
+<h2 id="rutina">La rutina que lo mantiene</h2>
+${tabla(["Cuándo", "Qué haces", "Cuánto lleva"], [
+  ["Al llegar", "Foto o reenvío a la carpeta", "Un momento"],
+  ["Cada viernes", "Revisar los datos de la hoja y marcar lo pagado", "Un rato corto"],
+  ["Fin de trimestre", "Compartir la carpeta y la hoja con la gestoría", "Un correo"],
+])}
+<p>Empieza solo con las facturas que te llegan por correo durante un mes. Cuando eso vaya rodado, añade las de papel. Si dudas por dónde empezar con otras tareas, en <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> está el orden que yo seguiría.</p>
+${cta("¿Quieres ver qué se puede conectar en tu negocio?", "Cuéntame cómo te llegan las facturas y qué usas hoy, y te enseño sin compromiso qué parte puede hacerse sola.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Puede una IA meter mis facturas en una hoja de cálculo?", "Sí: puede leer la foto o el PDF y proponer fecha, proveedor e importes. Se equivoca a veces, sobre todo con papel arrugado o letra a mano, así que hay que revisar cada línea antes de darla por buena."],
+    ["¿Vale una foto de la factura o tengo que guardar el papel?", "Guarda el papel salvo que tu gestoría te confirme en qué condiciones puede sustituirlo. La foto sirve para encontrarla y para pasar los datos, no reemplaza por sí sola al original."],
+    ["¿Necesito un programa de facturación para esto?", "Para ordenar las facturas que recibes puedes empezar con una carpeta y una hoja de cálculo. Para las facturas que emites hay normas propias: consulta con tu gestoría qué programa te toca."],
+  ],
+  cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos</a>, <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a> y <a href="contacto.html">pedir una muestra</a>.`,
 },
 ];

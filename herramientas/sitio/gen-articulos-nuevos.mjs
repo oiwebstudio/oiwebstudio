@@ -65,11 +65,13 @@ const HUB = {
   "web-lenta-por-que-y-que-hacer-negocio": { cat: "Webs", tag: "Velocidad", img: "stock/art-seo-local", alt: "Persona mirando una web en el móvil", h2: "Web lenta: por qué tarda en cargar y qué hacer", p: "Fotos pesadas, demasiados añadidos o alojamiento flojo: cómo medir tu web y qué arreglar primero para que cargue rápido en el móvil." },
   "presupuestos-mas-rapidos-negocio-pequeno": { cat: "Automatizaciones", tag: "Presupuestos", img: "stock/art-precio-web", alt: "Persona trabajando con un ordenador portátil", h2: "Cómo hacer presupuestos más rápido", p: "Lista de precios, plantilla y un borrador con IA que tú revisas, para que no se queden para el sábado." },
   "renovar-pagina-web-sin-perder-google": { cat: "Webs", tag: "Renovar", img: "stock/sec-rest-2", alt: "Dos cocineros emplatando en un restaurante", h2: "Renovar tu web sin perder lo que tienes en Google", p: "Qué apuntar antes, qué direcciones conservar, redirecciones 301 y qué revisar después de publicar." },
+  "ordenar-facturas-proveedores-negocio-pequeno": { cat: "Automatizaciones", tag: "Facturas", img: "stock/sec-cafe-1", alt: "Baristas preparando cafés en la barra", h2: "Ordenar las facturas sin perder el domingo", p: "Un solo sitio, foto al llegar, una hoja sencilla y la IA que propone los datos para que tú los revises." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
 const REL = {
+  "ordenar-facturas-proveedores-negocio-pequeno": ["que-automatizar-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno", "contestar-whatsapp-correos-negocio-pequeno"],
   "cuanto-cuesta-un-logo": ["branding-para-negocio-pequeno", "precio-diseno-web-profesional", "como-elegir-disenador-web-gipuzkoa"],
   "branding-para-negocio-pequeno": ["cuanto-cuesta-un-logo", "que-debe-tener-web-negocio-local", "conseguir-resenas-google-negocio-local"],
   "que-automatizar-negocio-pequeno": ["inteligencia-artificial-negocio-pequeno", "conseguir-resenas-google-negocio-local", "google-business-profile-guia"],
