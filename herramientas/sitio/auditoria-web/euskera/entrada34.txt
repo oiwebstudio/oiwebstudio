@@ -1,0 +1,13 @@
+rcm_lede	¿Conoces un bar, un taller o una tienda que necesita web? Preséntamelo. Yo hago el resto y tú cobras una parte cuando el negocio paga.
+rcm_tuyo	Tu parte:
+rcm_p1	Mándame un WhatsApp con el nombre del negocio y el de la persona de contacto. Pregúntale antes si le parece bien que yo le escriba.
+rcm_p2h	Yo hablo con el negocio
+rcm_p3	El negocio paga cuando la web está publicada. Después recibes el 20 % del precio, sin IVA.
+rcm_h2b	Condiciones claras
+rcm_a1	Cualquier persona que trate con negocios: gestorías, informáticos, imprentas, fotógrafos o comerciales. También puedes recomendar el bar de un amigo. No hace falta saber de webs.
+rcm_a2	Cuando el negocio paga. Las webs se pagan una vez publicadas, así que tu parte llega después. Si el negocio no contrata o no paga, no hay comisión. Antes de tu primera recomendación te digo a partir de qué fecha puedo pagarte.
+rcm_a3	Recibes el 20 % de cada cuota que el negocio pague durante su primer año. La cuota de mantenimiento de las webs no entra: ese dinero paga el alojamiento, el dominio y los cambios.
+rcm_q4	¿Y si tú ya habías hablado antes con ese negocio?
+rcm_a4	Te lo digo en cuanto me das el nombre del negocio. Si dos personas me presentan el mismo negocio, cuenta la primera persona que me lo presentó.
+rcm_a5	Depende de tu caso y de si es algo puntual. Lo hablamos antes de tu primera recomendación y te doy las condiciones por escrito.
+rcm_meta_d	¿Conoces un negocio que necesita web? Preséntamelo. Si el negocio contrata y paga la web, tú recibes el 20 % del precio. Sin cuotas y sin mínimos.

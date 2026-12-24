@@ -1,0 +1,5 @@
+rcm_h1	Negozio bat gomendatzen du eta prezioaren % 20 jasotzen du
+rcm_a1	Negozioekin lan egiten duen edonor: gestoriak, informatikako teknikariak, inprimategiak, argazkilariak edo komertzialak. Lagun baten taberna ere gomenda dezakezu. Ez da beharrezkoa webguneen berri izatea.
+rcm_a4	Negozioaren izena eman bezain laster esango dizut. Bi pertsonak negozio bera gomendatzen badidate, komisioa lehenengoarentzat da.
+rcm_a5	Zure kasuaren arabera eta zerbait puntuala den kontuan hartuta. Lehen gomendioa egin aurretik, azalduko dizut, eta baldintzak idatziz emango dizkizut.
+rcm_a2b	Zure lehen gomendioaren aurretik esango dizut noiz has naitekeen ordaintzen.

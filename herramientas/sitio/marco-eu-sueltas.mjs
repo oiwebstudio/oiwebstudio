@@ -14,7 +14,7 @@ import { MARCO_EU } from "./euskera-zonas.mjs";
 const WEB = path.resolve("web");
 const i18n = fs.readFileSync(path.join(WEB, "assets/i18n.js"), "utf8");
 const DICT = Function(`return ${i18n.match(/const EU = (\{[\s\S]*?\n\});/)[1]}`)();
-const CON_EU = /href="(index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding)\.html(#[^"]*)?"/g;
+const CON_EU = /href="(index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding|recomienda)\.html(#[^"]*)?"/g;
 
 const sueltas = fs.readdirSync(WEB).filter((f) => /^adimen-artifizial(a-negozioentzat|eko-agenteak)-.+\.html$/.test(f));
 for (const f of sueltas) {
@@ -27,7 +27,7 @@ for (const f of sueltas) {
   const traducir = (s) => s
     /* pie.mjs toma el prefijo del enlace del logo (eu/index.html) y lo pone en todos: se quita donde no hay eu/. */
     .replace(/src="eu\/assets\//g, 'src="assets/')
-    .replace(/href="eu\/(?!(?:index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding)\.html)([^"]*)"/g, 'href="$1"')
+    .replace(/href="eu\/(?!(?:index|precios|contacto|trabajos|sobre-mi|seo-posicionamiento-google|automatizaciones|branding|recomienda)\.html)([^"]*)"/g, 'href="$1"')
     .replace(/(<([a-z0-9]+)\b[^>]*\bdata-t="([a-z_0-9]+)"[^>]*>)([\s\S]*?)(<\/\2>)/g, (m, open, tag, k, inner, close) => (DICT[k] != null ? open + DICT[k] + close : m))
     .replace(CON_EU, (m, p, hash = "") => `href="eu/${p}.html${hash}"`);
   /* 7/12/2026 (revisión de la auditoría): los enlaces del pie sin data-t (guías, revisión gratis, web al día) van en euskera

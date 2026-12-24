@@ -15,6 +15,11 @@
  */
 
 export const PARES_PAGINAS_EU = {
+  // 24/12/2026: mensajes de WhatsApp ya escritos, con Itzultzaile Neuronala.
+  "recomienda.html": [
+    ["https://wa.me/34611497409?text=Hola%2C%20quiero%20recomendar%20negocios%20a%20OI%20Studio.%20%C2%BFMe%20mandas%20las%20condiciones%3F", "https://wa.me/34611497409?text=Kaixo%2C%20negozioak%20gomendatu%20nahi%20dizkiot%20OI%20Studiori.%20Baldintzak%20bidaliko%20dizkidazu%3F"],
+    ["https://wa.me/34611497409?text=Hola%2C%20quiero%20recomendarte%20un%20negocio.", "https://wa.me/34611497409?text=Kaixo%2C%20negozio%20bat%20gomendatu%20nahi%20dizut."],
+  ],
   "index.html": [
     ["Antes y después", "Lehenago eta geroago"],
     ["Arrastra y mira el cambio", "Arrastatu eta begiratu aldaketa"],
@@ -90,6 +95,7 @@ export const PARES_PAGINAS_EU = {
 
 /** Cadenas del JSON-LD (nombres de servicios, migas de pan, descripciones): solo si son el valor entero. */
 export const PARES_LD = [
+  ["Recomienda un negocio", "Gomendatu negozio bat"],
   ["Webs hechas en Tolosa: Errotatxo, A.Berri, Torino, Beko Errota, Muniota, Plakodur y Arkitalde, y muestras navegables por sector para negocios locales.", "Tolosan egindako webguneak: Errotatxo, A.Berri, Torino, Beko Errota, Muniota, Plakodur eta Arkitalde, eta tokiko negozioetarako sektoreko lagin nabigagarriak."],
   ["Estudio de diseño y desarrollo web con base en Tolosa (Gipuzkoa, País Vasco). No confundir con otras empresas llamadas OI Studio o Studio Oi de otros países.", "Web diseinu eta garapeneko enpresa, egoitza Tolosan (Gipuzkoa, Euskadi) duena. Ez nahastu beste herrialde batzuetako OI Studio edo Studio Oi izeneko enpresekin."],
   ["Webs bonitas para cualquier tipo de negocio.", "Web politak edozein negozio motatarako."],

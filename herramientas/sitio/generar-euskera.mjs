@@ -26,7 +26,7 @@ const SOLO_COMPROBAR = process.argv.includes("--check");
    propósito: apenas tienen texto marcado como traducible y saldrían medio en
    castellano, que es peor que no tenerlas. Las de zona no usan data-t: las que
    tienen versión en euskera se traducen con los pares de euskera-zonas.mjs. */
-const PAGINAS = ["index.html", "precios.html", "contacto.html", "trabajos.html", "sobre-mi.html", "seo-posicionamiento-google.html", "automatizaciones.html", "branding.html"];
+const PAGINAS = ["index.html", "precios.html", "contacto.html", "trabajos.html", "sobre-mi.html", "seo-posicionamiento-google.html", "automatizaciones.html", "branding.html", "recomienda.html"];
 const ZONAS = Object.keys(ZONAS_EU);
 
 /* Todo lo que existe en /eu/: los enlaces internos que apunten aquí se
@@ -84,6 +84,11 @@ const META = {
   "branding.html": {
     title: "Branding eta logoen diseinua Gipuzkoan, 220 €-tik aurrera | OI Studio",
     desc: "Logotipoa eta nortasun korporatiboa diseinatzea Gipuzkoako negozioetarako: logoa 220 €, identitatea 440 € eta marka osoa 820 € + BEZ.",
+  },
+  // 24/12/2026, con Itzultzaile Neuronala (salida33-35).
+  "recomienda.html": {
+    title: "Gomendatu negozio bat eta eraman % 20 | OI Studio",
+    desc: "Ezagutzen duzu webgunea behar duen negozio bat? Aurkez iezadazu. Negozioak kontratatzen badu eta webgunea ordaintzen badu, zuk prezioaren % 20 jasoko duzu.",
   },
 };
 

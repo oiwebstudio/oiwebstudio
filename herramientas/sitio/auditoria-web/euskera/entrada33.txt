@@ -1,0 +1,46 @@
+rcm_h1	Recomienda un negocio y llévate el 20 %
+rcm_lede	¿Conoces un bar, un taller o una tienda que necesita web? Preséntamelo. Yo hago el resto y tú cobras una parte cuando la paga.
+rcm_b1	Quiero recomendar
+rcm_b2	Cómo funciona
+rcm_leg	Si el negocio contrata:
+rcm_o1	Web de una página
+rcm_o2	Web con secciones
+rcm_o3	Web con reservas
+rcm_o4	Restaurante o casa rural
+rcm_o5	Tienda online
+rcm_o6	Logo
+rcm_tuyo	Tú te llevas
+rcm_precio	Precio, sin IVA:
+rcm_h2a	Tú presentas, yo hago la web
+rcm_p1h	Me dices qué negocio es
+rcm_p1	Un WhatsApp con el nombre y con quién hablar. Pregúntale antes si le parece bien que le escriba.
+rcm_p2h	Hablo yo con ellos
+rcm_p2	Les enseño una muestra y les doy un precio cerrado. No tienes que vender ni explicar nada.
+rcm_p3h	Cobras tu parte
+rcm_p3	El negocio paga cuando su web está publicada. Entonces te llega el 20 % del precio, sin IVA.
+rcm_h2b	El trato, claro
+rcm_t1	No pagas nada por entrar y no hay un mínimo.
+rcm_t2	El negocio paga lo mismo venga de ti o no.
+rcm_t3	Las condiciones, por escrito antes de empezar.
+rcm_t4	Solo cobras por negocios que contratan, no por traer a otras personas.
+rcm_t5	Una recomendación vale seis meses desde que me la mandas.
+rcm_t6	Nada de mensajes masivos en mi nombre.
+rcm_h2c	Antes de recomendar
+rcm_q1	¿Quién puede recomendar?
+rcm_a1	Cualquiera que trate con negocios: gestorías, informáticos, imprentas, fotógrafos, comerciales o alguien con un amigo que tiene un bar. No hace falta saber de webs.
+rcm_q2	¿Cuándo cobro?
+rcm_a2	Cuando el negocio paga. Mis webs se pagan al final, al publicarlas, así que tu parte llega después. Si el negocio no contrata o no paga, no hay comisión. Antes de tu primera recomendación te digo desde qué fecha puedo pagarte.
+rcm_q3	¿Y si contrata una automatización con cuota al mes?
+rcm_a3	Te llevas el 20 % de cada cuota que pague durante su primer año. La cuota de mantenimiento de las webs no entra: ese dinero paga el alojamiento, el dominio y los cambios.
+rcm_q4	¿Y si ya habías hablado con ese negocio?
+rcm_a4	Te lo digo en cuanto me das el nombre, antes de que te molestes. Si dos personas me presentan el mismo negocio, cuenta la primera.
+rcm_q5	¿Necesito ser autónomo?
+rcm_a5	Depende de tu caso y de si es algo puntual. Lo vemos antes de tu primera recomendación, con las condiciones por escrito.
+rcm_h2d	¿En qué negocio estás pensando?
+rcm_fin	Dime cuál es y te digo si puedo ayudarle.
+rcm_b3	Recomendar por WhatsApp
+nav_recomienda	Recomienda un negocio
+rcm_meta_t	Recomienda un negocio y llévate el 20 %
+rcm_meta_d	¿Conoces un negocio que necesita web? Preséntamelo. Si la contrata y la paga, te llevas el 20 % de su precio. Sin cuotas, sin mínimos y sin vender nada tú.
+rcm_wa1	Hola, quiero recomendar negocios a OI Studio. ¿Me mandas las condiciones?
+rcm_wa2	Hola, quiero recomendarte un negocio.

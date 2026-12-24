@@ -1,0 +1,5 @@
+rcm_h1	Recomienda un negocio y recibe el 20 % del precio
+rcm_a1	Cualquier persona que trate con negocios: gestorías, técnicos informáticos, imprentas, fotógrafos o comerciales. También puedes recomendar el bar de un amigo. No hace falta saber de webs.
+rcm_a4	Te lo digo en cuanto me das el nombre del negocio. Si dos personas me recomiendan el mismo negocio, la comisión es para la primera.
+rcm_a5	Depende de tu caso y de si es algo puntual. Antes de tu primera recomendación te lo explicaré y te daré las condiciones por escrito.
+rcm_a2b	Antes de tu primera recomendación te diré cuándo puedo empezar a pagarte.

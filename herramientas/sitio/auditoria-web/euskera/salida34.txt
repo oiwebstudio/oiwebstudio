@@ -1,0 +1,13 @@
+rcm_lede	Ezagutzen duzu webgunea behar duen taberna, tailer edo denda bat? Aurkez iezadazu. Nik egiten dut gainerakoa eta zuk zati bat kobratzen duzu negozioak ordaintzen duenean.
+rcm_tuyo	Zure zatia:
+rcm_p1	Bidali iezadazu WhatsApp bat negozioaren eta harremanetarako pertsonaren izenarekin. Galdetu aurretik ea ondo iruditzen zaion nik idaztea.
+rcm_p2h	Nik negozioarekin hitz egiten dut
+rcm_p3	Negozioak ordaindu egiten du webgunea argitaratuta dagoenean. Ondoren, prezioaren % 20 jasotzen duzu, BEZik gabe.
+rcm_h2b	Baldintza argiak
+rcm_a1	Negozioekin lan egiten duen edonor: gestoriak, informatikoak, inprimategiak, argazkilariak edo komertzialak. Lagun baten taberna ere gomenda dezakezu. Ez da beharrezkoa webguneen berri izatea.
+rcm_a2	Negozioak ordaintzen duenean. Webguneak argitaratu ondoren ordaintzen dira, beraz, zure partea geroago iritsiko da. Negozioak kontratatzen ez badu edo ordaintzen ez badu, ez dago komisiorik. Zure lehen gomendioa baino lehen esango dizut noiztik aurrera ordain diezazukedan.
+rcm_a3	Negozioak bere lehen urtean ordaintzen duen kuota bakoitzaren % 20 jasotzen duzu. Webguneen mantentze-kuota ez da sartzen: diru horrek ostatua, domeinua eta aldaketak ordaintzen ditu.
+rcm_q4	Eta zuk lehenago hitz egin bazenuen negozio horrekin?
+rcm_a4	Negozioaren izena eman bezain laster esango dizut. Bi pertsonak negozio bera aurkezten badidate, kontatu aurkeztu didan lehen pertsonak.
+rcm_a5	Zure kasuaren arabera eta zerbait puntuala den kontuan hartuta. Zure lehen gomendioaren aurretik hitz egin genuen, eta baldintzak idatziz ematen dizkizut.
+rcm_meta_d	Ezagutzen duzu webgunea behar duen negozio bat? Aurkez iezadazu. Negozioak kontratatzen badu eta webgunea ordaintzen badu, zuk prezioaren % 20 jasoko duzu. Kuotarik gabe eta gutxienekorik gabe.
