@@ -457,4 +457,61 @@ ${cta("¿Quieres ver qué se puede conectar en tu negocio?", "Cuéntame cómo te
   ],
   cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos</a>, <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a> y <a href="contacto.html">pedir una muestra</a>.`,
 },
+/* ------------------------------------------------------------------ 24/12/2026 · Fotos para la web */
+{
+  slug: "fotos-para-la-web-de-tu-negocio-con-el-movil",
+  fecha: "2026-12-24",
+  bodyClass: "ia-pg",
+  title: "Fotos para la web de tu negocio hechas con el móvil",
+  headline: "Cómo hacer con el móvil las fotos para la web de tu negocio",
+  desc: "Qué fotos necesita la web de un negocio, cómo hacerlas con el móvil, cómo enviarlas sin que pierdan calidad y qué permisos pedir antes de publicarlas.",
+  ogdesc: "Qué fotos hacer, con qué luz, cómo mandarlas sin que se estropeen y qué no publicar. Guía para negocios de Gipuzkoa.",
+  keywords: "fotos para web de negocio, hacer fotos con el movil para mi web, fotos de local para pagina web, fotos de producto con el movil",
+  crumb: "Fotos para tu web",
+  h1: "Fotos para tu web hechas con el móvil",
+  lede: "Muchas webs de negocio se quedan paradas esperando las fotos. Con el móvil que llevas en el bolsillo y una mañana tranquila se puede sacar material muy digno. Esta guía te cuenta qué fotografiar, cómo hacerlo y qué revisar antes de publicarlo.",
+  img: "stock/sec-pan-1", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="lista">Paso 1 · Haz la lista antes de disparar</h2>
+<p>Las fotos sirven para contestar lo que alguien se pregunta antes de ir: dónde es, cómo es por dentro, quién atiende y qué se vende. Con eso sale la lista:</p>
+<ul class="check">
+<li><strong>La fachada</strong>, tal como se ve llegando por la calle.</li>
+<li><strong>El interior</strong>, desde la puerta y desde un rincón, sin cosas de paso por medio.</li>
+<li><strong>Las personas</strong> que atienden, trabajando.</li>
+<li><strong>Tres a seis productos o trabajos</strong> de los que más te piden.</li>
+<li><strong>Las manos en el oficio</strong>: amasar, cortar, medir, montar.</li>
+</ul>
+<p>Un ejemplo inventado: una panadería de Beasain apunta fachada, mostrador a primera hora, el obrador, cuatro panes y la persona que hornea. Diez fotos bien hechas valen más que cien repetidas.</p>
+
+<h2 id="luz">Paso 2 · La luz y el encuadre</h2>
+<p>Limpia la lente con un paño: el móvil vive en bolsillos y la huella deja todo lechoso. Aprovecha la luz de día, cerca de la puerta o de una ventana, y apaga las luces amarillas si tiñen la escena. No uses el flash.</p>
+<p>No amplíes con los dedos: acércate tú, o usa solo los objetivos que traiga el teléfono (0,5×, 2×…). Mantén las líneas rectas, deja aire alrededor de lo importante y haz cada foto dos veces, <strong>en horizontal y en vertical</strong>. En la web, el ordenador pide una forma y el móvil otra.</p>
+${consejo("Ordena el encuadre antes, no después: fuera cajas, cables, bayetas y el calendario de la pared. Es el retoque más barato que hay.")}
+
+<h2 id="envio">Paso 3 · Envíalas sin que se estropeen</h2>
+<p>WhatsApp comprime las fotos al mandarlas como imagen. Para que lleguen enteras, envíalas <strong>como documento</strong>, o súbelas a una carpeta compartida. Manda los originales, sin filtros ni texto encima: recortar y ajustar para la web es un paso posterior.</p>
+<p>Una vez en la web, cada foto tiene que ir reducida a su tamaño de uso. Si se sube tal cual sale del móvil, la página tarda en cargar; lo explico en <a href="web-lenta-por-que-y-que-hacer-negocio.html">por qué una web va lenta</a>.</p>
+
+<h2 id="permisos">Paso 4 · Permisos y fotos ajenas</h2>
+<p>Si sale alguien reconocible, pídele permiso antes, a clientes y a empleados, y mejor por escrito. Con menores, el permiso lo dan sus padres o tutores. Cuida también lo que se cuela: matrículas, pantallas con datos o una agenda abierta.</p>
+<p>No uses fotos que encuentres en Google ni las que subió un cliente a una reseña sin pedírselas: tienen autor. Si te falta una imagen, mejor una tuya sencilla que una de banco que no es tu local.</p>
+
+<h2 id="donde">Dónde van esas fotos</h2>
+${tabla(["Sitio", "Qué foto funciona", "Forma"], [
+  ["Portada de la web", "La mejor del local o del oficio", "Horizontal y vertical"],
+  ["Ficha de Google", "Fachada, interior y productos", "La que salga natural"],
+  ["Redes", "Las manos y el día a día", "Vertical"],
+])}
+<p>La misma sesión sirve para la web y para <a href="google-business-profile-guia.html">la ficha de Google</a>. Y cuando cambie algo (reforma, carta nueva, temporada), repite solo esas fotos.</p>
+${cta("¿Quieres ver tus fotos puestas en una web?", "Mándame unas cuantas, aunque sean de prueba, y te enseño sin compromiso cómo quedaría tu negocio.", "Pedir una muestra gratis")}
+<p>También puedes repasar <a href="automatizaciones.html">las tareas que se pueden automatizar</a> una vez la web esté en marcha.</p>
+`,
+  faq: [
+    ["¿Sirve el móvil para las fotos de la web de mi negocio?", "En muchos casos sí, con la lente limpia, luz de día y sin ampliar con los dedos. Para un catálogo grande o producto con reflejos puede compensar un fotógrafo."],
+    ["¿Cómo mando las fotos para que no pierdan calidad?", "Como documento en WhatsApp o en una carpeta compartida. Si se envían como imagen normal, la aplicación las comprime."],
+    ["¿Puedo publicar fotos en las que salen clientes?", "Pide permiso antes a quien se le reconozca, mejor por escrito. Si es menor, el permiso lo dan sus padres o tutores. Si no lo tienes, encuadra sin que se le reconozca."],
+  ],
+  cierre: `Sigue leyendo: <a href="web-lenta-por-que-y-que-hacer-negocio.html">web lenta</a>, <a href="google-business-profile-guia.html">ficha de Google</a> y <a href="contacto.html">pedir una muestra</a>.`,
+},
 ];
