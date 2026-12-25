@@ -67,11 +67,13 @@ const HUB = {
   "renovar-pagina-web-sin-perder-google": { cat: "Webs", tag: "Renovar", img: "stock/sec-rest-2", alt: "Dos cocineros emplatando en un restaurante", h2: "Renovar tu web sin perder lo que tienes en Google", p: "Qué apuntar antes, qué direcciones conservar, redirecciones 301 y qué revisar después de publicar." },
   "ordenar-facturas-proveedores-negocio-pequeno": { cat: "Automatizaciones", tag: "Facturas", img: "stock/sec-cafe-1", alt: "Baristas preparando cafés en la barra", h2: "Ordenar las facturas sin perder el domingo", p: "Un solo sitio, foto al llegar, una hoja sencilla y la IA que propone los datos para que tú los revises." },
   "fotos-para-la-web-de-tu-negocio-con-el-movil": { cat: "Webs", tag: "Fotos", img: "stock/sec-pan-1", alt: "Panes artesanos con espigas de trigo", h2: "Fotos para tu web hechas con el móvil", p: "Qué fotografiar, con qué luz, cómo enviarlas sin que pierdan calidad y qué permisos pedir." },
+  "control-de-existencias-pedidos-negocio-pequeno": { cat: "Automatizaciones", tag: "Existencias", img: "stock/sec-flor-1", alt: "Cubos de flores en la entrada de una floristería", h2: "Control de existencias y pedidos sin ir de memoria", p: "Lista corta, un mínimo por producto, una hoja que avisa y el borrador del pedido." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
 const REL = {
+  "control-de-existencias-pedidos-negocio-pequeno": ["ordenar-facturas-proveedores-negocio-pequeno", "que-automatizar-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno"],
   "fotos-para-la-web-de-tu-negocio-con-el-movil": ["web-lenta-por-que-y-que-hacer-negocio", "google-business-profile-guia", "como-publicar-pagina-web-negocio-checklist"],
   "ordenar-facturas-proveedores-negocio-pequeno": ["que-automatizar-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno", "contestar-whatsapp-correos-negocio-pequeno"],
   "cuanto-cuesta-un-logo": ["branding-para-negocio-pequeno", "precio-diseno-web-profesional", "como-elegir-disenador-web-gipuzkoa"],

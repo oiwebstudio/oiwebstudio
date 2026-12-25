@@ -514,4 +514,67 @@ ${cta("¿Quieres ver tus fotos puestas en una web?", "Mándame unas cuantas, aun
   ],
   cierre: `Sigue leyendo: <a href="web-lenta-por-que-y-que-hacer-negocio.html">web lenta</a>, <a href="google-business-profile-guia.html">ficha de Google</a> y <a href="contacto.html">pedir una muestra</a>.`,
 },
+/* ------------------------------------------------------------------ 25/12/2026 · Existencias y pedidos */
+{
+  slug: "control-de-existencias-pedidos-negocio-pequeno",
+  fecha: "2026-12-25",
+  bodyClass: "ia-pg",
+  title: "Control de existencias y pedidos en un negocio pequeño",
+  headline: "Cómo controlar las existencias y pedir a tiempo en un negocio pequeño",
+  desc: "Cómo saber qué te queda y cuándo pedir en un negocio pequeño: lista corta, mínimo por producto, hoja con aviso y qué puede hacer la IA.",
+  ogdesc: "Qué contar, cómo fijar el mínimo, una hoja que avisa sola y el borrador del pedido. Guía para negocios de Gipuzkoa.",
+  keywords: "control de existencias negocio pequeño, inventario pequeño comercio, hacer pedidos a proveedores, automatizar inventario",
+  crumb: "Existencias y pedidos",
+  h1: "Control de existencias y pedidos sin ir de memoria",
+  lede: "Te enteras de que falta algo cuando ya lo estás buscando, y el pedido sale deprisa y de memoria. No hace falta un programa grande para evitarlo: una lista corta, un mínimo por producto y una hoja que te avise. Te cuento cómo lo montaría.",
+  img: "stock/sec-flor-1", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="lista">Paso 1 · Cuenta solo lo que te deja tirado</h2>
+<p>Intentar inventariar todo de golpe es la forma más rápida de abandonar. Empieza por los productos que, si faltan, te paran una venta o un trabajo. Apunta de cada uno cuatro cosas:</p>
+<ul class="check">
+<li><strong>Nombre</strong>, siempre escrito igual.</li>
+<li><strong>Unidad</strong> en la que lo cuentas: caja, kilo, rollo, unidad suelta.</li>
+<li><strong>Proveedor</strong> y cómo se le pide.</li>
+<li><strong>Días que tarda en llegar</strong> desde que lo pides.</li>
+</ul>
+<p>Un ejemplo inventado: una floristería de Tolosa no apunta cada flor, que cambia con la temporada. Apunta papel de envolver, cinta, esponja floral, jarrones básicos y tarjetas. Lo que no caduca y nunca se puede quedar a cero.</p>
+
+<h2 id="minimo">Paso 2 · Pon un mínimo a cada cosa</h2>
+<p>El mínimo es la cantidad a partir de la cual hay que pedir. Para calcularlo, piensa cuánto gastas mientras llega el pedido y súmale un margen para una semana movida. Antes de una campaña (Navidad, fiestas del pueblo, temporada de bodas) súbelo y bájalo después.</p>
+${consejo("No busques el número exacto el primer día. Pon uno prudente y corrígelo cada vez que algo se te acabe o se te amontone.")}
+
+<h2 id="hoja">Paso 3 · Una hoja que avise sola</h2>
+<p>Con Google Sheets o Excel basta. Una fila por producto y estas columnas:</p>
+${tabla(["Columna", "Qué pones"], [
+  ["Producto y proveedor", "Se rellena una vez"],
+  ["Mínimo", "Se ajusta de vez en cuando"],
+  ["Quedan", "Lo que cuentas en cada repaso"],
+  ["Pedir", "Se marca sola cuando «Quedan» llega al mínimo"],
+])}
+<p>La última columna es una fórmula sencilla y un color que salta a la vista. Ordena las filas como están en el almacén y contarás de una pasada, con el móvil en la mano.</p>
+
+<h2 id="ia">Qué puede hacer la IA y qué no</h2>
+<p>La IA no ve tu estantería. Si nadie apunta lo que sale o lo que queda, no hay hoja que acierte. Donde sí ayuda hoy es en el papeleo de alrededor:</p>
+<ul class="check">
+<li><strong>Leer la foto de un albarán</strong> y proponer qué ha entrado, para que no lo teclees.</li>
+<li><strong>Preparar el mensaje del pedido</strong> a partir de las filas marcadas, separado por proveedor.</li>
+<li><strong>Ordenar una lista escrita a mano</strong> en filas para empezar la hoja.</li>
+</ul>
+<p>Revisa siempre antes de enviar: puede confundir una referencia o leer mal una cantidad, sobre todo con letra a mano. El pedido lo mandas tú.</p>
+<p>Si quieres que esos pasos vayan unidos (albarán a la hoja, hoja al borrador del pedido), es una conexión a medida con las herramientas que ya usas. Mira lo que se puede <a href="automatizaciones.html">automatizar y conectar</a>, y si me cuentas tu caso te doy el precio en 24 horas.</p>
+
+<h2 id="rutina">La rutina que lo mantiene</h2>
+<p>Elige un día y una hora en los que haya poca gente, y que el repaso tenga dueño: si es de todos, no lo hace nadie. Cuenta, mira lo marcado, envía los pedidos y anota la fecha al lado. Cuando llegue la mercancía, comprueba las cajas contra el pedido antes de guardarlas.</p>
+<p>A las pocas semanas verás qué mínimos están mal y qué productos no se mueven. Si tienes caja o tienda online que ya lleva existencias, úsala antes de abrir otra hoja: dos listas distintas acaban sin cuadrar.</p>
+<p>Y las facturas de esos proveedores, a su sitio: lo explico en <a href="ordenar-facturas-proveedores-negocio-pequeno.html">ordenar las facturas sin perder el domingo</a>. Si dudas por qué tarea empezar, mira <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a>.</p>
+${cta("¿Quieres ver cómo quedaría en tu negocio?", "Cuéntame qué pides, a quién y qué usas hoy, y te enseño sin compromiso qué parte puede hacerse sola.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Necesito un programa de inventario para un negocio pequeño?", "No para empezar. Una hoja de cálculo con mínimo, cantidad que queda y proveedor cubre lo básico. Si tu caja o tu tienda online ya lleva existencias, usa eso antes de abrir otra lista."],
+    ["¿Puede la IA hacer los pedidos sola?", "Puede preparar el borrador a partir de lo que esté marcado en la hoja, pero conviene que lo revises y lo envíes tú. Además, solo sabe lo que alguien ha apuntado."],
+    ["¿Cada cuánto hay que contar?", "Depende de lo rápido que gastes y de lo que tarde el proveedor. Un repaso semanal es un buen punto de partida, y más seguido en campaña."],
+  ],
+  cierre: `Sigue leyendo: <a href="ordenar-facturas-proveedores-negocio-pequeno.html">ordenar las facturas</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar</a> y <a href="contacto.html">pedir una muestra</a>.`,
+},
 ];
