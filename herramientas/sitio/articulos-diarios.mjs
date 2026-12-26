@@ -577,4 +577,62 @@ ${cta("¿Quieres ver cómo quedaría en tu negocio?", "Cuéntame qué pides, a q
   ],
   cierre: `Sigue leyendo: <a href="ordenar-facturas-proveedores-negocio-pequeno.html">ordenar las facturas</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar</a> y <a href="contacto.html">pedir una muestra</a>.`,
 },
+/* ------------------------------------------------------------------ 26/12/2026 · Textos de la web */
+{
+  slug: "textos-para-la-web-de-tu-negocio-que-escribir",
+  fecha: "2026-12-26",
+  bodyClass: "ia-pg",
+  title: "Textos para la web de tu negocio: qué escribir",
+  headline: "Qué escribir en la web de tu negocio, página por página",
+  desc: "Qué poner en la portada, los servicios, «sobre nosotros» y el contacto de la web de un negocio pequeño, con ejemplos y sin frases vacías.",
+  ogdesc: "Portada, servicios, sobre nosotros y contacto: qué escribir y qué borrar, con ejemplos para un negocio de Gipuzkoa.",
+  keywords: "textos para pagina web, que escribir en la web de mi negocio, textos web negocio pequeño, contenido pagina web",
+  crumb: "Textos de la web",
+  h1: "Qué escribir en la web de tu negocio",
+  lede: "La web está medio pensada, pero llegas a los textos y te quedas en blanco, o copias frases que valdrían para cualquiera. No hace falta escribir bonito: hace falta contestar lo que se pregunta antes de llamarte. Te cuento qué pondría en cada página.",
+  img: "stock/sec-taller-1",
+  min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="antes">Antes de escribir: las preguntas que ya te hacen</h2>
+<p>El mejor guion de tu web está en tu teléfono. Repasa los últimos mensajes y apunta qué te preguntan antes de venir: si trabajas en su pueblo, cuánto tarda, cómo se pide hora, qué pasa si hay que cancelar. Cada pregunta repetida es una frase que falta en la web.</p>
+<p>Apunta también las palabras que usan. Si te dicen «cambiar las pastillas» y tú escribes «sistemas de frenado», pon las dos, con la suya delante.</p>
+
+<h2 id="portada">La portada: qué haces, dónde y cómo pedirlo</h2>
+<p>Quien entra tiene que entenderlo sin bajar la pantalla. Tres cosas: a qué te dedicas, en qué pueblo y un botón para llamar, escribir o reservar.</p>
+<p>Un ejemplo inventado, para un taller de Azpeitia:</p>
+${tabla(["En vez de esto", "Prueba con esto"], [
+  ["Bienvenidos a nuestra página web", "Taller mecánico en Azpeitia: revisiones, frenos y neumáticos"],
+  ["Ofrecemos un servicio de calidad y confianza", "Antes de tocar el coche te digo qué tiene y cuánto cuesta"],
+  ["No dude en contactar con nosotros", "Pide cita por WhatsApp"],
+])}
+<p>Pon solo lo que cumples. Si no siempre das el precio antes, no lo escribas.</p>
+
+<h2 id="servicios">Los servicios: uno por bloque</h2>
+<p>Una lista de doce palabras separadas por comas no explica nada. Dale a cada servicio su bloque con cuatro datos:</p>
+<ul class="check">
+<li><strong>Para qué problema es</strong> («el coche vibra al frenar»).</li>
+<li><strong>Qué haces tú</strong>, en una o dos frases.</li>
+<li><strong>Cuánto tarda</strong>, si lo sabes.</li>
+<li><strong>Precio o «desde»</strong>, si puedes darlo. Si depende, di de qué depende.</li>
+</ul>
+
+<h2 id="sobre">«Sobre nosotros»: quién va a atender</h2>
+<p>No hace falta la historia completa. Di quién eres, desde cuándo, qué se te da bien y qué no haces. Una foto tuya en el local vale más que tres párrafos sobre valores. Si la foto es el problema, mira <a href="fotos-para-la-web-de-tu-negocio-con-el-movil.html">cómo hacer fotos para tu web con el móvil</a>.</p>
+
+<h2 id="contacto">Contacto: sin nada que adivinar</h2>
+<p>Dirección escrita (no solo un mapa), teléfono que se pueda tocar, horario con los días que cierras y cómo aparcar si no es fácil. Que coincida letra por letra con tu ficha de Google.</p>
+
+<h2 id="ia">¿Puede escribirlos la IA?</h2>
+<p>Puede ayudarte con el borrador. Pásale tus notas y las preguntas de tus clientes y pídele frases cortas, sin adjetivos. Lo que no puede saber es cómo trabajas: si le dejas rellenar huecos, se los inventa. Revisa precios, plazos y cualquier «el mejor» o «líder», y borra lo que no puedas demostrar.</p>
+<p>Los textos en euskera, escríbelos o revísalos aparte; lo explico en <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>. Y si además quieres quitarte trabajo repetido, mira las <a href="automatizaciones.html">automatizaciones</a>.</p>
+
+<h2 id="prueba">La prueba de los cinco segundos</h2>
+<p>Enseña la portada en el móvil a alguien que no conozca tu negocio, tápala a los cinco segundos y pregunta qué haces y dónde. Si duda, cambia la primera frase antes que el diseño.</p>
+${consejo("Lee cada texto en voz alta. Si no se lo dirías así a un cliente en el mostrador, reescríbelo.")}
+${cta("¿No te salen los textos?", "Cuéntame a qué te dedicas y te preparo una muestra con un primer borrador, sin compromiso.", "Pedir una muestra gratis")}
+`,
+  faq: [["¿Cuánto texto necesita la web de un negocio pequeño?","El que haga falta para contestar qué haces, dónde, cuánto cuesta o de qué depende, y cómo pedirlo. Mejor pocas frases concretas que páginas de relleno."],["¿Puedo copiar los textos de otra web?","No. Los textos tienen autor, y además no cuentan cómo trabajas tú. Mira otras webs para ver qué apartados tienen, pero escribe con tus palabras."],["¿Puede la IA escribir los textos de mi web?","Puede preparar un borrador a partir de tus notas. Tú tienes que revisar datos, precios y plazos, porque lo que no sabe puede inventárselo."]],
+  cierre: "Sigue leyendo: <a href=\"que-debe-tener-web-negocio-local.html\">qué debe tener la web de un negocio local</a>, <a href=\"fotos-para-la-web-de-tu-negocio-con-el-movil.html\">fotos con el móvil</a> y <a href=\"contacto.html\">pedir una muestra gratis</a>.",
+},
 ];
