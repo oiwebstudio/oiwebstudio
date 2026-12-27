@@ -635,4 +635,59 @@ ${cta("¿No te salen los textos?", "Cuéntame a qué te dedicas y te preparo una
   faq: [["¿Cuánto texto necesita la web de un negocio pequeño?","El que haga falta para contestar qué haces, dónde, cuánto cuesta o de qué depende, y cómo pedirlo. Mejor pocas frases concretas que páginas de relleno."],["¿Puedo copiar los textos de otra web?","No. Los textos tienen autor, y además no cuentan cómo trabajas tú. Mira otras webs para ver qué apartados tienen, pero escribe con tus palabras."],["¿Puede la IA escribir los textos de mi web?","Puede preparar un borrador a partir de tus notas. Tú tienes que revisar datos, precios y plazos, porque lo que no sabe puede inventárselo."]],
   cierre: "Sigue leyendo: <a href=\"que-debe-tener-web-negocio-local.html\">qué debe tener la web de un negocio local</a>, <a href=\"fotos-para-la-web-de-tu-negocio-con-el-movil.html\">fotos con el móvil</a> y <a href=\"contacto.html\">pedir una muestra gratis</a>.",
 },
+/* ------------------------------------------------------------------ 27/12/2026 · Traducir al euskera los textos del negocio */
+{
+  slug: "traducir-al-euskera-carta-carteles-negocio",
+  fecha: "2026-12-27",
+  bodyClass: "ia-pg",
+  title: "Traducir al euskera la carta y los carteles del negocio",
+  headline: "Cómo traducir al euskera la carta, los carteles y los mensajes de tu negocio",
+  desc: "Cómo pasar al euskera la carta, los carteles, las etiquetas y los mensajes de un negocio: qué traductor usar, qué revisar y qué no traducir. Con ejemplos.",
+  ogdesc: "Carta, carteles, etiquetas y mensajes en euskera: un método corto con traductor automático y revisión, para un negocio pequeño de Gipuzkoa.",
+  keywords: "traducir al euskera carta restaurante, carteles en euskera negocio, etiquetas en euskera, traductor euskera negocio, itzultzaile neuronala",
+  crumb: "Traducir al euskera",
+  h1: "Traducir al euskera la carta y los carteles",
+  lede: "Quieres la carta, el cartel del horario o las etiquetas también en euskera, pegas el texto en un traductor y no sabes si lo que sale se puede imprimir. Te cuento cómo lo haría para que no haya que repetirlo.",
+  img: "stock/sec-rest-1", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="juntar">Paso 1 · Junta todos los textos en una sola hoja</h2>
+<p>Antes de traducir nada, apunta lo que lee un cliente: la carta o la lista de precios, el horario, el cartel de la puerta, las etiquetas, los avisos («vuelvo en cinco minutos», «no se admiten reservas los sábados») y los mensajes que mandas por WhatsApp. Ponlos en una tabla con dos columnas, castellano y euskera. Así traduces una vez y la misma frase sale igual en todas partes.</p>
+
+<h2 id="corregir">Paso 2 · Arregla primero el castellano</h2>
+<p>Un traductor traduce lo que le das. Una frase con abreviaturas, sin tildes o a medias sale peor. Escribe frases completas y cortas:</p>
+${tabla(["En vez de esto", "Escribe esto"], [
+  ["Cerrado x vacaciones hasta el 8", "Cerrado por vacaciones. Volvemos el 8 de enero."],
+  ["Encargos 48h antes", "Los encargos se piden con dos días de antelación."],
+  ["Pan s/g bajo pedido", "Pan sin gluten por encargo."],
+])}
+<p>Ojo con la última: en alergias y alérgenos, una palabra mal puesta es un problema serio. No escribas «sin» nada que no puedas asegurar, en ningún idioma.</p>
+
+<h2 id="traductor">Paso 3 · Usa un traductor hecho para el euskera</h2>
+<p>El Gobierno Vasco tiene su <a href="https://www.euskadi.eus/itzuli/" rel="noopener" target="_blank">traductor neuronal</a>, gratuito y en el navegador, y Elhuyar tiene <a href="https://elia.eus" rel="noopener" target="_blank">Elia</a>. Pega frase a frase o por bloques cortos, no toda la carta de golpe. Si una frase suena rara, vuelve a traducirla al castellano: si el sentido ha cambiado, reescribe el original.</p>
+
+<h2 id="no-traducir">Paso 4 · Decide qué no se traduce</h2>
+<ul class="check">
+<li><strong>El nombre del negocio</strong> y las marcas de tus productos.</li>
+<li><strong>Nombres propios de platos o productos</strong> que la gente pide así en el mostrador.</li>
+<li><strong>Apellidos, calles y caseríos</strong>: se copian tal cual están escritos.</li>
+<li><strong>Precios, horas y teléfonos</strong>: comprueba uno a uno que no han cambiado al copiar.</li>
+</ul>
+
+<h2 id="revisar">Paso 5 · Que lo lea una persona antes de imprimir</h2>
+<p>El traductor deja un buen borrador, pero no sabe cómo habláis en tu pueblo ni qué es un plato de la casa. Pide a alguien que hable euskera a diario que lo lea en voz alta. Un ejemplo inventado: una panadería de Tolosa traduce sus doce etiquetas, se las pasa a una clienta de confianza y corrige dos nombres antes de imprimirlas. Cinco minutos de revisión ahorran una tirada entera.</p>
+
+<h2 id="colocar">Cómo ponerlo para que se lea</h2>
+<p>En un cartel, los dos idiomas con el mismo tamaño y cada uno en su bloque; mezclados en la misma línea no se lee ninguno. En la carta, el nombre del plato y debajo la traducción. Si usas un código QR, que abra la versión en el idioma que se elija, no una foto de la carta que obliga a ampliar.</p>
+<p>La web es otro trabajo: necesita páginas propias en cada idioma para que Google las encuentre. Está explicado en <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>. Para los mensajes que repites, mira <a href="contestar-whatsapp-correos-negocio-pequeno.html">cómo contestar WhatsApp y correos sin perder el día</a> y las <a href="automatizaciones.html">automatizaciones</a>.</p>
+${consejo("Guarda la tabla en el móvil. La próxima vez que cambies un precio o un horario, cambias las dos columnas a la vez y nada se queda viejo en un idioma.")}
+${cta("¿Quieres tu web en los dos idiomas?", "Cuéntame a qué te dedicas y te preparo una muestra, sin compromiso.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Qué traductor de euskera puedo usar para mi negocio?", "El traductor neuronal del Gobierno Vasco, en euskadi.eus/itzuli, es gratuito y funciona en el navegador. Elia, de Elhuyar, es otra opción. Con cualquiera de los dos, revisa el resultado antes de imprimirlo."],
+    ["¿Puedo imprimir la traducción automática sin revisarla?", "No te lo recomiendo. Puede fallar en nombres de platos, productos o expresiones del oficio. Pide a una persona que hable euskera que lo lea, y revisa con especial cuidado todo lo que afecte a alérgenos."],
+    ["¿Se traducen los nombres de los platos?", "Depende. Los que tu clientela pide por su nombre se suelen dejar igual y se explica debajo lo que llevan en cada idioma."],
+  ],
+  cierre: `Sigue leyendo: <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>, <a href="textos-para-la-web-de-tu-negocio-que-escribir.html">qué escribir en la web de tu negocio</a> y <a href="contacto.html">pedir una muestra gratis</a>.`,
+},
 ];
