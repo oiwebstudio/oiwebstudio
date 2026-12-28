@@ -690,4 +690,57 @@ ${cta("¿Quieres tu web en los dos idiomas?", "Cuéntame a qué te dedicas y te 
   ],
   cierre: `Sigue leyendo: <a href="web-bilingue-euskera-castellano.html">web en euskera y castellano</a>, <a href="textos-para-la-web-de-tu-negocio-que-escribir.html">qué escribir en la web de tu negocio</a> y <a href="contacto.html">pedir una muestra gratis</a>.`,
 },
+/* ------------------------------------------------------------------ 28/12/2026 · Facturas sin cobrar */
+{
+  slug: "recordatorios-facturas-sin-cobrar-negocio",
+  fecha: "2026-12-28",
+  bodyClass: "ia-pg",
+  title: "Facturas sin cobrar: cómo automatizar los recordatorios",
+  headline: "Facturas sin cobrar: cómo automatizar los recordatorios en un negocio pequeño",
+  desc: "Cómo no olvidar una factura pendiente: una lista con vencimientos, avisos automáticos, mensajes ya escritos y lo que dice la ley de morosidad entre empresas.",
+  ogdesc: "Una lista con vencimientos, tres mensajes ya escritos y un aviso semanal para que ninguna factura se quede sin cobrar por olvido.",
+  keywords: "facturas sin cobrar, recordatorio de pago a clientes, reclamar factura impagada, automatizar cobros negocio pequeño, ley de morosidad 40 euros",
+  crumb: "Facturas sin cobrar",
+  h1: "Facturas sin cobrar: recordatorios que no se olvidan",
+  lede: "El trabajo está hecho y la factura enviada. Pasan las semanas, nadie dice nada y a ti te da apuro preguntar. Te cuento cómo montar unos recordatorios sencillos para que el cobro no dependa de que te acuerdes.",
+  img: "stock/sec-taller-2", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="lista">Paso 1 · Una sola lista con las fechas</h2>
+<p>Apunta en una hoja de cálculo cada factura en una línea: cliente, número, importe, fecha, <strong>fecha de vencimiento</strong> y si está cobrada. Con una fórmula la hoja calcula los días de retraso, y con un formato condicional pinta en rojo las vencidas. Un ejemplo inventado: un taller de carpintería de Azpeitia apunta sus facturas el mismo día que las manda y los lunes mira solo las filas en rojo.</p>
+<p>Si ya facturas con un programa, mira primero si trae los avisos de cobro: muchos los incluyen y están sin activar.</p>
+
+<h2 id="aviso">Paso 2 · Que el aviso te llegue solo</h2>
+<p>Lo mínimo, sin pagar nada: al enviar la factura, crea en el calendario del móvil un recordatorio para el día del vencimiento. Un paso más: que la hoja te mande cada lunes un correo con lo vencido. Eso es una regla fija, no necesita inteligencia artificial.</p>
+
+<h2 id="mensajes">Paso 3 · Tres mensajes escritos de antemano</h2>
+<p>Lo que más cuesta es escribirlo en caliente. Déjalos hechos:</p>
+${tabla(["Cuándo", "Mensaje"], [
+  ["Tres días antes", "Hola: el viernes vence la factura 118. Te la vuelvo a adjuntar por si la necesitas."],
+  ["Una semana después", "Hola: no me consta el pago de la factura 118, que venció el día 5. ¿Me confirmas cuándo sale?"],
+  ["Un mes después", "Hola: la factura 118 sigue pendiente. Necesito una fecha de pago antes del viernes."],
+])}
+<p>Los primeros avisos pueden salir programados. El tercero mándalo tú, después de comprobar en el banco que de verdad no ha entrado: reclamar algo ya pagado sienta fatal.</p>
+
+<h2 id="ley">Lo que dice la ley entre empresas y autónomos</h2>
+<p>La <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830" rel="noopener" target="_blank">Ley 3/2004 de morosidad</a> se aplica a las operaciones comerciales entre empresas y profesionales, y con la Administración; <strong>no a las ventas a particulares</strong>. En esos casos:</p>
+<ul class="check">
+<li>El plazo pactado no puede pasar de <strong>60 días naturales</strong>.</li>
+<li>Los intereses de demora corren solos al vencer, sin necesidad de avisar.</li>
+<li>Puedes cobrar <strong>40 euros</strong> fijos por costes de cobro, además de la deuda.</li>
+</ul>
+<p>Que puedas exigirlo no obliga a hacerlo con un buen cliente el primer día. Si la deuda se alarga, habla con tu gestoría o con un abogado.</p>
+
+<h2 id="ia">Dónde ayuda la IA</h2>
+<p>Puede redactar tus tres mensajes en tu tono, en castellano o en euskera, o sacar de una tanda de PDF el importe y el vencimiento de cada factura para pasarlos a la lista. Revisa siempre las cifras. Las facturas de tus proveedores se llevan igual, y lo cuento en <a href="ordenar-facturas-proveedores-negocio-pequeno.html">cómo ordenar las facturas de proveedores</a>.</p>
+${consejo("Pon la fecha de vencimiento y la forma de pago escritas en la propia factura. «A 30 días, por transferencia» evita la primera excusa.")}
+${cta("¿Persigues cobros a mano?", "Cuéntame cómo facturas hoy y te digo qué se puede automatizar y qué no.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Se pueden enviar los recordatorios de pago de forma automática?", "Sí. Muchos programas de facturación los traen, y con una hoja de cálculo puedes recibir un aviso de lo vencido. Conviene comprobar el banco antes de reclamar."],
+    ["¿Puedo cobrar intereses por una factura pagada tarde?", "Entre empresas y profesionales, la Ley 3/2004 reconoce intereses de demora desde el vencimiento y 40 euros por costes de cobro. No se aplica a las ventas a particulares."],
+    ["¿Hace falta inteligencia artificial para esto?", "No. Las fechas y los avisos son reglas fijas. La IA puede ayudar a redactar los mensajes o a leer las facturas, con tu revisión."],
+  ],
+  cierre: `Sigue leyendo: <a href="ordenar-facturas-proveedores-negocio-pequeno.html">ordenar las facturas de proveedores</a>, <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];

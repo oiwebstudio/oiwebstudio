@@ -130,6 +130,15 @@ ${tablaSoluciones([["<strong>Carta en idiomas</strong> (restaurantes)", "Tu cart
 ${avisoIA}
 ${negocioPequeno("")}
 ${pasos}
+<h2 id="semana">Un ejemplo: la semana de un taller, tarea por tarea</h2>
+<p>Un ejemplo inventado: un taller de chapa en un polígono de Gipuzkoa, con dos personas y el teléfono sonando mientras trabajan. Antes de hablar de IA, separaría su semana así:</p>
+<ul class="check">
+<li><strong>Las llamadas para pedir hora:</strong> se arreglan con citas en la web. Sin IA.</li>
+<li><strong>Los presupuestos que se quedan para la noche:</strong> una plantilla con sus precios y, si quiere, un borrador hecho por la IA que revisa antes de mandar.</li>
+<li><strong>Las facturas sin cobrar:</strong> una lista con vencimientos y avisos, como explico en <a href="recordatorios-facturas-sin-cobrar-negocio.html">recordatorios de facturas sin cobrar</a>. Sin IA.</li>
+<li><strong>El recambio que se acaba sin avisar:</strong> un mínimo por artículo, como en <a href="control-de-existencias-pedidos-negocio-pequeno.html">control de existencias y pedidos</a>. Sin IA.</li>
+</ul>
+<p>De cuatro tareas, la IA solo pinta algo en una. Empezaría por la que más horas se lleva, aunque sea la menos vistosa.</p>
 ${porQueResenas}
 ${aMedida([EJ.whatsapp, EJ.telefono, EJ.presupuestos, EJ.facturas])}
 ${cta("Te enseño gratis lo que dice una IA de tu negocio", "Le hago las preguntas que haría un cliente y te mando lo que contesta, con lo que falla y cómo se arregla.", "Pídemelo")}

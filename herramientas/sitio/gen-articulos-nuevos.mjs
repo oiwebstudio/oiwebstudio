@@ -70,6 +70,7 @@ const HUB = {
   "control-de-existencias-pedidos-negocio-pequeno": { cat: "Automatizaciones", tag: "Existencias", img: "stock/sec-flor-1", alt: "Cubos de flores en la entrada de una floristería", h2: "Control de existencias y pedidos sin ir de memoria", p: "Lista corta, un mínimo por producto, una hoja que avisa y el borrador del pedido." },
   "textos-para-la-web-de-tu-negocio-que-escribir": { cat: "Webs", tag: "Textos", img: "stock/sec-taller-1", alt: "Manos de un mecánico trabajando en un motor", h2: "Qué escribir en la web de tu negocio", p: "Portada, servicios, sobre nosotros y contacto: qué poner, qué borrar y un ejemplo de taller." },
   "traducir-al-euskera-carta-carteles-negocio": { cat: "Webs", tag: "Euskera", img: "stock/sec-rest-1", alt: "Un plato servido en la mesa de un restaurante, con copas y pan", h2: "Traducir al euskera la carta y los carteles", p: "Qué traductor usar, qué revisar y qué no traducir antes de imprimir nada." },
+  "recordatorios-facturas-sin-cobrar-negocio": { cat: "Automatizaciones", tag: "Cobros", img: "stock/sec-taller-2", alt: "Interior de un taller lleno de herramientas y neumáticos", h2: "Facturas sin cobrar: recordatorios que no se olvidan", p: "Una lista con vencimientos, tres mensajes ya escritos y lo que dice la ley de morosidad entre empresas." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
 };
 
@@ -77,6 +78,7 @@ const HUB = {
 const REL = {
   "textos-para-la-web-de-tu-negocio-que-escribir": ["que-debe-tener-web-negocio-local", "fotos-para-la-web-de-tu-negocio-con-el-movil", "como-publicar-pagina-web-negocio-checklist"],
   "traducir-al-euskera-carta-carteles-negocio": ["web-bilingue-euskera-castellano", "textos-para-la-web-de-tu-negocio-que-escribir", "contestar-whatsapp-correos-negocio-pequeno"],
+  "recordatorios-facturas-sin-cobrar-negocio": ["ordenar-facturas-proveedores-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno"],
   "control-de-existencias-pedidos-negocio-pequeno": ["ordenar-facturas-proveedores-negocio-pequeno", "que-automatizar-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno"],
   "fotos-para-la-web-de-tu-negocio-con-el-movil": ["web-lenta-por-que-y-que-hacer-negocio", "google-business-profile-guia", "como-publicar-pagina-web-negocio-checklist"],
   "ordenar-facturas-proveedores-negocio-pequeno": ["que-automatizar-negocio-pequeno", "presupuestos-mas-rapidos-negocio-pequeno", "contestar-whatsapp-correos-negocio-pequeno"],
