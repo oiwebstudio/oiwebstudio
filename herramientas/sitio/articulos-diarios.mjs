@@ -743,4 +743,56 @@ ${cta("¿Persigues cobros a mano?", "Cuéntame cómo facturas hoy y te digo qué
   ],
   cierre: `Sigue leyendo: <a href="ordenar-facturas-proveedores-negocio-pequeno.html">ordenar las facturas de proveedores</a>, <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
 },
+/* ------------------------------------------------------------------ 29/12/2026 · Formulario de contacto */
+{
+  slug: "formulario-de-contacto-web-no-llega",
+  fecha: "2026-12-29",
+  bodyClass: "ia-pg",
+  title: "El formulario de tu web no llega: cómo comprobarlo",
+  headline: "El formulario de contacto de tu web no llega: cómo comprobarlo y arreglarlo",
+  desc: "Cómo saber si los mensajes del formulario de tu web te llegan: una prueba de cinco minutos, dónde se pierden y qué pedir a quien te lleva la web.",
+  ogdesc: "Una prueba de cinco minutos para saber si los mensajes de tu web llegan, dónde suelen perderse y qué dejar a mano para que nadie se quede sin respuesta.",
+  keywords: "formulario de contacto no llega, correos del formulario web en spam, comprobar formulario web, spf dkim negocio pequeño, contacto web negocio",
+  crumb: "El formulario no llega",
+  h1: "El formulario de tu web no llega: cómo comprobarlo",
+  lede: "Un formulario roto no avisa. La persona escribe, ve que se ha enviado, espera y llama a otro sitio. Tú no te enteras. Te cuento cómo comprobarlo en cinco minutos y qué hacer si falla.",
+  img: "stock/sec-cafe-3", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="prueba">Paso 1 · Escríbete como si fueras un cliente</h2>
+<p>Desde el móvil, con los datos del teléfono y no con el wifi del local, abre tu web y rellena el formulario. Usa un correo que no sea el del negocio y un texto que reconozcas, por ejemplo «Prueba del martes». Después mira tres cosas:</p>
+<ul class="check">
+<li><strong>Que en pantalla salga que se ha enviado</strong>, y no un error ni una página en blanco.</li>
+<li><strong>Que el mensaje llegue</strong> al buzón que miras de verdad, en pocos minutos.</li>
+<li><strong>Que al darle a «Responder»</strong> la respuesta vaya al correo de quien escribió, no a tu propia web.</li>
+</ul>
+<p>Repite la prueba con otro proveedor de correo (uno de Gmail y otro de Outlook, por ejemplo): a veces llega de uno y no del otro.</p>
+
+<h2 id="perdidos">Paso 2 · Si no aparece, busca en estos sitios</h2>
+${tabla(["Dónde", "Qué mirar"], [
+  ["Carpeta de spam", "Busca «Prueba del martes». Si está ahí, márcalo como correo deseado y sigue leyendo."],
+  ["Otro buzón", "El formulario puede enviar a una dirección antigua: la de quien hizo la web o la de un empleado que ya no está."],
+  ["Buzón lleno", "Una cuenta del hosting sin espacio deja de recibir sin que lo notes."],
+  ["Dominio o alojamiento", "Si has cambiado de proveedor hace poco, el correo puede haberse quedado apuntando al sitio de antes."],
+])}
+
+<h2 id="spam">Paso 3 · Por qué acaban en spam</h2>
+<p>Muchas veces el formulario manda el aviso «desde» un servidor que no tiene permiso para firmar por tu dominio, y tu correo desconfía. Se arregla en la parte técnica: el envío sale de una dirección de tu propio dominio, con los registros <strong>SPF</strong> y <strong>DKIM</strong> bien puestos, y el correo del cliente va en el campo de respuesta. No hace falta que lo sepas hacer: basta con pedírselo así a quien te lleva la web. Sobre las cuentas y los dominios tienes más en <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>.</p>
+
+<h2 id="mejorar">Paso 4 · Que no dependa de una sola vía</h2>
+<p>Deja junto al formulario el teléfono y un botón de WhatsApp, que se puedan tocar desde el móvil. Puedes preparar el enlace con el <a href="generador-enlace-qr-whatsapp.html">generador de enlaces y QR de WhatsApp</a>. En el formulario, pide solo lo que necesitas para contestar (nombre, cómo localizarte y el mensaje) y explica para qué usas esos datos, con un enlace a tu política de privacidad.</p>
+<p>Un ejemplo inventado: una tienda de muebles de Ordizia recibe el aviso por correo y además lo guarda en una lista. Si un correo se pierde, el mensaje sigue ahí.</p>
+
+<h2 id="costumbre">Ponlo en el calendario</h2>
+<p>Repite la prueba el primer lunes de cada mes y siempre que cambies algo: la web, el correo o el proveedor. Son cinco minutos. Para contestar antes lo que sí llega, mira <a href="contestar-whatsapp-correos-negocio-pequeno.html">cómo contestar WhatsApp y correos sin perder el día</a> y las <a href="automatizaciones.html">automatizaciones</a>, como el aviso automático de «lo he recibido».</p>
+${consejo("Si la prueba falla, haz una captura de la pantalla y apunta la hora. Con esos dos datos, quien revise la web encuentra antes el fallo.")}
+${cta("¿No sabes si te están llegando?", "Cuéntame cuál es tu web y la miramos.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Cómo sé si el formulario de mi web funciona?", "Rellénalo tú desde el móvil con un correo distinto al del negocio y comprueba que el mensaje llega al buzón que miras, incluida la carpeta de spam."],
+    ["¿Por qué los correos del formulario van a spam?", "Suele ocurrir cuando el aviso sale de un servidor que no está autorizado para tu dominio. Se corrige enviándolo desde una dirección de tu dominio con SPF y DKIM configurados."],
+    ["¿Es mejor un botón de WhatsApp que un formulario?", "No tienes que elegir. Hay quien prefiere escribir por WhatsApp y quien prefiere el formulario o llamar. Deja las tres vías a la vista y comprueba que funcionan."],
+  ],
+  cierre: `Sigue leyendo: <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="contacto.html">pedir una muestra gratis</a>.`,
+},
 ];
