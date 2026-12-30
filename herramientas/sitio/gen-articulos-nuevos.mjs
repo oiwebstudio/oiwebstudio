@@ -73,10 +73,12 @@ const HUB = {
   "recordatorios-facturas-sin-cobrar-negocio": { cat: "Automatizaciones", tag: "Cobros", img: "stock/sec-taller-2", alt: "Interior de un taller lleno de herramientas y neumáticos", h2: "Facturas sin cobrar: recordatorios que no se olvidan", p: "Una lista con vencimientos, tres mensajes ya escritos y lo que dice la ley de morosidad entre empresas." },
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
   "formulario-de-contacto-web-no-llega": { cat: "Webs", tag: "Contacto", img: "stock/sec-cafe-3", alt: "Interior de una cafetería con el mostrador y varias mesas ocupadas", h2: "El formulario de tu web no llega: cómo comprobarlo", p: "Una prueba de cinco minutos, dónde se pierden los mensajes y qué pedir a quien te lleva la web." },
+  "encargos-whatsapp-negocio-sin-perder-ninguno": { cat: "Automatizaciones", tag: "Encargos", img: "stock/sec-pan-2", alt: "Mostrador y estantes de una panadería con una persona atendiendo", h2: "Encargos por WhatsApp sin perder ninguno", p: "Qué datos pedir, una sola lista, la confirmación por escrito y dónde ayuda la IA." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
 const REL = {
+  "encargos-whatsapp-negocio-sin-perder-ninguno": ["contestar-whatsapp-correos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno", "recordatorios-de-cita-menos-ausencias-negocio"],
   "formulario-de-contacto-web-no-llega": ["dominio-alojamiento-correo-profesional", "que-debe-tener-web-negocio-local", "contestar-whatsapp-correos-negocio-pequeno"],
   "textos-para-la-web-de-tu-negocio-que-escribir": ["que-debe-tener-web-negocio-local", "fotos-para-la-web-de-tu-negocio-con-el-movil", "como-publicar-pagina-web-negocio-checklist"],
   "traducir-al-euskera-carta-carteles-negocio": ["web-bilingue-euskera-castellano", "textos-para-la-web-de-tu-negocio-que-escribir", "contestar-whatsapp-correos-negocio-pequeno"],
@@ -118,6 +120,7 @@ const REL = {
 
 /* Y las guías ya publicadas que enlazan hacia las nuevas (se añade una tarjeta al final). */
 const RECIPROCO = {
+  "control-de-existencias-pedidos-negocio-pequeno": ["encargos-whatsapp-negocio-sin-perder-ninguno"],
   "conseguir-resenas-google-negocio-local": ["inteligencia-artificial-negocio-pequeno", "que-automatizar-negocio-pequeno"],
   "web-para-peluqueria-centro-estetica": ["que-automatizar-negocio-pequeno"],
   "web-para-restaurante-hosteleria": ["que-automatizar-negocio-pequeno"],

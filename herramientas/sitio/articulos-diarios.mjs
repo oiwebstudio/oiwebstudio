@@ -795,4 +795,72 @@ ${cta("¿No sabes si te están llegando?", "Cuéntame cuál es tu web y la miram
   ],
   cierre: `Sigue leyendo: <a href="dominio-alojamiento-correo-profesional.html">dominio, alojamiento y correo profesional</a>, <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a> y <a href="contacto.html">pedir una muestra gratis</a>.`,
 },
+/* ------------------------------------------------------------------ 30/12/2026 · Encargos */
+{
+  slug: "encargos-whatsapp-negocio-sin-perder-ninguno",
+  fecha: "2026-12-30",
+  bodyClass: "ia-pg",
+  title: "Encargos por WhatsApp sin perder ninguno",
+  headline: "Encargos por WhatsApp: cómo apuntarlos sin perder ninguno",
+  desc: "Cómo recoger encargos de tartas, roscones o menús sin que se pierdan entre mensajes: qué pedir, dónde apuntarlo, cómo confirmarlo y dónde ayuda la IA.",
+  ogdesc: "Qué datos pedir, una sola lista para todos los encargos, el mensaje de confirmación y dónde ayuda la IA en una panadería, pastelería o bar.",
+  keywords: "encargos por whatsapp, gestionar pedidos por encargo, formulario de encargos pasteleria, apuntar encargos negocio, automatizar encargos con ia",
+  crumb: "Encargos sin perder ninguno",
+  h1: "Encargos por WhatsApp: que no se pierda ninguno",
+  lede: "Una tarta para el sábado pedida por audio, dos roscones apuntados en una servilleta y un menú que alguien confirmó de palabra. En los días de fiesta los encargos entran por todas partes. Con una lista, seis datos y un mensaje de confirmación se ordenan sin comprar ningún programa.",
+  img: "stock/sec-pan-2", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="datos">Paso 1 · Pide siempre los mismos datos</h2>
+<p>Casi todos los líos vienen de un dato que faltó. Antes de dar un encargo por bueno, ten estos seis:</p>
+<ul class="check">
+<li><strong>Nombre y teléfono</strong> de quien encarga.</li>
+<li><strong>Qué y cuánto:</strong> producto, tamaño y número de unidades.</li>
+<li><strong>Día y franja de recogida</strong>, con la fecha escrita, no «el sábado».</li>
+<li><strong>Precio</strong> y si ha dejado algo pagado.</li>
+<li><strong>Alergias o cambios</strong> sobre la receta, confirmados con la persona.</li>
+<li><strong>Quién lo ha apuntado</strong>, por si hay que preguntar.</li>
+</ul>
+<p>No pidas más de lo que necesitas: cuantos menos datos guardes, menos tienes que proteger.</p>
+
+<h2 id="lista">Paso 2 · Una sola lista, ordenada por día de recogida</h2>
+<p>Da igual que sea un cuaderno en el mostrador o una hoja de cálculo compartida. Lo que no puede haber son dos sitios. El encargo que entra por teléfono, en la tienda o por mensaje acaba en la misma lista, y el mismo día. Cada mañana se mira lo de hoy y lo de mañana; lo entregado se marca.</p>
+<p>Un ejemplo inventado: una pastelería de Azpeitia abre una hoja con una fila por encargo y la ordena por fecha. La víspera de Reyes imprime las filas del día 5 y las del 6, y en el obrador se sabe cuántos roscones hay que sacar y para qué hora.</p>
+
+<h2 id="entrada">Paso 3 · Que el cliente te lo mande ya ordenado</h2>
+<p>Si el encargo llega completo, no hay que perseguir a nadie. Tienes tres maneras sencillas:</p>
+<ul class="check">
+<li><strong>Un enlace o un código QR a WhatsApp con el texto ya escrito</strong> («Quiero encargar…, para el día…»). Lo puedes crear gratis con el <a href="generador-enlace-qr-whatsapp.html">generador de enlace y QR de WhatsApp</a>.</li>
+<li><strong>Un formulario</strong> (Google Forms es gratuito) con esos campos. Las respuestas caen en una hoja y puedes pedir que te avise por correo.</li>
+<li><strong>Un formulario en tu web</strong>, con las fechas límite a la vista: hasta cuándo se puede encargar y qué días no hay recogida.</li>
+</ul>
+${consejo("Pon la fecha límite en grande, en el mostrador y en el mensaje. Es más fácil avisar antes que decir que no la víspera.")}
+
+<h2 id="confirmar">Paso 4 · Confirma por escrito y recuerda la víspera</h2>
+<p>Un encargo no está cerrado hasta que la otra persona lo ha leído. Guárdalo como respuesta rápida en WhatsApp Business y rellena los huecos:</p>
+<p>«Apuntado: [producto] para [nombre], recogida el [fecha] entre las [hora]. Total [precio]. Si algo no está bien, contéstame a este mensaje».</p>
+<p>La víspera, un recordatorio corto a quien no haya recogido todavía. Si usas WhatsApp Business, las etiquetas («pendiente», «confirmado», «entregado») te ayudan a ver de un vistazo en qué está cada conversación. Funciona igual que los <a href="recordatorios-de-cita-menos-ausencias-negocio.html">recordatorios de cita</a>.</p>
+
+<h2 id="ia">Dónde ayuda la IA y dónde no</h2>
+<p>La IA puede <strong>convertir un mensaje largo o desordenado en una fila</strong> con producto, fecha, hora y teléfono, y redactar la confirmación en euskera o en castellano. Con dos condiciones:</p>
+<ul class="check">
+<li><strong>Alguien lo revisa antes de dar el encargo por bueno.</strong> Puede confundir una fecha o una cantidad.</li>
+<li><strong>Las alergias no se dejan en manos de una máquina.</strong> Se preguntan, se apuntan y se confirman de persona a persona.</li>
+</ul>
+${tabla(["Tarea", "Cómo lo resuelves", "¿Usa IA?"], [
+  ["Recoger los datos", "Formulario o mensaje ya escrito", "No"],
+  ["Tener todo junto", "Una lista ordenada por día de recogida", "No"],
+  ["Pasar un audio o un mensaje largo a la lista", "La IA propone la fila y tú la compruebas", "Sí, con revisión"],
+  ["Confirmar y recordar", "Respuesta rápida en WhatsApp Business", "No hace falta"],
+])}
+<p>Si quieres ver qué más se puede quitar de en medio en tu negocio, lo tienes en <a href="automatizaciones.html">automatizaciones</a>.</p>
+${cta("¿Se te acumulan los encargos?", "Cuéntame cómo los apuntas ahora y te enseño, sin compromiso, cómo quedarían ordenados.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Hace falta un programa de pedidos para llevar los encargos?", "No para empezar. Una lista única, en papel o en una hoja de cálculo, con la fecha de recogida y los mismos datos en cada encargo, resuelve la mayoría de los casos."],
+    ["¿Puedo recoger encargos con un formulario gratuito?", "Sí. Google Forms es gratuito, guarda las respuestas en una hoja de cálculo y puede avisarte por correo de cada una. Pide solo los datos que necesitas para preparar el encargo."],
+    ["¿Puede la IA apuntar los encargos sola?", "Puede proponer la anotación a partir de un mensaje, pero alguien tiene que comprobar fecha, cantidad y alergias antes de darlo por confirmado."],
+  ],
+  cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="control-de-existencias-pedidos-negocio-pequeno.html">control de existencias y pedidos</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];
