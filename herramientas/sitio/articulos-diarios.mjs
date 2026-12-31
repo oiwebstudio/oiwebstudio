@@ -863,4 +863,77 @@ ${cta("¿Se te acumulan los encargos?", "Cuéntame cómo los apuntas ahora y te 
   ],
   cierre: `Sigue leyendo: <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos sin perder el día</a>, <a href="control-de-existencias-pedidos-negocio-pequeno.html">control de existencias y pedidos</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
 },
+/* ------------------------------------------------------------------ 31/12/2026 · Visitas de la web */
+{
+  slug: "cuantas-visitas-tiene-tu-web-como-saberlo",
+  fecha: "2026-12-31",
+  bodyClass: "ia-pg",
+  title: "Cuántas visitas tiene tu web: cómo saberlo gratis",
+  headline: "Cuántas visitas tiene la web de tu negocio y cómo saberlo gratis",
+  desc: "Cómo saber cuánta gente entra en la web de tu negocio con herramientas gratuitas, qué números mirar una vez al mes y qué hacer con ellos.",
+  ogdesc: "Search Console, la ficha de Google y un contador de visitas: qué dice cada uno, cuáles mirar y cada cuánto, en un negocio pequeño.",
+  keywords: "cuantas visitas tiene mi web, como saber las visitas de mi pagina web, search console negocio, estadisticas web negocio pequeño, contador de visitas sin cookies",
+  crumb: "Visitas de tu web",
+  h1: "Cuántas visitas tiene tu web y cómo saberlo",
+  lede: "Tienes web, pero no sabes si entra alguien. No hace falta pagar nada ni entender de informática: con tres herramientas gratuitas y diez minutos al mes sabes si te encuentran, qué buscan y si luego te llaman.",
+  img: "stock/art-precio-web", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="preguntas">Antes de mirar números: qué quieres saber</h2>
+<p>«Cuántas visitas tengo» casi nunca es la pregunta de verdad. Lo que le sirve a un negocio son estas tres:</p>
+<ul class="check">
+<li><strong>¿Me encuentran en Google?</strong> Con qué palabras y cuántas veces.</li>
+<li><strong>¿Entran en la web?</strong> Y en qué páginas.</li>
+<li><strong>¿Hacen algo después?</strong> Llamar, escribir, pedir cita o mirar cómo llegar.</li>
+</ul>
+<p>Cada una se contesta en un sitio distinto. No hace falta más.</p>
+
+<h2 id="search-console">Google Search Console: cómo te buscan</h2>
+<p>Es gratuita y es de Google. Verificas que la web es tuya (con un registro en el dominio o un fichero en la web) y en el informe de <strong>Rendimiento</strong> ves:</p>
+<ul class="check">
+<li><strong>Impresiones:</strong> veces que tu web ha salido en los resultados.</li>
+<li><strong>Clics:</strong> veces que alguien ha entrado desde Google.</li>
+<li><strong>Consultas:</strong> las palabras exactas que escribieron.</li>
+<li><strong>Posición media:</strong> por dónde sueles salir. Cuanto más bajo el número, mejor.</li>
+</ul>
+<p>Solo cuenta lo que viene de Google: quien escribe tu dirección a mano o llega desde Instagram no aparece aquí.</p>
+
+<h2 id="ficha">La ficha de Google: llamadas y «cómo llegar»</h2>
+<p>Si tienes tu ficha de negocio verificada, el apartado <strong>Rendimiento</strong> enseña cuánta gente la ha visto y cuántos han pulsado para llamar, pedir indicaciones o entrar en la web. Para una tienda o un bar, esto suele decir más que las visitas. Cómo dejarla bien lo cuento en la <a href="google-business-profile-guia.html">guía de la ficha de Google</a>.</p>
+
+<h2 id="contador">Un contador de visitas en la propia web</h2>
+<p>Para saber todo lo que entra, venga de donde venga, la web necesita medirlo. Dos opciones habituales y gratuitas:</p>
+<ul class="check">
+<li><strong>Cloudflare Web Analytics:</strong> da visitas, páginas más vistas y de dónde llegan, sin usar cookies.</li>
+<li><strong>Google Analytics:</strong> da mucho más detalle, pero usa cookies: la web tiene que pedir permiso antes y explicarlo en su política. Quien dice que no, no se cuenta.</li>
+</ul>
+${consejo("Si nadie va a mirar informes detallados, quédate con lo sencillo. Un número que miras vale más que veinte que no abres.")}
+
+<h2 id="mes">Diez minutos al mes: qué apuntar</h2>
+<p>Abre una hoja y, el primer lunes de cada mes, apunta los últimos 28 días:</p>
+${tabla(["Qué apuntar", "Dónde se mira", "Si baja o está a cero"], [
+  ["Impresiones y clics", "Search Console", "Revisa que la web esté en Google y que diga qué haces y dónde"],
+  ["Palabras con las que te buscan", "Search Console", "Explica en la web lo que la gente escribe y todavía no cuentas"],
+  ["Llamadas e indicaciones", "Ficha de Google", "Revisa horario, fotos, categoría y reseñas"],
+  ["Visitas y páginas más vistas", "Contador de la web", "Pon el teléfono y el botón de contacto en esas páginas"],
+  ["Mensajes y reservas recibidos", "Tu correo, WhatsApp o panel", "Comprueba que el formulario llega"],
+])}
+<p>Un ejemplo inventado: una ferretería de Tolosa ve que la encuentran por «copia de llaves» y que en su web no lo pone en ningún sitio. Añade un apartado con el horario y el teléfono, y al mes siguiente vuelve a mirar ese número.</p>
+
+<h2 id="cuidado">Tres errores al leer los números</h2>
+<ul class="check">
+<li><strong>Mirarlos cada día.</strong> En un negocio pequeño suben y bajan solos; compara mes con mes y, si puedes, con el mismo mes del año anterior.</li>
+<li><strong>Contarte a ti.</strong> Tus propias visitas y búsquedas también suman.</li>
+<li><strong>Quedarte en las visitas.</strong> Lo que importa es cuántos te escriben o vienen. Pregunta a la gente cómo te ha encontrado y apúntalo.</li>
+</ul>
+<p>Si el problema es que los mensajes no te llegan, mira <a href="formulario-de-contacto-web-no-llega.html">cómo comprobar el formulario</a>. Y si no tienes claro qué debería tener tu web, empieza por <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.</p>
+${cta("¿No sabes si tu web te trae a alguien?", "Dime cuál es y te enseño, sin compromiso, cómo se ve y qué mejoraría.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Puedo saber las visitas de mi web gratis?", "Sí. Google Search Console enseña lo que llega desde Google y un contador como Cloudflare Web Analytics o Google Analytics cuenta las visitas de la web. Las tres herramientas tienen uso gratuito."],
+    ["¿Necesito aviso de cookies para contar visitas?", "Depende de la herramienta. Google Analytics usa cookies y el visitante tiene que aceptarlas antes. Search Console no pone nada en tu web, y Cloudflare Web Analytics mide sin cookies."],
+    ["¿Cuántas visitas son normales para un negocio pequeño?", "No hay una cifra que valga para todos: depende del oficio, del pueblo y de cómo te busquen. Compárate contigo, mes con mes, y mira cuántas acaban en una llamada o un mensaje."],
+  ],
+  cierre: `Sigue leyendo: <a href="google-business-profile-guia.html">la ficha de Google de tu negocio</a>, <a href="formulario-de-contacto-web-no-llega.html">el formulario de tu web no llega</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];
