@@ -936,4 +936,65 @@ ${cta("¿No sabes si tu web te trae a alguien?", "Dime cuál es y te enseño, si
   ],
   cierre: `Sigue leyendo: <a href="google-business-profile-guia.html">la ficha de Google de tu negocio</a>, <a href="formulario-de-contacto-web-no-llega.html">el formulario de tu web no llega</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
 },
+/* ------------------------------------------------------------------ 01/01/2027 · Partes de trabajo por voz */
+{
+  slug: "partes-de-trabajo-por-voz-con-ia",
+  fecha: "2027-01-01",
+  bodyClass: "ia-pg",
+  title: "Partes de trabajo por voz: del audio al parte con IA",
+  headline: "Partes de trabajo dictados por voz: del audio al parte ordenado",
+  desc: "Dicta el parte al salir de la obra y que la IA lo ordene: horas, material y pendientes. Pasos para talleres, fontaneros y reformas de Gipuzkoa.",
+  ogdesc: "Dictar el parte con el móvil, pedir a la IA que lo ordene y revisarlo: así se evita reconstruir la semana de memoria a la hora de facturar.",
+  keywords: "partes de trabajo por voz, parte de trabajo con ia, dictar partes de obra, automatizar partes de trabajo, ia para fontaneros, ia para talleres, automatizar tareas repetitivas negocio",
+  crumb: "Partes de trabajo por voz",
+  h1: "Partes de trabajo dictados por voz: del audio al parte ordenado",
+  lede: "Sales de casa del cliente con las manos sucias y piensas: «luego lo apunto». El viernes toca facturar y no te acuerdas de cuántas horas fueron ni de qué pieza pusiste. Dictar el parte en el momento cuesta un minuto, y la IA puede dejarlo ordenado.",
+  img: "stock/sec-taller-3", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="datos">Paso 1 · Decide qué lleva siempre un parte</h2>
+<p>Antes de hablar de herramientas, fija los datos. Si cada parte tiene los mismos, luego se facturan sin preguntar nada:</p>
+<ul class="check">
+<li><strong>Cliente y sitio:</strong> un nombre o un número de obra que entiendas tú.</li>
+<li><strong>Fecha y horas:</strong> cuántas personas y cuánto tiempo.</li>
+<li><strong>Qué se ha hecho,</strong> en dos frases.</li>
+<li><strong>Material usado,</strong> con cantidades.</li>
+<li><strong>Qué queda pendiente</strong> y quién lo tiene que resolver.</li>
+</ul>
+<p>Apúntalos en una nota del móvil y tenla a la vista las primeras semanas.</p>
+
+<h2 id="dictar">Paso 2 · Dicta antes de arrancar la furgoneta</h2>
+<p>El teclado del móvil tiene un icono de micrófono que convierte la voz en texto. Abre una nota y di los cinco datos seguidos, como se lo contarías a un compañero. No hace falta hablar bonito: repetir, corregirte o saltar de un tema a otro no importa, porque el orden viene después.</p>
+<p>Un ejemplo inventado: un fontanero de Andoain sale de una cocina y dicta «casa de la calle Mayor, segundo, dos horas yo solo, cambiado el sifón y la llave de paso, un sifón, una llave de media pulgada, queda sellar la encimera el martes».</p>
+${consejo("Dilo antes de moverte. Un parte dictado en la puerta del cliente tiene el material entero; el mismo parte reconstruido el viernes, casi nunca.")}
+
+<h2 id="ordenar">Paso 3 · Pide a la IA que lo ordene</h2>
+<p>Un asistente como ChatGPT, Gemini o Claude puede convertir ese texto suelto en un parte con apartados. Guarda una instrucción fija y pégala delante del dictado, por ejemplo:</p>
+<blockquote><p>«Ordena este parte con: cliente, fecha, horas, trabajo hecho, material (lista con cantidades) y pendiente. No inventes nada. Si falta un dato, escribe FALTA.»</p></blockquote>
+<p>Las dos últimas frases son las importantes. Sin ellas, la IA puede rellenar huecos con algo que suena bien y no pasó. Con la palabra FALTA ves de un vistazo qué completar.</p>
+
+<h2 id="revisar">Paso 4 · Revisa y guárdalo siempre en el mismo sitio</h2>
+<p>Lee el parte antes de darlo por bueno: medidas, nombres de piezas y números son donde más se equivoca el dictado. Después, a un único sitio: una hoja de cálculo con una fila por parte o una carpeta por mes. Lo que no vale es repartirlo entre audios, fotos y mensajes.</p>
+${tabla(["Momento", "Lo haces tú", "Lo hace la máquina"], [
+  ["Al terminar el trabajo", "Dictar los cinco datos", "Pasar la voz a texto"],
+  ["Al final del día", "Revisar y completar lo que falte", "Ordenar en apartados"],
+  ["A fin de semana", "Decidir qué se factura", "Sumar horas y material en la hoja"],
+])}
+
+<h2 id="cuidado">Lo que conviene no hacer</h2>
+<ul class="check">
+<li><strong>Dictar datos delicados.</strong> Evita DNI, cuentas bancarias o datos de salud, y no pongas el nombre completo del cliente si te basta con un número de obra. El RGPD también te obliga a ti.</li>
+<li><strong>Enviar el parte al cliente sin leerlo.</strong></li>
+<li><strong>Empezar por una aplicación grande.</strong> Prueba dos semanas con la nota y la hoja; si te sirve, ya se verá si merece la pena automatizar el paso de uno a otra.</li>
+</ul>
+<p>Con los partes al día, el presupuesto del siguiente trabajo parecido sale antes: lo cuento en <a href="presupuestos-mas-rapidos-negocio-pequeno.html">cómo hacer presupuestos más rápidos</a>. Y si lo que se te descontrola es el material, mira <a href="control-de-existencias-pedidos-negocio-pequeno.html">cómo controlar existencias y pedidos</a>.</p>
+${cta("¿Quieres ver qué tarea te puedes quitar?", "Dime a qué te dedicas y te enseño, sin compromiso, por dónde empezaría.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Puedo hacer partes de trabajo por voz sin instalar nada?", "Sí, para probar. El teclado del móvil ya pasa la voz a texto y puedes guardar los partes en una nota. El asistente de IA solo hace falta si quieres que te los ordene en apartados."],
+    ["¿Se puede fiar uno de lo que escribe la IA?", "No sin leerlo. El dictado se equivoca con medidas y nombres de piezas, y la IA puede completar huecos. Pídele que no invente y que marque lo que falta, y revísalo antes de facturar."],
+    ["¿Qué datos no debo dictar?", "DNI, cuentas bancarias, contraseñas y datos de salud. Para el parte basta con un nombre corto o un número de obra, las horas, el material y lo pendiente."],
+  ],
+  cierre: `Sigue leyendo: <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];

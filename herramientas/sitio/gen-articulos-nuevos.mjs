@@ -74,12 +74,14 @@ const HUB = {
   "como-funciona-oi-studio-agentes-ia": { cat: "Automatizaciones", tag: "Caso propio", img: "stock/art-seo-local", alt: "Persona trabajando con el ordenador", h2: "Cómo funciona OI Studio con 44 agentes de IA", p: "Qué hace la IA, qué decido yo y qué ha fallado en un estudio que funciona con agentes. Lo que te sirve para tu negocio." },
   "formulario-de-contacto-web-no-llega": { cat: "Webs", tag: "Contacto", img: "stock/sec-cafe-3", alt: "Interior de una cafetería con el mostrador y varias mesas ocupadas", h2: "El formulario de tu web no llega: cómo comprobarlo", p: "Una prueba de cinco minutos, dónde se pierden los mensajes y qué pedir a quien te lleva la web." },
   "encargos-whatsapp-negocio-sin-perder-ninguno": { cat: "Automatizaciones", tag: "Encargos", img: "stock/sec-pan-2", alt: "Mostrador y estantes de una panadería con una persona atendiendo", h2: "Encargos por WhatsApp sin perder ninguno", p: "Qué datos pedir, una sola lista, la confirmación por escrito y dónde ayuda la IA." },
+  "partes-de-trabajo-por-voz-con-ia": { cat: "Automatizaciones", tag: "Partes", img: "stock/sec-taller-3", alt: "Un mecánico sonriendo junto al motor abierto de un coche amarillo", h2: "Partes de trabajo dictados por voz: del audio al parte ordenado", p: "Dictar en la puerta del cliente, que la IA ordene horas, material y pendientes, y revisarlo antes de facturar." },
   "cuantas-visitas-tiene-tu-web-como-saberlo": { cat: "Webs", tag: "Visitas", img: "stock/art-precio-web", alt: "Persona trabajando con un ordenador portátil", h2: "Cuántas visitas tiene tu web y cómo saberlo", p: "Tres herramientas gratuitas, qué apuntar una vez al mes y qué hacer con cada número." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
 const REL = {
   "encargos-whatsapp-negocio-sin-perder-ninguno": ["contestar-whatsapp-correos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno", "recordatorios-de-cita-menos-ausencias-negocio"],
+  "partes-de-trabajo-por-voz-con-ia": ["presupuestos-mas-rapidos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno", "que-automatizar-negocio-pequeno"],
   "cuantas-visitas-tiene-tu-web-como-saberlo": ["google-business-profile-guia", "formulario-de-contacto-web-no-llega", "que-debe-tener-web-negocio-local"],
   "formulario-de-contacto-web-no-llega": ["dominio-alojamiento-correo-profesional", "que-debe-tener-web-negocio-local", "contestar-whatsapp-correos-negocio-pequeno"],
   "textos-para-la-web-de-tu-negocio-que-escribir": ["que-debe-tener-web-negocio-local", "fotos-para-la-web-de-tu-negocio-con-el-movil", "como-publicar-pagina-web-negocio-checklist"],
@@ -164,6 +166,8 @@ const RECIPROCO = {
 };
 /* 31/12/2026: enlaces de entrada al artículo de las visitas (se suman a lo que ya tenga cada guía). */
 for (const p of ["formulario-de-contacto-web-no-llega", "google-business-profile-guia"]) RECIPROCO[p] = [...(RECIPROCO[p] || []), "cuantas-visitas-tiene-tu-web-como-saberlo"];
+/* 01/01/2027: enlaces de entrada al artículo de los partes por voz. */
+for (const p of ["presupuestos-mas-rapidos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno"]) RECIPROCO[p] = [...(RECIPROCO[p] || []), "partes-de-trabajo-por-voz-con-ia"];
 
 const INI = "<!-- RELACIONADOS:inicio -->", FIN = "<!-- RELACIONADOS:fin -->";
 const hub0 = rd("articulos.html");
@@ -248,7 +252,7 @@ console.log("páginas escritas:", escritas, NUEVAS.map((a) => a.slug).join(", ")
 <span class="tag">${c.tag}</span>
 <h2>${c.h2}</h2>
 <p>${c.p}</p>
-<div class="meta"><span>${a.fecha >= "2026-12" ? "Diciembre" : a.fecha >= "2026-11" ? "Noviembre" : "Octubre"} 2026</span><span class="rd">Leer · ${a.min} min</span></div>
+<div class="meta"><span>${["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"][Number(a.fecha.slice(5, 7)) - 1]} ${a.fecha.slice(0, 4)}</span><span class="rd">Leer · ${a.min} min</span></div>
 </div>
 </a>
 
