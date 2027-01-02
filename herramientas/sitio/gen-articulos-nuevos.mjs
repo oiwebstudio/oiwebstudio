@@ -76,10 +76,12 @@ const HUB = {
   "encargos-whatsapp-negocio-sin-perder-ninguno": { cat: "Automatizaciones", tag: "Encargos", img: "stock/sec-pan-2", alt: "Mostrador y estantes de una panadería con una persona atendiendo", h2: "Encargos por WhatsApp sin perder ninguno", p: "Qué datos pedir, una sola lista, la confirmación por escrito y dónde ayuda la IA." },
   "partes-de-trabajo-por-voz-con-ia": { cat: "Automatizaciones", tag: "Partes", img: "stock/sec-taller-3", alt: "Un mecánico sonriendo junto al motor abierto de un coche amarillo", h2: "Partes de trabajo dictados por voz: del audio al parte ordenado", p: "Dictar en la puerta del cliente, que la IA ordene horas, material y pendientes, y revisarlo antes de facturar." },
   "cuantas-visitas-tiene-tu-web-como-saberlo": { cat: "Webs", tag: "Visitas", img: "stock/art-precio-web", alt: "Persona trabajando con un ordenador portátil", h2: "Cuántas visitas tiene tu web y cómo saberlo", p: "Tres herramientas gratuitas, qué apuntar una vez al mes y qué hacer con cada número." },
+  "cerrado-por-vacaciones-avisar-google-web": { cat: "Webs", tag: "Google", img: "stock/sec-pan-3", alt: "Mostrador de una panadería", h2: "Cerrado por vacaciones: cómo avisarlo en Google y en tu web", p: "Horario especial en Google, aviso con fechas en la web, reservas bloqueadas y mensaje de ausencia." },
 };
 
 /* Enlaces «Sigue leyendo» de cada guía nueva. */
 const REL = {
+  "cerrado-por-vacaciones-avisar-google-web": ["google-business-profile-guia", "contestar-whatsapp-correos-negocio-pequeno", "que-debe-tener-web-negocio-local"],
   "encargos-whatsapp-negocio-sin-perder-ninguno": ["contestar-whatsapp-correos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno", "recordatorios-de-cita-menos-ausencias-negocio"],
   "partes-de-trabajo-por-voz-con-ia": ["presupuestos-mas-rapidos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno", "que-automatizar-negocio-pequeno"],
   "cuantas-visitas-tiene-tu-web-como-saberlo": ["google-business-profile-guia", "formulario-de-contacto-web-no-llega", "que-debe-tener-web-negocio-local"],
@@ -168,6 +170,9 @@ const RECIPROCO = {
 for (const p of ["formulario-de-contacto-web-no-llega", "google-business-profile-guia"]) RECIPROCO[p] = [...(RECIPROCO[p] || []), "cuantas-visitas-tiene-tu-web-como-saberlo"];
 /* 01/01/2027: enlaces de entrada al artículo de los partes por voz. */
 for (const p of ["presupuestos-mas-rapidos-negocio-pequeno", "control-de-existencias-pedidos-negocio-pequeno"]) RECIPROCO[p] = [...(RECIPROCO[p] || []), "partes-de-trabajo-por-voz-con-ia"];
+
+/* 02/01/2027: enlaces de entrada al artículo de las vacaciones. */
+for (const p of ["google-business-profile-guia", "contestar-whatsapp-correos-negocio-pequeno"]) RECIPROCO[p] = [...(RECIPROCO[p] || []), "cerrado-por-vacaciones-avisar-google-web"];
 
 const INI = "<!-- RELACIONADOS:inicio -->", FIN = "<!-- RELACIONADOS:fin -->";
 const hub0 = rd("articulos.html");

@@ -997,4 +997,63 @@ ${cta("¿Quieres ver qué tarea te puedes quitar?", "Dime a qué te dedicas y te
   ],
   cierre: `Sigue leyendo: <a href="presupuestos-mas-rapidos-negocio-pequeno.html">presupuestos más rápidos</a>, <a href="que-automatizar-negocio-pequeno.html">qué automatizar en un negocio pequeño</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
 },
+/* ------------------------------------------------------------------ 02/01/2027 · Cerrado por vacaciones */
+{
+  slug: "cerrado-por-vacaciones-avisar-google-web",
+  fecha: "2027-01-02",
+  bodyClass: "ia-pg",
+  title: "Cerrado por vacaciones: avisa en Google y en tu web",
+  headline: "Cerrado por vacaciones: cómo avisarlo en Google y en tu web",
+  desc: "Antes de cerrar unos días, cambia el horario en Google, pon el aviso en tu web y deja la respuesta de WhatsApp lista. Pasos para negocios de Gipuzkoa.",
+  ogdesc: "Horario especial en Google, un aviso claro en la web y la respuesta de WhatsApp: que nadie se encuentre la persiana bajada sin saberlo.",
+  keywords: "cerrado por vacaciones google, horario especial google, cambiar horario en google, avisar vacaciones en la web, cerrado temporalmente google, aviso vacaciones negocio",
+  crumb: "Cerrado por vacaciones",
+  h1: "Cerrado por vacaciones: cómo avisarlo en Google y en tu web",
+  lede: "Bajas la persiana una semana, pegas un cartel en la puerta y te vas. El cartel solo lo lee quien ya ha llegado hasta allí. Quien mira el móvil antes de salir de casa puede seguir viendo «Abierto».",
+  img: "stock/sec-pan-3", min: 4,
+  area: ["Gipuzkoa"],
+  cuerpo: `
+<h2 id="google">Paso 1 · Cambia el horario en Google</h2>
+<p>Es lo primero, porque es lo que muchos miran en Maps. Según la <a href="https://support.google.com/business/answer/6303076?hl=es" rel="noopener">ayuda de Google sobre horarios especiales</a>, en tu Perfil de Empresa se hace así:</p>
+<ol>
+<li>Entra en tu Perfil de Empresa y ve a Editar, Información de empresa, Horario.</li>
+<li>Junto a «Horario especial», pulsa Editar.</li>
+<li>Elige o añade la fecha y marca «Cerrado». Si ese día abres menos, pon las horas.</li>
+<li>Repite con cada día y guarda.</li>
+</ol>
+<p>Si vas a cerrar más de siete días, Google indica usar la opción <a href="https://support.google.com/business/answer/15300196?hl=es" rel="noopener">«Cerrado temporalmente»</a> en vez del horario especial. En ese caso apunta en el calendario el día que vuelves, para quitarla.</p>
+<p>Revisa también los festivos: Google recomienda confirmar ese horario aunque sea el de siempre.</p>
+
+<h2 id="web">Paso 2 · Un aviso en la web que se vea sin buscar</h2>
+<p>Una franja arriba, en la portada, con tres datos:</p>
+<ul class="check">
+<li><strong>Qué días cierras,</strong> con fecha de inicio y de vuelta.</li>
+<li><strong>Qué pasa con lo pendiente:</strong> encargos, citas o reservas.</li>
+<li><strong>Cómo avisarte</strong> si algo no puede esperar.</li>
+</ul>
+<p>Un ejemplo inventado, para una panadería de Villabona: «Cerramos del 11 al 17 de enero. Volvemos el lunes 18. Los encargos para esa semana, por WhatsApp antes del día 9».</p>
+${consejo("Escribe la fecha de vuelta, no «unos días». Y pon un recordatorio para quitar el aviso: un «cerrado por vacaciones» que sigue en marzo hace pensar que has cerrado del todo.")}
+
+<h2 id="mensajes">Paso 3 · Deja la respuesta de WhatsApp y del correo</h2>
+<p>La aplicación WhatsApp Business tiene un mensaje de ausencia que puedes activar para unas fechas. En el correo, la respuesta automática hace lo mismo. Di cuándo vuelves y cuándo vas a contestar, sin prometer una hora que no vayas a cumplir. Más sobre esto en <a href="contestar-whatsapp-correos-negocio-pequeno.html">cómo contestar WhatsApp y correos sin perder el día</a>.</p>
+
+<h2 id="reservas">Paso 4 · Cierra las reservas de esos días</h2>
+<p>Si recibes citas o reservas por internet, bloquea las fechas en el calendario. Es el paso que se olvida: el aviso dice que cierras y el formulario sigue aceptando mesa para el miércoles. Haz la prueba desde tu móvil intentando reservar un día cerrado.</p>
+${tabla(["Dónde", "Qué cambiar", "Al volver"], [
+  ["Google", "Horario especial o «Cerrado temporalmente»", "Comprobar que vuelve el horario normal"],
+  ["Web", "Franja con fechas en la portada", "Quitarla"],
+  ["Reservas y citas", "Bloquear los días", "Revisar la primera semana"],
+  ["WhatsApp y correo", "Mensaje de ausencia con fecha", "Desactivarlo"],
+  ["Redes y puerta", "Una publicación y el cartel", "Retirar el cartel"],
+])}
+<p>Si tu web no te deja poner un aviso sin llamar a alguien, apúntalo como mejora. Es uno de los puntos de <a href="que-debe-tener-web-negocio-local.html">qué debe tener la web de un negocio local</a>.</p>
+${cta("¿Tu web no te deja avisar de un cierre?", "Dime cuál es y te enseño, sin compromiso, cómo quedaría.", "Pedir una muestra gratis")}
+`,
+  faq: [
+    ["¿Horario especial o «Cerrado temporalmente»?", "La ayuda de Google indica horario especial para cierres de hasta siete días y «Cerrado temporalmente» cuando vas a cerrar más de siete días en temporada baja o sin fecha de vuelta."],
+    ["¿Basta con cambiarlo en Google?", "No. La web, las reservas online y el mensaje de WhatsApp van aparte: si no los tocas, siguen como siempre."],
+    ["¿Cuándo conviene avisar a los clientes?", "Con margen para que puedan adelantar el encargo o la cita: una o dos semanas antes suele dar tiempo en un negocio pequeño. Los habituales agradecen además un mensaje."],
+  ],
+  cierre: `Sigue leyendo: <a href="google-business-profile-guia.html">la ficha de Google de tu negocio</a>, <a href="contestar-whatsapp-correos-negocio-pequeno.html">contestar WhatsApp y correos</a> y <a href="automatizaciones.html">automatizaciones para negocios</a>.`,
+},
 ];
